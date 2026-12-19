@@ -9,6 +9,11 @@ This repo is the channel's memory. Every video should come out a little better t
 3. Read `docs/IDEAS.md` for the person's TikTok references and story ideas, and `docs/TOOLS-RESEARCH.md` for how other creators make these videos (10-second reference loop, library first).
 4. Start from the newest story's files, not from scratch: copy `blender/<latest>.py` and `stories/<latest>/` and change them. Reusable parts (characters, sets, lights, sounds) belong in `blender/kit.py`, `blender/face.py`, `lib/`.
 
+## Standing rules for every video
+
+- Girls talk in their own voice (person, Dec 19 2026): when a girl or woman is in the story, give her spoken lines and voice them with the girl voice. In `lines.json` add `"voice": "girl"` to her lines (`lib/voice.py` uses Kokoro `af_bella` with the same 1.35x tape speed-up as the narrator).
+- Every video gets a background sound bed (music or ambience) under the voice.
+
 ## After the video is done
 
 1. Commit the story's script, shot list and scene file to `stories/<name>/` and `blender/<name>.py` (never the renders).

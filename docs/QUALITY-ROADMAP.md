@@ -20,7 +20,7 @@ The person wants the quality upgrades done before starting the new town series (
 ## Step 3: Make it sound better
 - [ ] Simple music bed per mood (tense pulse, calm, chase), generated in `lib/sfx.py`.
 - [ ] Room tone and footsteps that match the floor.
-- [ ] A second voice for other characters (Mom, the monster) from Kokoro's other voices.
+- [x] A second voice for other characters (Mom, the monster) from Kokoro's other voices. Done Dec 19 in Party Town: girl voice `af_bella` (tape 1.35x) via `"voice": "girl"` in lines.json. Next: a deep voice for monsters/men.
 
 ## Step 4: Longer videos
 - [ ] Shorts can now be up to 3 minutes. Try one 90-second single story (about 50 lines) and compare retention with the 40-60 s ones.
