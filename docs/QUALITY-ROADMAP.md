@@ -34,3 +34,5 @@ The person wants the quality upgrades done before starting the new town series (
 
 ## Done
 (nothing yet)
+
+- [ ] Background sound bed under every video (person asked Dec 19, 2026: "like other shorts you see online"). Add a steady ambience layer in lib/sfx.py (room tone, wind, rain, TV hum, crickets; pick per scene) on top of the drone, a few dB under the voice, so there is never silence between lines.
