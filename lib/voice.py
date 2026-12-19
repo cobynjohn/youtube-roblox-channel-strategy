@@ -1,12 +1,13 @@
-# Narration: Kokoro am_adam, ~2x speed, pitched up 2 semitones (channel voice).
+# Narration: Kokoro am_adam, read at normal speed, then played 1.35x faster so it also comes out higher
+# ("tape speed", the trick used on ElevenLabs Adam in trend videos). The person picked this voice on Dec 19 2026.
 # usage: python3 lib/voice.py stories/<name>
-# reads <story>/lines.json: [{"say": "...", "show": "... (optional caption text)", "pause": 0.2, "speed": 1.9}]
+# reads <story>/lines.json: [{"say": "...", "show": "... (optional caption text)", "pause": 0.2, "speed": 1.0}]
 # writes <story>/audio/narration.wav and <story>/audio/words.json
 import json, sys, re, os, subprocess, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
 TTS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tts") + "/"
-VOICE, SPEED, PITCH_SEMITONES = "am_adam", 1.9, 2
+VOICE, SPEED, TAPE = "am_adam", 1.0, 1.35   # TAPE: playback speed-up, raises pitch too
 story = sys.argv[1].rstrip("/")
 os.makedirs(f"{story}/audio", exist_ok=True)
 k = Kokoro(TTS + "kokoro-v1.0.onnx", TTS + "voices-v1.0.bin")
@@ -37,8 +38,11 @@ for i, sp in enumerate(spans):  # a shot lasts until the next line's pause start
     sp["shotEnd"] = spans[i + 1]["start"] if i + 1 < len(spans) else round(t, 3)
 raw = f"{story}/audio/narration-raw.wav"
 sf.write(raw, np.concatenate(audio), SR)
-r = 2 ** (PITCH_SEMITONES / 12)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af",
-                f"asetrate={SR}*{r:.5f},aresample={SR},atempo={1 / r:.5f}", f"{story}/audio/narration.wav"], check=True)
+                f"asetrate={SR}*{TAPE},aresample={SR}", f"{story}/audio/narration.wav"], check=True)
+t = t / TAPE  # every time stamp shrinks with the speed-up
+for w in words: w["t"] = round(w["t"] / TAPE, 3)
+for sp in spans:
+    for key in ("start", "say", "end", "shotEnd"): sp[key] = round(sp[key] / TAPE, 3)
 json.dump({"duration": round(t, 3), "lines": spans, "words": words}, open(f"{story}/audio/words.json", "w"), indent=1)
 print(f"narration {t:.2f}s, {len(lines)} lines, {len(words)} words")

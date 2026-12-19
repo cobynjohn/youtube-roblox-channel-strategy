@@ -10,14 +10,15 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 - Whoever the voice talks about is on screen, every face is visible, anything held is big enough to read.
 - Last line loops back into the first line, so a rewatch feels seamless.
 - Keep the end badge to 1-2 seconds.
-- Aim for 40-60 seconds: about 25 narration lines at voice speed ~1.35.
+- Aim for just over 1 minute (61-75 s): TikTok's Creator Rewards only pays for videos over a minute (person agreed Dec 19). Shorts allow up to 3 minutes.
+- Narrator: Kokoro am_adam read at speed 1.0, then played 1.35x faster (pitch rises with it). The person picked this from 4 samples on Dec 19; it imitates the ElevenLabs Adam voice used in trend videos. Real ElevenLabs Adam is pending their account.
 - Upload copy: hook first in the title (about 40 characters show), 3-5 hashtags, pin an easy yes/no question, link Part N to Part N+1.
 - Reuse sets from earlier parts. It saves render time and keeps the series consistent.
 
 ## Don't
 
 - Don't use Roblox assets, logos or names in the video itself (generic blocky style only).
-- Don't push the voice past speed ~1.5. Part 1 at 1.9 felt rushed and only reached 21 seconds.
+- Don't push the voice much past 1.35x. Part 1 at 1.9 felt rushed and only reached 21 seconds.
 - Don't put 9+ hashtags in the description.
 - Don't commit renders to git.
 

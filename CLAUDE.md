@@ -21,3 +21,4 @@ This repo is the channel's memory. Every video should come out a little better t
 - Code, scripts and notes live here in the repo. Renders (stills, audio, mp4) never do: `.gitignore` blocks them.
 - Finished mp4s go to the project's `videos/` folder only until they are live on both YouTube and TikTok. Then delete the mp4 (keep its .txt). The person chose this on Dec 19; YouTube Studio's Download is the backup. GitHub Releases are blocked for these sessions, so there is no GitHub copy.
 - Each video's title, description and tags live in `stories/<name>/upload.txt`.
+- Clean up after every video and every test (the person asked for this, Dec 19): delete samples that weren't picked, test renders, scratch files, and project `uploads/` copies of files that are already saved elsewhere. Once a PR that moves files into this repo is merged, delete the project-folder copies (e.g. `video-toolkit/`). Ask before deleting anything you're not sure about.
