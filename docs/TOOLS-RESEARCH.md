@@ -1,0 +1,34 @@
+# How other creators make "In this town" videos with Claude (Dec 19 2026)
+
+Everyone serious uses the same stack we already have: **Claude Code + Blender (scripted with Python) + a TTS voice + ffmpeg**. What separates good from cheap is (1) a library of ready-made characters, sets and animations, (2) real animation with springy motion, and (3) a feedback loop against a reference video.
+
+## Tutorials found
+- Stupi9, "How to Make Viral Roblox In This Town Shorts with Claude + Blender (Free Skill + Assets)", 46K views, https://www.youtube.com/watch?v=gXJih8qqosw. Method (read from the transcript):
+  1. Give Claude ONE reference video and have it break it down frame by frame (camera, cuts, light).
+  2. Make only 10 seconds at full quality first.
+  3. Loop: analyse, compare with the reference, fix, score out of 100. His first try scored 0. Repeat until close.
+  4. Always build from an asset library (rigs, textures, animations) and only make things from scratch when the library has nothing.
+  5. Once the 10 seconds look right, save the settings as a skill so every future video is consistent.
+  His demo story ("In this town, on your birthday, you can trade bodies with anyone until sunrise") is a ~2 min emotional/dark story.
+- Cocajola (186K and 95K views), RandomAI (323K), laSenu (156K), Version Six (48K), Mooky, Mr Udo, Fuxol and others all have similar "free skill" tutorials. Cocajola's is the open-source engine below.
+- Comments on these tutorials keep asking about the voice: ElevenLabs is the common answer (see IDEAS.md).
+
+## Open-source tools found (MIT, on GitHub)
+### CocajolaOffical/town-story-engine (best match)
+https://github.com/CocajolaOffical/town-story-engine. A full engine for these videos, built for Claude Code, runs on Windows/Mac/Linux:
+- `plan.json` per video: for each sentence, the set, where everyone stands, and actions on specific words (`"at": "w3"`). The engine turns that into animation, auto camera shots, background extras, footsteps and effects, then Blender renders.
+- "Bounce" animation: every body part snaps to its next pose in 2-3 frames, overshoots 10-20% on a spring, settles, holds, then the next pose about every 0.3 s. Reverse-engineered from top Roblox animators. This is the "alive" look our stills lack.
+- Ready sets (school hallway, cafeteria, school front, driveway, bedroom, park, dining room, night versions), a prop library, 33 characters, walk/sit/eat/ride/give verbs, crowds of extras.
+- A `check` step that fails a video if the hook has no motion in the first second, if something a line names isn't on screen, or if characters overlap or face away.
+- Rules worth stealing even if we don't use the code: cut at least every 3 s; every line happens in the place it names; backgrounds never empty; captions one lowercase word at a time, white with thick black outline; music 21 dB under the voice; foley on everything visible.
+- Catch: its characters wear real Roblox catalogue clothing and use Roblox models (bundled "under Roblox's terms"). That matches the trend's look but differs from our "generic blocky, no Roblox assets" rule so far.
+- Not run yet: running its code here was blocked pending the person's OK.
+
+### youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator
+https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator. Spanish-language skill: one JSON plan with primitives, toon materials, keyframed camera, EEVEE render. Simpler than ours; nothing to adopt beyond the "everything comes from one plan file" idea, which we already do.
+
+## What we adopt now (regardless of engine choice)
+1. **The 10-second loop** for each new style: render 10 s at full quality, compare with one reference video, score, fix, repeat. Then save what worked to LESSONS.md and the toolkit.
+2. **Hook check:** the first second must show the rule happening, with real motion.
+3. **Library first:** every set, prop and character we build goes into reusable files and gets reused.
+4. **Springy pose-to-pose animation** as QUALITY-ROADMAP Step 1, using the engine's timing table as the target.

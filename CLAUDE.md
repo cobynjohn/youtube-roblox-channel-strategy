@@ -6,7 +6,7 @@ This repo is the channel's memory. Every video should come out a little better t
 
 1. Read `docs/LESSONS.md` (what worked, what didn't, what viewers said). Apply every "Do" item.
 2. Read `docs/QUALITY-ROADMAP.md` and pick the next unchecked upgrade. Build at least one upgrade into this video, so quality climbs one step per video.
-3. Read `docs/IDEAS.md` for the person's TikTok references and story ideas.
+3. Read `docs/IDEAS.md` for the person's TikTok references and story ideas, and `docs/TOOLS-RESEARCH.md` for how other creators make these videos (10-second reference loop, library first).
 4. Start from the newest story's files, not from scratch: copy `blender/<latest>.py` and `stories/<latest>/` and change them. Reusable parts (characters, sets, lights, sounds) belong in `blender/kit.py`, `blender/face.py`, `lib/`.
 
 ## After the video is done
