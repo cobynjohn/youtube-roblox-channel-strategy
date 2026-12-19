@@ -33,6 +33,7 @@ The person wants the quality upgrades done before starting the new town series (
 - [ ] Transition effects on scary cuts (glitch, black flash, zoom punch).
 
 ## Done
-(nothing yet)
+- Dec 19 2026: STYLE LOCK for the three.js style (see docs/LESSONS.md).
+- [ ] Next: textured sets (brick, cobblestone, tile, lockers) and detailed clothes, the remaining gap to the viral references.
 
-- [ ] Background sound bed under every video (person asked Dec 19, 2026: "like other shorts you see online"). Add a steady ambience layer in lib/sfx.py (room tone, wind, rain, TV hum, crickets; pick per scene) on top of the drone, a few dB under the voice, so there is never silence between lines.
+- [x] Background sound bed under every video (done Dec 19 in animation/tools/mix.py, 6th argument) (person asked Dec 19, 2026: "like other shorts you see online"). Add a steady ambience layer in lib/sfx.py (room tone, wind, rain, TV hum, crickets; pick per scene) on top of the drone, a few dB under the voice, so there is never silence between lines.
