@@ -15,7 +15,9 @@ Shot rules: whoever the voice talks about is on screen; every face is visible; a
 
 - `blender/`: `kit.py` (blocky characters, materials, lights, camera), `face.py` (drawn face expressions), `doorbell.py` (the "Don't Answer the Doorbell" scene), `test_mom_door.py` (first Blender test)
 - `lib/`: voice, sound, editor, plus the older three.js toolkit (`blocky.js`, `render.mjs`)
-- `stories/doorbell/`: script, shot list and the earlier three.js version of the scene
+- `blender/doorbell2.py`, `blender/doorbell3.py`: Parts 2 and 3 (Part 3 reuses 7 Part 2 stills: copy p22b p10 p12 p16 p17 p01a p01b from `stories/doorbell2/stills/` into `stories/doorbell3/stills/` first)
+- `stories/doorbell/`, `stories/doorbell2/`, `stories/doorbell3/`: script, shot list and upload text for each part
+- `docs/LESSONS.md`, `docs/QUALITY-ROADMAP.md`, `docs/IDEAS.md`: what each video taught us, the next quality upgrades, and reference ideas. Read `CLAUDE.md` first.
 - `story1/`: "The Streetlights" 10-second test (three.js)
 - `scene/`, `render.mjs`, `docs/`, `out/upload-text.md`: the first video, "What if men and women swapped jobs for 24 hours?" (three.js)
 

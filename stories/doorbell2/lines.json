@@ -1,0 +1,259 @@
+[
+ {
+  "say": "Mom was still at work.",
+  "pause": 0.55,
+  "sfx": [
+   [
+    "buzz",
+    0.0
+   ]
+  ],
+  "speed": 1.35
+ },
+ {
+  "say": "So who was ringing our doorbell?",
+  "sfx": [
+   [
+    "doorbell",
+    0.6
+   ]
+  ],
+  "speed": 1.35,
+  "pause": 0.37
+ },
+ {
+  "say": "I backed away from the door.",
+  "sfx": [
+   [
+    "heartbeat",
+    0.0
+   ]
+  ],
+  "speed": 1.35,
+  "pause": 0.37
+ },
+ {
+  "say": "Then her voice came through it.",
+  "pause": 0.45,
+  "speed": 1.35
+ },
+ {
+  "say": "Honey, it's cold out here. Open the door.",
+  "speed": 1.2,
+  "sfx": [
+   [
+    "sting",
+    0.2
+   ]
+  ],
+  "pause": 0.37
+ },
+ {
+  "say": "It sounded exactly like her.",
+  "pause": 0.45,
+  "speed": 1.35
+ },
+ {
+  "say": "But my mom never calls me honey.",
+  "speed": 1.25,
+  "pause": 0.4,
+  "sfx": [
+   [
+    "sting",
+    0.9
+   ]
+  ]
+ },
+ {
+  "say": "I texted Mom. Someone's at the door. They sound like you.",
+  "show": "I texted Mom: \"Someone's at the door. They sound like you.\"",
+  "sfx": [
+   [
+    "click",
+    0.0
+   ]
+  ],
+  "speed": 1.35,
+  "pause": 0.37
+ },
+ {
+  "say": "She wrote back.",
+  "pause": 0.55,
+  "sfx": [
+   [
+    "buzz",
+    0.0
+   ]
+  ],
+  "speed": 1.35
+ },
+ {
+  "say": "Don't open it. Go to your room. Lock your door.",
+  "show": "\"DON'T open it. Go to your room. Lock your door.\"",
+  "speed": 1.35,
+  "pause": 0.37
+ },
+ {
+  "say": "So I ran.",
+  "speed": 1.15,
+  "sfx": [
+   [
+    "steps",
+    0.0
+   ],
+   [
+    "whoosh",
+    0.0
+   ]
+  ],
+  "pause": 0.37
+ },
+ {
+  "say": "I slammed my door and held it shut.",
+  "sfx": [
+   [
+    "slam",
+    0.25
+   ]
+  ],
+  "speed": 1.35,
+  "pause": 0.37
+ },
+ {
+  "say": "Then the doorbell stopped.",
+  "pause": 0.55,
+  "speed": 1.35
+ },
+ {
+  "say": "Total silence.",
+  "speed": 1.1,
+  "pause": 0.55,
+  "sfx": [
+   [
+    "heartbeat",
+    0.4
+   ]
+  ]
+ },
+ {
+  "say": "Until I heard the front door open.",
+  "sfx": [
+   [
+    "creak",
+    0.9
+   ]
+  ],
+  "speed": 1.35,
+  "pause": 0.37
+ },
+ {
+  "say": "Because I never locked it.",
+  "speed": 1.15,
+  "sfx": [
+   [
+    "boom",
+    0.5
+   ],
+   [
+    "sting",
+    0.5
+   ]
+  ],
+  "pause": 0.37
+ },
+ {
+  "say": "Footsteps. Coming up the stairs.",
+  "pause": 0.55,
+  "sfx": [
+   [
+    "steps",
+    0.0
+   ],
+   [
+    "steps",
+    1.4
+   ]
+  ],
+  "speed": 1.35
+ },
+ {
+  "say": "A shadow under my door.",
+  "pause": 0.45,
+  "speed": 1.35
+ },
+ {
+  "say": "Knock. Knock.",
+  "speed": 1.0,
+  "pause": 0.55,
+  "sfx": [
+   [
+    "knock",
+    0.0
+   ]
+  ]
+ },
+ {
+  "say": "Honey? It's me. I'm home.",
+  "speed": 1.15,
+  "pause": 0.45
+ },
+ {
+  "say": "Then my phone buzzed.",
+  "sfx": [
+   [
+    "buzz",
+    0.5
+   ]
+  ],
+  "speed": 1.35,
+  "pause": 0.37
+ },
+ {
+  "say": "Mom. Pulling into the driveway now.",
+  "show": "Mom: \"Pulling into the driveway now.\"",
+  "speed": 1.35,
+  "pause": 0.37
+ },
+ {
+  "say": "So who is in my house?",
+  "speed": 1.15,
+  "sfx": [
+   [
+    "boom",
+    0.3
+   ],
+   [
+    "sting",
+    0.3
+   ]
+  ],
+  "pause": 0.37
+ },
+ {
+  "say": "The handle started to turn.",
+  "pause": 0.55,
+  "sfx": [
+   [
+    "creak",
+    0.4
+   ]
+  ],
+  "speed": 1.35
+ },
+ {
+  "say": "Click.",
+  "speed": 0.95,
+  "pause": 0.55,
+  "sfx": [
+   [
+    "lock",
+    0.0
+   ],
+   [
+    "boom",
+    0.1
+   ]
+  ],
+  "tail": 2.8
+ }
+]

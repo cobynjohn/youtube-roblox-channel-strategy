@@ -1,0 +1,44 @@
+# Lessons log
+
+Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" lists at the top are the running summary; update them when an entry teaches something new.
+
+## Do
+
+- Frame 1 is the scariest image, with big on-screen words that ask a question.
+- Part 2 and later open with a one-line recap for new viewers.
+- Change the picture every 2-3 seconds (new shot, zoom, shake or cut on a word).
+- Whoever the voice talks about is on screen, every face is visible, anything held is big enough to read.
+- Last line loops back into the first line, so a rewatch feels seamless.
+- Keep the end badge to 1-2 seconds.
+- Aim for 40-60 seconds: about 25 narration lines at voice speed ~1.35.
+- Upload copy: hook first in the title (about 40 characters show), 3-5 hashtags, pin an easy yes/no question, link Part N to Part N+1.
+- Reuse sets from earlier parts. It saves render time and keeps the series consistent.
+
+## Don't
+
+- Don't use Roblox assets, logos or names in the video itself (generic blocky style only).
+- Don't push the voice past speed ~1.5. Part 1 at 1.9 felt rushed and only reached 21 seconds.
+- Don't put 9+ hashtags in the description.
+- Don't commit renders to git.
+
+## Known weaknesses to fix next (from reviewing Parts 1-3)
+
+- Every shot is a still picture with a slow zoom. Nothing moves: no walking, blinking, head turns or mouth movement.
+- Rooms are sparse and flat-coloured. Walls and floors have no texture or clutter, so the house reads as "test scene".
+- No music bed, just a drone and sound effects.
+- Characters are plain boxes with drawn faces. They need a little more personality (hair shapes, clothes details, accessories).
+
+## Entries
+
+### Don't Answer the Doorbell, Part 1 (Dec 16 2026)
+- 21 s, 18 stills, voice speed 1.9. First Blender video. Cycles, ~25 min for 18 stills on 4 cores.
+- Results: posted on TikTok. Numbers: not shared yet.
+
+### Don't Answer the Doorbell, Part 2 (Dec 19 2026)
+- 42 s, 23 stills, voice speed 1.35. Added stairs and bedroom sets, knock/slam/creak sounds.
+- Final render ~33 min on 4 cores.
+- Results: public on YouTube (youtube.com/shorts/e0OsFBiUU2A). Numbers: not shared yet.
+
+### Don't Answer the Doorbell, Part 3 finale (Dec 19 2026)
+- 42 s. Reuses 7 Part 2 stills; adds a car, the night porch and a wider bed. Ends with "THE END".
+- Results: not posted yet.
