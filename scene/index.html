@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>What if: job swap</title>
+<style>
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  body {
+    font-family: 'Inter', sans-serif; color: #fff;
+    background: radial-gradient(ellipse at 50% 35%, #2a3a9c 0%, #141f63 45%, #070c33 100%);
+  }
+  #bokeh, #gl, #ui { position: absolute; inset: 0; }
+  #ui > * { position: absolute; }
+  .pill {
+    left: 50%; top: 150px; transform: translateX(-50%);
+    background: rgba(8, 12, 40, .85); border: 2px solid rgba(255,255,255,.12);
+    border-radius: 18px; padding: 16px 30px; font-weight: 800; font-size: 38px;
+    letter-spacing: .5px; white-space: nowrap;
+  }
+  .pill b { color: #ffc93c; font-weight: 800; }
+  .dashes { left: 50%; top: 236px; transform: translateX(-50%); display: flex; gap: 12px; }
+  .dashes i { width: 34px; height: 7px; border-radius: 4px; background: rgba(255,255,255,.25); }
+  .dashes i.on { background: #ffc93c; }
+  .legend {
+    left: 70px; top: 1440px; font-weight: 700; font-size: 32px; display: flex; gap: 30px;
+    background: rgba(8,12,40,.7); padding: 12px 24px; border-radius: 14px;
+  }
+  .legend span::before {
+    content: ''; display: inline-block; width: 26px; height: 26px; border-radius: 6px;
+    margin-right: 12px; vertical-align: -4px; background: var(--c);
+  }
+  .title {
+    left: 70px; right: 70px; top: 330px; text-align: center; font-weight: 900;
+    font-size: 92px; line-height: 1.08; text-shadow: 0 6px 0 #000a, 0 0 40px #0008;
+  }
+  .title em { font-style: normal; color: #ffc93c; }
+  .count {
+    left: 0; right: 0; top: 520px; text-align: center; font-weight: 900; font-size: 380px;
+    color: #ffc93c; text-shadow: 0 14px 0 #0009;
+  }
+  .card {
+    left: 90px; right: 90px; top: 290px; background: rgba(8, 12, 40, .88);
+    border: 2px solid rgba(255,255,255,.12); border-radius: 28px; padding: 30px 40px 26px;
+  }
+  .card .lab { font-family: 'DejaVu Sans Mono', monospace; font-size: 26px; color: #9fb0ff; letter-spacing: 2px; }
+  .card .big { font-weight: 900; font-size: 120px; line-height: 1.05; margin-top: 8px; }
+  .card .sub { font-weight: 700; font-size: 38px; color: #dfe4ff; }
+  .card .src { font-size: 24px; color: #8d97c9; margin-top: 16px; }
+  .card .now { color: #ffc93c; }
+  .cap {
+    left: 40px; right: 40px; top: 1180px; text-align: center; font-weight: 900; font-size: 86px;
+    color: #ffc93c; -webkit-text-stroke: 3px #1a1200;
+    text-shadow: 0 6px 0 #000c, 0 0 30px #0009; line-height: 1.1;
+  }
+  .flash { inset: 0; background: #fff; }
+  .follow {
+    left: 50%; top: 1440px; transform: translateX(-50%); white-space: nowrap;
+    background: #ffc93c; color: #15103a; font-weight: 900; font-size: 46px;
+    padding: 20px 40px; border-radius: 20px;
+  }
+</style>
+</head>
+<body>
+<canvas id="bokeh" width="1080" height="1920"></canvas>
+<canvas id="gl"></canvas>
+<div id="ui">
+  <div class="pill" id="pill"></div>
+  <div class="dashes" id="dashes"><i></i><i></i><i></i><i></i></div>
+  <div class="legend" id="legend"><span style="--c:#4da3ff">men</span><span style="--c:#ff6b8b">women</span></div>
+  <div class="title" id="title">What if men and women <em>swapped jobs</em> for 24 hours?</div>
+  <div class="count" id="count"></div>
+  <div class="card" id="card">
+    <div class="lab" id="cardLab"></div>
+    <div class="big" id="cardBig"></div>
+    <div class="sub" id="cardSub"></div>
+    <div class="src" id="cardSrc"></div>
+  </div>
+  <div class="cap" id="cap"></div>
+  <div class="follow" id="follow">Follow for more what-ifs</div>
+  <div class="flash" id="flash"></div>
+</div>
+
+<script type="module">
+import * as THREE from './three.module.js';
+
+// ---------- helpers ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const smooth = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const backOut = (x) => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; };
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const R = rng(42);
+
+// ---------- facts (BLS 2024) ----------
+const SRC_CPS = 'Source: U.S. Bureau of Labor Statistics, Current Population Survey, 2024';
+const SRC_ATUS = 'Source: U.S. Bureau of Labor Statistics, American Time Use Survey, 2024';
+
+// ---------- bokeh background (static) ----------
+{
+  const c = document.getElementById('bokeh').getContext('2d');
+  const r = rng(7);
+  for (let i = 0; i < 90; i++) {
+    const x = r() * 1080, y = r() * 1920, s = 2 + r() * 7;
+    const hue = [45, 330, 200, 270][Math.floor(r() * 4)];
+    c.fillStyle = `hsla(${hue}, 90%, 70%, ${0.15 + r() * 0.35})`;
+    c.beginPath(); c.arc(x, y, s, 0, Math.PI * 2); c.fill();
+  }
+}
+
+// ---------- three setup ----------
+const canvas = document.getElementById('gl');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(1080, 1920, false);
+canvas.style.width = '1080px'; canvas.style.height = '1920px';
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0x141f63, 45, 95);
+const camera = new THREE.PerspectiveCamera(42, 1080 / 1920, 0.1, 300);
+
+scene.add(new THREE.HemisphereLight(0xc8d4ff, 0x1a1f50, 1.5));
+const sun = new THREE.DirectionalLight(0xffffff, 2.2);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -16, right: 16, top: 16, bottom: -16, near: 1, far: 80 });
+scene.add(sun, sun.target);
+
+const M = {};
+const mat = (hex) => (M[hex] ??= new THREE.MeshLambertMaterial({ color: hex }));
+const boxGeo = new THREE.BoxGeometry(1, 1, 1);
+function box(w, h, d, color, x = 0, y = 0, z = 0, parent = scene) {
+  const m = new THREE.Mesh(boxGeo, mat(color));
+  m.scale.set(w, h, d); m.position.set(x, y, z);
+  m.castShadow = true; m.receiveShadow = true;
+  parent.add(m); return m;
+}
+
+// ground grid
+{
+  const g = new THREE.Mesh(new THREE.PlaneGeometry(400, 200), new THREE.MeshLambertMaterial({ color: 0x0f1950 }));
+  g.rotation.x = -Math.PI / 2; g.position.set(80, -0.01, 0); g.receiveShadow = true; scene.add(g);
+  const grid = new THREE.GridHelper(400, 200, 0x3a4fd0, 0x26359a);
+  grid.position.set(80, 0, 0); grid.material.transparent = true; grid.material.opacity = 0.5; scene.add(grid);
+}
+
+// ---------- characters ----------
+const COL = { m: 0x4da3ff, w: 0xff6b8b };
+const SKIN = [0xf1c27d, 0xc68642, 0x8d5524, 0xe0ac69, 0xffdbac, 0x6b4226];
+const HAIR = [0x2b1a10, 0x4a2c17, 0x111111, 0x7a4b25, 0xc9a24a];
+const chars = [];
+
+function makeChar(gender, x, z, opts = {}) {
+  const g = new THREE.Group();
+  const skin = SKIN[Math.floor(R() * SKIN.length)];
+  const hair = HAIR[Math.floor(R() * HAIR.length)];
+  const s = opts.scale ?? 1;
+  const legs = [-0.2, 0.2].map((lx) => {
+    const p = new THREE.Group(); p.position.set(lx, 0.9, 0); g.add(p);
+    box(0.36, 0.9, 0.4, 0x23284f, 0, -0.45, 0, p); return p;
+  });
+  const torso = box(0.9, 0.9, 0.5, COL[gender], 0, 1.35, 0, g);
+  const arms = [-0.62, 0.62].map((ax) => {
+    const p = new THREE.Group(); p.position.set(ax, 1.75, 0); g.add(p);
+    box(0.32, 0.85, 0.36, COL[gender], 0, -0.38, 0, p);
+    box(0.3, 0.18, 0.34, skin, 0, -0.86, 0, p); return p;
+  });
+  const head = new THREE.Group(); head.position.set(0, 2.1, 0); g.add(head);
+  box(0.62, 0.6, 0.6, skin, 0, 0.3, 0, head);
+  box(0.09, 0.13, 0.02, 0x111111, -0.14, 0.34, 0.31, head);
+  box(0.09, 0.13, 0.02, 0x111111, 0.14, 0.34, 0.31, head);
+  // short hair (men)
+  const short = new THREE.Group(); head.add(short);
+  box(0.66, 0.16, 0.64, hair, 0, 0.64, 0, short);
+  box(0.66, 0.22, 0.12, hair, 0, 0.5, -0.28, short);
+  // long hair (women)
+  const long = new THREE.Group(); head.add(long);
+  box(0.68, 0.18, 0.66, hair, 0, 0.66, 0, long);
+  box(0.7, 0.85, 0.16, hair, 0, 0.22, -0.3, long);
+  box(0.1, 0.6, 0.5, hair, -0.36, 0.3, -0.05, long);
+  box(0.1, 0.6, 0.5, hair, 0.36, 0.3, -0.05, long);
+  if (opts.hat) { // construction hard hat
+    box(0.74, 0.22, 0.74, 0xffd23f, 0, 0.75, 0, head);
+    box(0.84, 0.05, 0.9, 0xffd23f, 0, 0.64, 0.05, head);
+  }
+  if (opts.cap) box(0.5, 0.14, 0.4, 0xffffff, 0, 0.8, 0.05, head); // nurse cap
+  g.position.set(x, 0, z);
+  g.scale.setScalar(s);
+  g.rotation.y = opts.rot ?? 0;
+  scene.add(g);
+  const c = { g, legs, arms, torso, short, long, gender, start: gender, phase: R() * 6.28,
+    walk: opts.walk, base: new THREE.Vector3(x, 0, z), rot: opts.rot ?? 0, flips: opts.flips ?? [],
+    noGender: opts.noGender };
+  if (opts.noGender) { c.torso.material = mat(opts.shirt); c.arms.forEach(a => a.children[0].material = mat(opts.shirt)); }
+  setGender(c, gender);
+  chars.push(c);
+  return c;
+}
+function setGender(c, gnd) {
+  if (c.noGender) { c.short.visible = true; c.long.visible = false; return; }
+  c.short.visible = gnd === 'm'; c.long.visible = gnd === 'w';
+  c.torso.material = mat(COL[gnd]);
+  c.arms.forEach(a => a.children[0].material = mat(COL[gnd]));
+  c.gender = gnd;
+}
+const other = (g) => (g === 'm' ? 'w' : 'm');
+
+function updateChar(c, t) {
+  // number of flips passed -> current gender
+  let n = 0, jump = 0, spin = 0;
+  for (const f of c.flips) {
+    const k = (t - f) / 0.55;
+    if (k >= 0.5) n++;
+    if (k > 0 && k < 1) { jump = Math.sin(k * Math.PI) * 1.4; spin = smooth(k) * Math.PI * 2; }
+  }
+  const gnd = n % 2 ? other(c.start) : c.start;
+  if (gnd !== c.gender) setGender(c, gnd);
+  const sw = Math.sin(t * 6 + c.phase);
+  let x = c.base.x, z = c.base.z, rot = c.rot, swing = 0.12 * sw;
+  if (c.walk) { // walk back and forth along x
+    const w = c.walk, u = ((t * w.speed + c.phase) % (2 * w.len));
+    const dir = u < w.len ? 1 : -1;
+    x = c.base.x + (u < w.len ? u : 2 * w.len - u) - w.len / 2;
+    rot = dir > 0 ? Math.PI / 2 : -Math.PI / 2;
+    swing = 0.6 * Math.sin(t * 9 + c.phase);
+  }
+  c.g.position.set(x, jump * c.g.scale.x, z);
+  c.g.rotation.y = rot + spin;
+  c.legs[0].rotation.x = swing; c.legs[1].rotation.x = -swing;
+  c.arms[0].rotation.x = -swing; c.arms[1].rotation.x = swing;
+  c.g.position.y += Math.abs(Math.sin(t * 6 + c.phase)) * 0.04;
+}
+
+// ---------- timeline ----------
+const T = {
+  cd: 2.8, swap: 5.8,
+  sets: [
+    { x: 40, start: 7.0, flip: 8.6 },   // construction
+    { x: 80, start: 12.3, flip: 13.9 }, // hospital
+    { x: 120, start: 17.6, flip: 19.2 },// preschool
+    { x: 160, start: 22.9, flip: 24.4 },// home
+  ],
+  end: 28.2, back: 28.8, follow: 30.1, dur: 32,
+};
+
+// ---------- set 0: street ----------
+const winTex = (() => {
+  const cv = document.createElement('canvas'); cv.width = 64; cv.height = 128;
+  const c = cv.getContext('2d'); const r = rng(3);
+  c.fillStyle = '#1b2575'; c.fillRect(0, 0, 64, 128);
+  for (let y = 6; y < 124; y += 12) for (let x = 6; x < 60; x += 12) {
+    c.fillStyle = r() < 0.6 ? '#ffe08a' : '#2c3a9a'; c.fillRect(x, y, 7, 8);
+  }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace;
+  t.magFilter = THREE.NearestFilter; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t;
+})();
+function building(x, z, w, h, d) {
+  const tex = winTex.clone(); tex.needsUpdate = true; tex.repeat.set(w / 3, h / 6);
+  const m = new THREE.Mesh(boxGeo, new THREE.MeshLambertMaterial({ map: tex }));
+  m.scale.set(w, h, d); m.position.set(x, h / 2, z); m.castShadow = true; scene.add(m);
+}
+{
+  box(18, 0.3, 14, 0x3b3f63, 0, 0.15, 0);
+  for (let i = -3; i <= 3; i++) box(1.4, 0.02, 0.3, 0xffd23f, i * 2.5, 0.32, 0);
+  building(-7, -9, 5, 14, 4); building(-1, -10, 5, 19, 4); building(5, -9, 5, 11, 4);
+  building(-10, -3, 3, 8, 4); building(10, -3, 3, 9, 4);
+  for (let i = 0; i < 14; i++) {
+    const g = i % 2 ? 'm' : 'w';
+    makeChar(g, -1 + (R() - 0.5) * 2, -4 + (i % 7) * 1.3 - (i > 6 ? 0 : 0.6),
+      { walk: { len: 10 + R() * 4, speed: 1.2 + R() * 0.8 }, flips: [T.swap - 0.4 + R() * 0.5, T.back + R() * 0.5] });
+  }
+}
+
+// ---------- set 1: construction ----------
+{
+  const X = 40; const s = T.sets[0];
+  box(16, 0.3, 13, 0xc98d4f, X, 0.15, 0);
+  for (let i = 0; i < 4; i++) { // scaffold
+    box(0.2, 7, 0.2, 0x8a93b8, X - 6 + i * 3, 3.5, -5);
+  }
+  box(9.4, 0.25, 1.4, 0x8a93b8, X - 1.5, 3.5, -5); box(9.4, 0.25, 1.4, 0x8a93b8, X - 1.5, 6.8, -5);
+  for (let i = 0; i < 5; i++) box(5, 0.35, 0.5, 0xd9622b, X + 5, 0.5 + i * 0.36, -3 + (i % 2) * 0.2);
+  [[-7, 4], [7, 4], [-7, -1], [7.2, 1]].forEach(([dx, dz]) => {
+    const cone = new THREE.Mesh(new THREE.ConeGeometry(0.35, 0.9, 12), mat(0xff7a1a));
+    cone.position.set(X + dx, 0.75, dz); cone.castShadow = true; scene.add(cone);
+  });
+  // 20 workers; 1 woman (illustrative of 3.5%)
+  let i = 0;
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 5; c++) {
+    const g = i === 7 ? 'w' : 'm';
+    makeChar(g, X - 5 + c * 2.4 + (r % 2) * 0.6, -1.5 + r * 1.8, { hat: true, rot: (R() - 0.5) * 0.6,
+      flips: [s.flip + i * 0.03 + R() * 0.15] });
+    i++;
+  }
+}
+
+// ---------- set 2: hospital ----------
+{
+  const X = 80; const s = T.sets[1];
+  box(16, 0.3, 13, 0xdfe8f2, X, 0.15, 0);
+  box(16, 6, 0.6, 0xf4f7fb, X, 3.3, -6.2);
+  box(2.4, 0.7, 0.3, 0xe63946, X, 4.6, -5.8); box(0.7, 2.4, 0.3, 0xe63946, X, 4.6, -5.8);
+  for (let i = 0; i < 4; i++) {
+    const bx = X - 6 + i * 4;
+    box(2, 0.6, 3.4, 0xffffff, bx, 0.8, -3.6); box(2, 0.25, 2.2, 0x6aa9ff, bx, 1.2, -3.1);
+    box(1.6, 0.25, 0.8, 0xffffff, bx, 1.2, -4.8);
+  }
+  // 15 nurses: 13 women, 2 men (86.8%)
+  let i = 0;
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) {
+    const g = (i === 3 || i === 11) ? 'm' : 'w';
+    makeChar(g, X - 5 + c * 2.5 + (r % 2) * 0.5, 0.2 + r * 1.9, { cap: true, rot: (R() - 0.5) * 0.6,
+      flips: [s.flip + i * 0.035 + R() * 0.15] });
+    i++;
+  }
+}
+
+// ---------- set 3: preschool ----------
+{
+  const X = 120; const s = T.sets[2];
+  box(16, 0.3, 13, 0x8fd18a, X, 0.15, 0);
+  box(16, 5, 0.6, 0xfff1c9, X, 2.8, -6.2);
+  const bc = [0xff5d5d, 0x4da3ff, 0xffd23f, 0x7bd389, 0xb084ff];
+  for (let i = 0; i < 12; i++) box(0.8, 0.8, 0.8, bc[i % 5], X - 7 + (i % 4) * 0.9 + (i > 7 ? 13 : 0), 0.7 + Math.floor((i % 8) / 4) * 0.8, -4.8 + (i > 7 ? 0.6 : 0));
+  box(5, 0.2, 2.6, 0xffffff, X, 1.0, -2.8);
+  [-2, 0, 2].forEach(d => box(0.3, 0.7, 0.3, 0xffffff, X + d, 0.6, -2.8));
+  // kids (not part of the swap)
+  for (let i = 0; i < 10; i++) {
+    makeChar('m', X - 5.5 + (i % 5) * 2.7, i < 5 ? -1.0 : 4.6, { scale: 0.55, noGender: true,
+      shirt: [0xffd23f, 0x7bd389, 0xb084ff][i % 3], rot: i < 5 ? 0 : Math.PI * 0.9 });
+  }
+  // 10 teachers: 96.8% of 10 rounds to all 10 women
+  for (let i = 0; i < 10; i++) {
+    const g = 'w';
+    makeChar(g, X - 5.6 + (i % 5) * 2.8, i < 5 ? 1.0 : 2.8, { rot: (R() - 0.5) * 0.6,
+      flips: [s.flip + i * 0.04 + R() * 0.15] });
+  }
+}
+
+// ---------- set 4: home ----------
+const bars = [];
+{
+  const X = 160; const s = T.sets[3];
+  box(16, 0.3, 13, 0xb07a4a, X, 0.15, 0);
+  box(16, 5, 0.6, 0xe9d8c4, X, 2.8, -6.2); box(0.6, 5, 9, 0xe9d8c4, X - 7.7, 2.8, -1.8);
+  box(5, 1.8, 1.4, 0xf4f4f4, X - 4.2, 1.2, -5.0); box(1.2, 0.15, 0.8, 0x9aa3b5, X - 4.6, 2.15, -5.0); // kitchen
+  box(4, 1, 1.6, 0x6b5bd2, X + 3.5, 0.8, -4.6); box(4, 1.2, 0.5, 0x5a4bc0, X + 3.5, 1.5, -5.3); // sofa
+  const a = makeChar('w', X - 1.8, -1.8, { rot: 0.25, flips: [s.flip] });
+  const b = makeChar('m', X + 1.8, -1.8, { rot: -0.25, flips: [s.flip + 0.1] });
+  // bars of daily housework hours: women 2.34, men 1.67
+  [[a, 2.34, X - 3.9], [b, 1.67, X + 3.9]].forEach(([c, h, bx]) => {
+    const m = box(1.3, 1, 1.3, COL[c.gender], bx, 0, -1.8); bars.push({ m, c, h });
+  });
+}
+
+// ---------- camera ----------
+const camPos = new THREE.Vector3(), camLook = new THREE.Vector3();
+function camFor(x) { return [new THREE.Vector3(x, 15, 21), new THREE.Vector3(x, 4.6, 0)]; }
+function cameraAt(t) {
+  const stops = [{ t: 0, x: 0 }, ...T.sets.map(s => ({ t: s.start, x: s.x })), { t: T.end, x: 0 }];
+  const i = stops.findLastIndex(s => t >= s.t), n = stops[i + 1];
+  let x = stops[i].x;
+  if (n && t > n.t - 0.9) x = lerp(stops[i].x, n.x, smooth((t - (n.t - 0.9)) / 0.9));
+  const [p, l] = camFor(x);
+  // slow push-in within each stop
+  const drift = Math.sin(t * 0.4) * 1.2;
+  p.x += drift; p.z -= (t % 5.3) * 0.2;
+  camera.position.copy(p); camera.lookAt(l);
+  sun.position.set(x + 10, 25, 14); sun.target.position.set(x, 0, 0);
+}
+
+// ---------- UI ----------
+const $ = (id) => document.getElementById(id);
+const show = (id, o, ty = 0, sc = 1) => { const e = $(id); e.style.opacity = o; e.style.translate = `0 ${ty}px`; e.style.scale = sc; };
+function clock(t) {
+  const mins = Math.round(lerp(8 * 60, 23 * 60 + 59, clamp(t / T.back)));
+  const h = Math.floor(mins / 60), m = mins % 60, ap = h >= 12 ? 'PM' : 'AM';
+  return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${ap}`;
+}
+const CARDS = [
+  { lab: 'CONSTRUCTION LABORERS', a: 3.5, b: 96.5, src: SRC_CPS, name: 'CONSTRUCTION' },
+  { lab: 'REGISTERED NURSES', a: 86.8, b: 13.2, src: SRC_CPS, name: 'HOSPITAL' },
+  { lab: 'PRESCHOOL & KINDERGARTEN TEACHERS', a: 96.8, b: 3.2, src: SRC_CPS, name: 'PRESCHOOL' },
+  { lab: 'HOUSEWORK PER DAY (CHORES, COOKING, CLEANING)', home: true, src: SRC_ATUS, name: 'HOME' },
+];
+const CAPS = [
+  ['Construction sites…', '…are now almost all women'],
+  ['Hospitals…', '…mostly men in scrubs'],
+  ['Preschools…', '…nearly every teacher is a man'],
+  ['And at home…', '…the chores swap too'],
+];
+function cardHTML(i, t) {
+  const c = CARDS[i], s = T.sets[i];
+  const k = smooth((t - s.flip - 0.2) / 0.7);
+  if (c.home) {
+    const after = k > 0.5;
+    return { big: after ? `<span class="now">Men 2.3 h</span>` : `Women 2.3 h`,
+      sub: after ? `Women 1.7 h · today` : `Men 1.7 h · normally` };
+  }
+  const v = lerp(c.a, c.b, k);
+  return { big: `<span class="${k > 0 ? 'now' : ''}">${v.toFixed(1)}%</span>`,
+    sub: k > 0 ? 'women · today' : 'women · normally' };
+}
+
+function updateUI(t) {
+  // which segment
+  let seg = -1; T.sets.forEach((s, i) => { if (t >= s.start && t < (T.sets[i + 1]?.start ?? T.end)) seg = i; });
+  const intro = t < T.swap, outro = t >= T.end;
+  $('pill').innerHTML = `${clock(t)} · <b>${intro ? 'NORMAL DAY' : outro ? 'MIDNIGHT' : seg < 0 ? 'SWAP!' : CARDS[seg].name}</b>`;
+  [...$('dashes').children].forEach((d, i) => d.classList.toggle('on', seg >= i || outro));
+  show('dashes', intro ? 0 : 1);
+  show('legend', t >= T.follow - 0.3 ? 1 - smooth((t - T.follow + 0.3) / 0.3) : 1);
+  // title
+  const tIn = backOut(t / 0.6), tOut = 1 - smooth((t - 2.4) / 0.4);
+  show('title', Math.min(clamp(t / 0.3), tOut), (1 - tIn) * 80);
+  // countdown
+  let cnt = ''; let co = 0, cs = 1;
+  if (t >= T.cd && t < T.swap) { const k = t - T.cd; const n = 3 - Math.floor(k); const f = k % 1; cnt = n; co = 1 - smooth((f - 0.7) / 0.3); cs = lerp(1.5, 1, backOut(f / 0.35)); }
+  $('count').textContent = cnt; show('count', co, 0, cs);
+  // flash at swap
+  show('flash', 0.85 * (1 - smooth((t - T.swap) / 0.35)) * (t >= T.swap ? 1 : 0));
+  // card
+  if (seg >= 0) {
+    const s = T.sets[seg]; const segEnd = T.sets[seg + 1]?.start ?? T.end;
+    const o = Math.min(smooth((t - s.start - 0.1) / 0.35), 1 - smooth((t - segEnd + 1.0) / 0.3));
+    const h = cardHTML(seg, t);
+    $('cardLab').textContent = CARDS[seg].lab; $('cardBig').innerHTML = h.big; $('cardSub').textContent = h.sub; $('cardSrc').textContent = CARDS[seg].src;
+    show('card', o, (1 - backOut((t - s.start) / 0.5)) * -40);
+    const after = t >= s.flip + 0.3;
+    const capK = after ? (t - s.flip - 0.3) : (t - s.start - 0.2);
+    $('cap').textContent = CAPS[seg][after ? 1 : 0];
+    show('cap', Math.min(smooth(capK / 0.25), 1 - smooth((t - segEnd + 1.0) / 0.25)), 0, lerp(0.8, 1, backOut(capK / 0.35)));
+  } else {
+    show('card', 0);
+    if (outro) {
+      const k = t - T.end;
+      $('cap').textContent = k < 1.4 ? 'Midnight. Back to normal…' : '…or should some of it stay?';
+      const kk = k < 1.4 ? k : k - 1.4;
+      show('cap', smooth(kk / 0.25) * (k < 1.4 ? 1 - smooth((k - 1.2) / 0.2) : 1), 0, lerp(0.8, 1, backOut(kk / 0.35)));
+    } else show('cap', 0);
+  }
+  show('follow', smooth((t - T.follow) / 0.3), (1 - backOut((t - T.follow) / 0.5)) * 60);
+}
+
+window.renderFrame = (t) => {
+  chars.forEach(c => updateChar(c, t));
+  bars.forEach(b => {
+    const grow = smooth((t - T.sets[3].start - 0.3) / 0.8);
+    const h = b.h * 1.6 * grow + 0.01;
+    b.m.scale.y = h; b.m.position.y = 0.3 + h / 2;
+    b.m.material = mat(COL[b.c.gender]);
+  });
+  // home: after swap the person now doing 2.3h is the one shown as a man; bars follow characters
+  cameraAt(t);
+  updateUI(t);
+  renderer.render(scene, camera);
+};
+window.ready = true;
+window.renderFrame(0);
+</script>
+</body>
+</html>

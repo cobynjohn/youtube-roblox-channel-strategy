@@ -1,0 +1,6 @@
+[
+ {"say": "Every night, at exactly three thirty-three,", "show": "Every night, at exactly 3:33,", "pause": 0.5},
+ {"say": "the streetlights on my street turn off.", "pause": 0.15},
+ {"say": "One. By. One.", "speed": 0.8, "pause": 0.3},
+ {"say": "Except the one outside my house.", "pause": 0.6}
+]

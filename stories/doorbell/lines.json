@@ -1,0 +1,16 @@
+[
+ {"say": "My mom left me one rule before her night shift.", "pause": 0.4},
+ {"say": "If the doorbell rings after midnight, don't open the door.", "sfx": [["lock", 1.6]]},
+ {"say": "I said okay. I didn't really think about it.", "pause": 0.2},
+ {"say": "Then the clock hit twelve.", "show": "Then the clock hit 12:00.", "sfx": [["whoosh", 0.2], ["boom", 0.9]]},
+ {"say": "Ding. Dong.", "speed": 1.2, "pause": 0.2, "sfx": [["doorbell", 0.0]]},
+ {"say": "I froze.", "speed": 1.4, "sfx": [["heartbeat", 0.1]]},
+ {"say": "I crept to the door and looked through the peephole.", "sfx": [["steps", 0.0]]},
+ {"say": "It was my mom. Smiling. Waving at me.", "sfx": [["sting", 0.3]]},
+ {"say": "Honey, I forgot my keys. Let me in.", "pause": 0.2},
+ {"say": "My hand was on the lock, when my phone buzzed.", "sfx": [["buzz", 1.0]]},
+ {"say": "A text from Mom. Still at work. Did you lock the door?", "show": "A text from Mom: \"Still at work. Did you lock the door?\""},
+ {"say": "I looked back through the peephole.", "sfx": [["heartbeat", 0.0]]},
+ {"say": "She wasn't smiling anymore.", "speed": 1.5, "pause": 0.3, "sfx": [["boom", 0.6], ["sting", 0.6]]},
+ {"say": "Ding. Dong.", "speed": 1.2, "pause": 0.4, "sfx": [["doorbell", 0.0]], "tail": 2.2}
+]

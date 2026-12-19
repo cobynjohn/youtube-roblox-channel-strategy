@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>The Streetlights</title>
+<style>
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #05070f; }
+  #gl, #vig, #ui { position: absolute; inset: 0; }
+  #vig { background: radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0,0,0,.55) 100%); pointer-events: none; }
+  #word {
+    position: absolute; left: 0; right: 0; top: 1300px; text-align: center;
+    font-family: 'Inter'; font-weight: 900; font-size: 118px; letter-spacing: -1px;
+    color: #ffe14d; -webkit-text-stroke: 5px #120d00; paint-order: stroke fill;
+    text-shadow: 0 8px 0 rgba(0,0,0,.6), 0 0 40px rgba(0,0,0,.7);
+  }
+  #black { position: absolute; inset: 0; background: #000; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="vig"></div>
+<div id="ui"><div id="word"></div></div>
+<div id="black"></div>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const W = 1080, H = 1920;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const smooth = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const backOut = (x) => { x = clamp(x); const c = 2.2; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; };
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+const WORDS = await (await fetch('../audio/words.json')).json();
+
+// ---------- renderer ----------
+const canvas = document.getElementById('gl');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+const boxGeo = new THREE.BoxGeometry(1, 1, 1);
+const mats = {};
+const std = (hex, o = {}) => (mats[hex + JSON.stringify(o)] ??= new THREE.MeshStandardMaterial({ color: hex, roughness: 0.85, ...o }));
+function box(parent, w, h, d, m, x = 0, y = 0, z = 0) {
+  const b = new THREE.Mesh(boxGeo, typeof m === 'number' ? std(m) : m);
+  b.scale.set(w, h, d); b.position.set(x, y, z); b.castShadow = b.receiveShadow = true; parent.add(b); return b;
+}
+function canvasTex(w, h, draw, rep = [1, 1]) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...rep); t.anisotropy = 4; return t;
+}
+const glowTex = canvasTex(128, 128, (c) => {
+  const g = c.createRadialGradient(64, 64, 0, 64, 64, 64);
+  g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.35, 'rgba(255,255,255,.35)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+  c.fillStyle = g; c.fillRect(0, 0, 128, 128);
+});
+const sidingTex = (base, line) => canvasTex(64, 64, (c) => { c.fillStyle = base; c.fillRect(0, 0, 64, 64); c.fillStyle = line; for (let y = 0; y < 64; y += 8) c.fillRect(0, y, 64, 2); });
+
+// ---------- character with drawn face ----------
+function makeFace() {
+  const c = document.createElement('canvas'); c.width = c.height = 256;
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+  return { c, ctx: c.getContext('2d'), tex };
+}
+function drawFace(f, skin, e) {
+  // e: { open 0..1.4, pupil 0.4..1, brow -1(angry)..1(worried), mouth 0..1, lookX, lookY }
+  const g = f.ctx; g.fillStyle = skin; g.fillRect(0, 0, 256, 256);
+  for (const s of [-1, 1]) {
+    const cx = 128 + s * 52, cy = 118, ew = 40, eh = 44 * e.open;
+    g.fillStyle = '#fff'; g.beginPath(); g.ellipse(cx, cy, ew / 2 + 4, Math.max(2, eh / 2 + 4), 0, 0, 6.29); g.fill();
+    g.fillStyle = '#111'; const pr = 13 * e.pupil;
+    g.beginPath(); g.ellipse(cx + e.lookX * 8, cy + e.lookY * 6, pr, Math.min(pr, Math.max(1, eh / 2)), 0, 0, 6.29); g.fill();
+    g.fillStyle = '#fff'; g.beginPath(); g.arc(cx + e.lookX * 8 + 4, cy + e.lookY * 6 - 5, 3.5 * e.pupil, 0, 6.29); g.fill();
+    // brow
+    g.save(); g.translate(cx, cy - 40 - e.open * 6 - Math.max(0, e.brow) * 6); g.rotate(s * e.brow * 0.35);
+    g.fillStyle = '#2a1a10'; g.fillRect(-26, -7, 52, 13); g.restore();
+  }
+  g.fillStyle = '#3a1410';
+  if (e.mouth > 0.08) { g.beginPath(); g.ellipse(128, 196, 14 + e.mouth * 6, 6 + e.mouth * 20, 0, 0, 6.29); g.fill(); }
+  else { g.fillRect(106, 192, 44, 7); }
+  f.tex.needsUpdate = true;
+}
+function makeChar(parent, { skin = '#e0ac69', shirt = 0xe0662a, pants = 0x2d3550, hair = 0x3b2414 }) {
+  const g = new THREE.Group(); parent.add(g);
+  const skinM = std(new THREE.Color(skin).getHex());
+  box(g, 0.5, 1.0, 0.5, pants, -0.27, 0.5, 0); box(g, 0.5, 1.0, 0.5, pants, 0.27, 0.5, 0);
+  box(g, 1.1, 1.05, 0.56, shirt, 0, 1.55, 0);
+  const arms = [-0.8, 0.8].map(x => { const p = new THREE.Group(); p.position.set(x, 2.0, 0); g.add(p); box(p, 0.48, 1.0, 0.5, shirt, 0, -0.45, 0); box(p, 0.46, 0.22, 0.48, skinM, 0, -1.0, 0); return p; });
+  const head = new THREE.Group(); head.position.set(0, 2.1, 0); g.add(head);
+  const face = makeFace();
+  const faceM = new THREE.MeshStandardMaterial({ map: face.tex, roughness: 0.8 });
+  const hm = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.9, 0.9), [skinM, skinM, skinM, skinM, faceM, skinM]);
+  hm.position.y = 0.45; hm.castShadow = hm.receiveShadow = true; head.add(hm);
+  box(head, 1.02, 0.28, 0.98, hair, 0, 0.98, -0.02); box(head, 1.02, 0.6, 0.2, hair, 0, 0.62, -0.42);
+  for (let i = 0; i < 5; i++) box(head, 0.24, 0.2, 0.24, hair, -0.38 + i * 0.19, 1.14, 0.3 - (i % 2) * 0.1);
+  return { g, head, arms, face, skin };
+}
+
+// ======================================================================
+// SHOT A: the street
+// ======================================================================
+function buildStreet() {
+  const s = new THREE.Scene();
+  s.background = new THREE.Color(0x070a1c);
+  s.fog = new THREE.FogExp2(0x16204a, 0.022);
+  s.background = new THREE.Color(0x111a40);
+  s.add(new THREE.HemisphereLight(0x5a74d8, 0x0a0a14, 1.1));
+  const moon = new THREE.DirectionalLight(0x8fa4ff, 1.4); moon.position.set(-20, 30, -10); s.add(moon);
+  const R = rng(11);
+  // road, sidewalks, lane marks
+  box(s, 8, 0.1, 200, std(0x15161d, { roughness: 0.35, metalness: 0.2 }), 0, -0.05, -80);
+  for (const sx of [-1, 1]) {
+    box(s, 3, 0.3, 200, 0x3b3d48, sx * 5.5, 0.1, -80);
+    box(s, 0.2, 0.32, 200, 0x55576a, sx * 4.1, 0.12, -80);
+    box(s, 12, 0.12, 200, 0x10241a, sx * 13, 0.05, -80); // lawns
+  }
+  for (let z = 4; z > -180; z -= 6) box(s, 0.18, 0.02, 2.6, std(0xd9d2a0, { emissive: 0x2a2610 }), 0, 0.01, z);
+  // houses
+  const sid = [sidingTex('#5b4e6b', '#3f3550'), sidingTex('#5d6b78', '#414c57'), sidingTex('#7a5a4a', '#553e33'), sidingTex('#46566b', '#313d4d')];
+  const roofM = std(0x231a22);
+  const warm = std(0xffb35c, { emissive: 0xff9a3c, emissiveIntensity: 2.2 });
+  const darkWin = std(0x10131f, { roughness: 0.2, metalness: 0.5 });
+  for (const sx of [-1, 1]) for (let i = 0; i < 12; i++) {
+    const z = 2 - i * 11 + (sx > 0 ? 5 : 0), x = sx * 13.5;
+    const h = new THREE.Group(); h.position.set(x, 0, z); s.add(h);
+    const m = new THREE.MeshStandardMaterial({ map: sid[(i + (sx > 0 ? 2 : 0)) % 4], roughness: 0.9 });
+    box(h, 7, 5, 8, m, 0, 2.5, 0);
+    const roof = new THREE.Mesh(new THREE.CylinderGeometry(4.9, 4.9, 8.6, 3, 1), roofM);
+    roof.rotation.x = Math.PI / 2; roof.rotation.y = Math.PI / 2; roof.rotation.z = Math.PI / 2;
+    roof.scale.set(1, 1, 0.55); roof.position.y = 5 + 1.3; roof.castShadow = true; h.add(roof);
+    // windows facing street
+    for (const wz of [-2, 2]) for (const wy of [1.7, 3.6]) {
+      const lit = R() < 0.12 && !(sx < 0 && i === 1);
+      box(h, 0.12, 1.1, 1.2, lit ? warm : darkWin, -sx * 3.52, wy, wz);
+      box(h, 0.14, 1.3, 0.12, 0xd8d4c8, -sx * 3.53, wy, wz - 0.66); box(h, 0.14, 1.3, 0.12, 0xd8d4c8, -sx * 3.53, wy, wz + 0.66);
+    }
+    box(h, 0.15, 2.2, 1.3, 0x3a2418, -sx * 3.53, 1.1, 0); // door
+    // trees between houses
+    if (R() < 0.7) {
+      const tz = z - 5.5;
+      box(s, 0.4, 2.5, 0.4, 0x2a1d14, sx * 10, 1.25, tz);
+      const leaf = std([0x1b3a2a, 0x23402c, 0x3a2546][Math.floor(R() * 3)]);
+      box(s, 2.6, 2.2, 2.6, leaf, sx * 10, 3.4, tz); box(s, 1.8, 1.4, 1.8, leaf, sx * 10, 4.9, tz);
+    }
+  }
+  // street lamps
+  const lamps = [];
+  const poleM = std(0x2b2d36, { metalness: 0.6, roughness: 0.4 });
+  for (let i = 0; i < 9; i++) for (const sx of [-1, 1]) {
+    const z = 1 - i * 13 + (sx > 0 ? -6.5 : 0);
+    const g = new THREE.Group(); g.position.set(sx * 4.6, 0, z); s.add(g);
+    box(g, 0.18, 5.2, 0.18, poleM, 0, 2.6, 0);
+    box(g, 1.3, 0.12, 0.12, poleM, -sx * 0.6, 5.15, 0);
+    box(g, 0.6, 0.22, 0.45, poleM, -sx * 1.15, 5.05, 0);
+    const bulbM = new THREE.MeshStandardMaterial({ color: 0xffd08a, emissive: 0xffb04a, emissiveIntensity: 6 });
+    const bulb = box(g, 0.42, 0.1, 0.3, bulbM, -sx * 1.15, 4.92, 0); bulb.castShadow = false;
+    const light = new THREE.PointLight(0xffa450, 30, 16, 1.6); light.position.set(-sx * 1.15, 4.6, 0); g.add(light);
+    // light pool on ground + halo
+    const pool = new THREE.Mesh(new THREE.PlaneGeometry(7, 7), new THREE.MeshBasicMaterial({ map: glowTex, color: 0xff9a40, transparent: true, opacity: 0.35, blending: THREE.AdditiveBlending, depthWrite: false }));
+    pool.rotation.x = -Math.PI / 2; pool.position.set(-sx * 1.15, 0.03, 0); g.add(pool);
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, color: 0xffb060, transparent: true, opacity: 0.4, blending: THREE.AdditiveBlending, depthWrite: false }));
+    halo.scale.set(1.8, 1.8, 1); halo.position.set(-sx * 1.15, 4.8, 0); g.add(halo);
+    const cone = new THREE.Mesh(new THREE.ConeGeometry(2.4, 4.6, 24, 1, true), new THREE.MeshBasicMaterial({ color: 0xff9d48, transparent: true, opacity: 0.022, blending: THREE.AdditiveBlending, depthWrite: false }));
+    cone.position.set(-sx * 1.15, 2.6, 0); g.add(cone);
+    lamps.push({ g, bulbM, light, pool, halo, cone, z, sx, off: Infinity });
+  }
+  // the house lamp is the nearest one on the left: it never goes off
+  lamps.sort((a, b) => a.z - b.z); // far first
+  const houseLamp = lamps.find(l => l.sx < 0 && l.z === -12);
+  const others = lamps.filter(l => l !== houseLamp);
+  const wt = (w) => WORDS.words.find(x => x.w.replace(/\W/g, '').toLowerCase() === w).t;
+  const offT = wt('off'), b1 = WORDS.words.filter(x => x.w === 'One.');
+  const byT = WORDS.words.find(x => x.w === 'By.').t;
+  // last 3 (nearest) hit on "One. By. One."; the rest ripple from far to near before that
+  const near = others.slice(-3), far = others.slice(0, -3);
+  far.forEach((l, i) => l.off = offT - 0.9 + i * (1.2 / far.length));
+  near[0].off = b1[0].t; near[1].off = byT; near[2].off = b1[1].t;
+  // dust motes
+  const N = 500, pos = new Float32Array(N * 3), r2 = rng(5);
+  for (let i = 0; i < N; i++) { pos[i * 3] = (r2() - 0.5) * 10; pos[i * 3 + 1] = r2() * 6; pos[i * 3 + 2] = 4 - r2() * 30; }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const dust = new THREE.Points(pg, new THREE.PointsMaterial({ size: 0.05, map: glowTex, color: 0xffd9a0, transparent: true, opacity: 0.7, blending: THREE.AdditiveBlending, depthWrite: false }));
+  s.add(dust);
+  const cam = new THREE.PerspectiveCamera(48, W / H, 0.1, 400);
+  return { scene: s, cam, lamps, dust, base: pos.slice(),
+    update(t) {
+      for (const l of lamps) {
+        const k = t - l.off;
+        // flicker for 0.25 s, then off
+        let on = 1;
+        if (k > -0.25 && k < 0) on = (Math.sin(t * 90 + l.z) > 0.2) ? 1 : 0.15;
+        if (k >= 0) on = 0;
+        l.bulbM.emissiveIntensity = 6 * on + 0.02; l.light.intensity = 30 * on;
+        l.pool.material.opacity = 0.35 * on; l.halo.material.opacity = 0.4 * on; l.cone.material.opacity = 0.022 * on;
+      }
+      // house lamp: slight hum flicker for life
+      houseLamp.bulbM.emissiveIntensity = 6 + Math.sin(t * 37) * 0.3;
+      const p = dust.geometry.attributes.position;
+      for (let i = 0; i < N; i++) { p.array[i * 3 + 1] = (this.base[i * 3 + 1] + t * 0.12 + Math.sin(t + i) * 0.05) % 6; p.array[i * 3] = this.base[i * 3] + Math.sin(t * 0.4 + i) * 0.2; }
+      p.needsUpdate = true;
+      // slow push down the street, low and slightly off-center
+      const k = t / 7.2;
+      cam.position.set(lerp(1.4, 0.9, k) + Math.sin(t * 0.7) * 0.05, lerp(2.0, 1.75, k) + Math.sin(t * 1.1) * 0.03, lerp(9, 5.5, k));
+      cam.lookAt(-0.8, 2.8, -30);
+    } };
+}
+
+// ======================================================================
+// SHOT B: close-up at the window, lit by the one lamp still on
+// ======================================================================
+function buildWindow() {
+  const s = new THREE.Scene();
+  s.background = new THREE.Color(0x04060e);
+  s.fog = new THREE.Fog(0x04060e, 8, 22);
+  s.add(new THREE.HemisphereLight(0x2b3a7a, 0x000000, 0.25));
+  // exterior wall with a window hole (opening 3 wide x 3 tall, centered at y=3)
+  const wallM = new THREE.MeshStandardMaterial({ map: sidingTex('#4d5a6b', '#36404e'), roughness: 0.9 });
+  wallM.map.repeat.set(3, 3);
+  box(s, 4, 9, 0.4, wallM, -3.5, 3, 0); box(s, 4, 9, 0.4, wallM, 3.5, 3, 0);
+  box(s, 3, 3.4, 0.4, wallM, 0, 6.2, 0); box(s, 3, 1.6, 0.4, wallM, 0, 0.7, 0);
+  const trim = 0x8f897c;
+  box(s, 3.5, 0.25, 0.6, trim, 0, 1.55, 0.15); box(s, 3.4, 0.2, 0.5, trim, 0, 4.5, 0.1);
+  box(s, 0.2, 3.1, 0.5, trim, -1.6, 3.0, 0.1); box(s, 0.2, 3.1, 0.5, trim, 1.6, 3.0, 0.1);
+  const glass = new THREE.Mesh(new THREE.PlaneGeometry(3.1, 3.0), new THREE.MeshStandardMaterial({ color: 0x9fb4ff, transparent: true, opacity: 0.08, roughness: 0.05, metalness: 0.9 }));
+  glass.position.set(0, 3, 0.02); s.add(glass);
+  // dark room behind
+  box(s, 12, 0.2, 10, 0x1a1420, 0, 1.4, -5); box(s, 12, 8, 0.2, 0x1c1a2e, 0, 4, -8);
+  // hero behind the glass
+  const hero = makeChar(s, { skin: '#e0ac69' });
+  hero.g.position.set(0.1, 0.55, -0.9);
+  hero.arms.forEach((a, i) => { a.rotation.x = -1.2; a.rotation.z = (i ? -1 : 1) * 0.25; });
+  // warm lamp light from outside, low and to the right
+  const lamp = new THREE.SpotLight(0xffa04a, 45, 30, 0.5, 0.7, 1.5);
+  lamp.position.set(3.5, 0.5, 7); lamp.target.position.set(0, 3, -1); lamp.castShadow = true;
+  lamp.shadow.mapSize.set(1024, 1024); s.add(lamp, lamp.target);
+  const rim = new THREE.PointLight(0x4f6bff, 8, 10, 1.5); rim.position.set(-1.5, 4, -3.5); s.add(rim);
+  const cam = new THREE.PerspectiveCamera(36, W / H, 0.1, 100);
+  return { scene: s, cam, hero, lamp,
+    update(t, t0) {
+      const k = t - t0;
+      const wHouse = WORDS.words.find(x => x.w.startsWith('house')).t;
+      const scare = smooth((t - (wHouse - 0.25)) / 0.25);
+      const blink = (k > 0.5 && k < 0.62) ? 0.1 : 1;
+      drawFace(hero.face, hero.skin, {
+        open: lerp(0.85, 1.35, scare) * blink, pupil: lerp(1, 0.55, scare), brow: lerp(0.5, 1, scare),
+        mouth: lerp(0, 0.85, scare), lookX: lerp(0.35, 0, smooth(k / 1.2)), lookY: 0.5,
+      });
+      hero.head.rotation.y = lerp(0.25, 0, smooth(k / 1.2)) ; hero.head.rotation.x = 0.12 - scare * 0.08;
+      hero.head.position.y = 2.1 - scare * 0.04 + Math.sin(t * 2) * 0.01;
+      lamp.intensity = 45 + Math.sin(t * 37) * 2;
+      // slow push in, slightly below eye level
+      cam.position.set(lerp(0.55, 0.3, smooth(k / 3)), lerp(3.0, 3.25, k / 3), lerp(7.6, 5.6, smooth(k / 3)) - scare * 0.4);
+      cam.lookAt(0.12, 3.15, -0.6);
+    } };
+}
+
+const A = buildStreet(), B = buildWindow();
+const composer = new EffectComposer(renderer);
+const rpass = new RenderPass(A.scene, A.cam); composer.addPass(rpass);
+composer.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), 0.55, 0.5, 0.85));
+composer.addPass(new OutputPass());
+
+const CUT = WORDS.words.find(x => x.w === 'Except').t - 0.2;
+const wordEl = document.getElementById('word'), black = document.getElementById('black');
+
+window.renderFrame = (t) => {
+  const shot = t < CUT ? A : B;
+  shot.update(t, CUT);
+  rpass.scene = shot.scene; rpass.camera = shot.cam;
+  composer.render();
+  // caption: current word
+  let cur = null; for (const w of WORDS.words) if (t >= w.t - 0.03) cur = w;
+  const lastEnd = WORDS.duration - 0.9;
+  if (cur && t < lastEnd) {
+    const k = (t - cur.t) / 0.18;
+    wordEl.textContent = cur.w.replace(/[.,]$/, '');
+    wordEl.style.opacity = 1; wordEl.style.scale = lerp(1.25, 1, backOut(k));
+  } else wordEl.style.opacity = 0;
+  black.style.opacity = 1 - smooth(t / 0.5);
+};
+window.DURATION = WORDS.duration;
+window.ready = true;
+</script>
+</body>
+</html>

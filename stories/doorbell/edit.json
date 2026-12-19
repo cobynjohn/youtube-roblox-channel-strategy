@@ -1,0 +1,16 @@
+[
+ {"stills": [["s00", 0]], "move": "in", "zoom": 0.06},
+ {"stills": [["s01", 0]], "move": "in", "zoom": 0.1},
+ {"stills": [["s02", 0]], "move": "right", "zoom": 0.08},
+ {"stills": [["s03a", 0], ["s03b", "12"]], "move": "in", "zoom": 0.14},
+ {"stills": [["s04a", 0], ["s04b", "Ding"]], "move": "in", "zoom": 0.06},
+ {"stills": [["s05", 0]], "move": "in", "zoom": 0.12, "shake": 0.004},
+ {"stills": [["s06", 0]], "move": "in", "zoom": 0.1},
+ {"stills": [["s07", 0]], "move": "in", "zoom": 0.06},
+ {"stills": [["s08", 0]], "move": "in", "zoom": 0.12},
+ {"stills": [["s09", 0]], "move": "left", "zoom": 0.08},
+ {"stills": [["s10a", 0], ["s10b", "Still"]], "move": "in", "zoom": 0.06},
+ {"stills": [["s11", 0]], "move": "in", "zoom": 0.1, "shake": 0.003},
+ {"stills": [["s12", 0]], "move": "in", "zoom": 0.2, "shake": 0.005},
+ {"stills": [["s13a", 0], ["s13b", 0]], "move": "in", "zoom": 0.08, "flicker": 0.22}
+]
