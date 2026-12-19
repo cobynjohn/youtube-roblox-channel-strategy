@@ -1,0 +1,57 @@
+diff --git a/bounce/render/blender_render.py b/bounce/render/blender_render.py
+index 22d0662..50b16fd 100644
+--- a/bounce/render/blender_render.py
++++ b/bounce/render/blender_render.py
+@@ -96,6 +96,17 @@ try:
+ except Exception:
+     pass
+ scene.render.film_transparent = False
++# Machines with no GPU (cloud): EEVEE can't start, so render with Cycles on the CPU instead.
++if os.environ.get("RENDER_ENGINE", "").upper() == "CYCLES":
++    scene.render.engine = "CYCLES"
++    cy = scene.cycles
++    cy.device = "CPU"
++    cy.samples = max(8, SAMPLES)
++    cy.use_denoising = True
++    cy.max_bounces = int(os.environ.get("CYCLES_BOUNCES", "3"))
++    cy.denoiser = "OPENIMAGEDENOISE"
++    cy.use_adaptive_sampling = True
++    scene.render.use_motion_blur = False
+ 
+ # ------------------------------------------------------------------ camera (first: billboards track it)
+ cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam"))
+@@ -639,5 +650,21 @@ os.makedirs(outdir, exist_ok=True)
+ scene.render.filepath = os.path.join(outdir, "")
+ scene.render.use_file_extension = True
+ print("LOOK", LOOK["name"], "quality", QUALITY, "dof", "auto" if DOF == 0 else DOF)
++if os.environ.get("RENDER_ENGINE", "").upper() == "CYCLES":
++    try:
++        scene.render.compositor_device = "CPU"
++    except Exception:
++        pass
++STEP = int(os.environ.get("RENDER_STEP", "1"))   # 2 = animate "on twos": draw every other frame, repeat it
++scene.frame_step = STEP
+ bpy.ops.render.render(animation=True)
++if STEP > 1:
++    import shutil
++    last = None
++    for f in range(scene.frame_start, scene.frame_end + 1):
++        pth = os.path.join(outdir, "%04d.png" % f)
++        if os.path.exists(pth):
++            last = pth
++        elif last:
++            shutil.copyfile(last, pth)
+ print("RENDERED", scene.frame_start, scene.frame_end, "->", outdir)
+diff --git a/bounce/tools/post.py b/bounce/tools/post.py
+index 74d6a29..bf95311 100644
+--- a/bounce/tools/post.py
++++ b/bounce/tools/post.py
+@@ -42,7 +42,7 @@ STYLES = {
+ # "word": one spoken word at a time, lowercase, rounded heavy (user reference "nobody", 2026-11-18):
+ # Fredoka Bold, white, thick black stroke, soft drop shadow, pops in.
+ WORD_FONTS = [(os.path.join(ROOT, "assets", "fonts", "Fredoka-var.ttf"), (700, 100))] + TITLE_FONTS
+-STYLES["word"] = dict(fonts=WORD_FONTS, cap=34.0 / 540, base=0.61, pitch=56 / 960, stroke=5.0 / 540, track=0.0,
++STYLES["word"] = dict(fonts=WORD_FONTS, cap=34.0 / 540, base=0.74, pitch=56 / 960, stroke=5.0 / 540, track=0.0,
+                       wrap=0.9, color=(255, 255, 255), pop=True)
+ _font_cache = {}
+ 

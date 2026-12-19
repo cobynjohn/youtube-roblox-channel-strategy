@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+# Stand-in for the Blender program: runs "blender -b --python X -- args" with the bpy Python module.
+import sys, os, runpy
+a = sys.argv[1:]
+import bpy
+if "--version" in a:
+    print("Blender", bpy.app.version_string); sys.exit(0)
+sys.argv = ["blender"] + a
+i = 0
+while i < len(a):
+    if a[i] in ("--python", "-P"):
+        s = a[i + 1]; sys.path.insert(0, os.path.dirname(os.path.abspath(s)))
+        runpy.run_path(s, run_name="__main__"); i += 2
+    elif a[i] == "--python-expr":
+        exec(a[i + 1], {"__name__": "__main__"}); i += 2
+    elif a[i] == "--":
+        break
+    else:
+        i += 1
