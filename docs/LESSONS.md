@@ -58,3 +58,8 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 - Every shot was checked on a contact sheet first. Most common bug: a head between camera and subject, or the camera inside a wall.
 - Ideas that worked: red BONG caption + bell flash, a pale face (lerp skin colour to grey), flat black cut-out "shadows", a too-wide smile (scale the head sideways), gray crowd in fog.
 - Results: not posted yet.
+
+### Results: The Number Above The Door (posted Dec 19, 2026)
+- Part 1 (63.9 s): public on YouTube ~5:20 AM Pacific, youtube.com/shorts/tiAPxuUpHm4. Views: (add when shared)
+- Part 2 (62.1 s): public on YouTube ~7:15 AM Pacific, youtube.com/shorts/L43JMLO7gwQ. Views: (add when shared)
+- door2 full render: 42 segments in ~105 min (Cycles CPU, 540x960, 6 samples, 2 jobs), then finish.sh upscale.
