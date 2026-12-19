@@ -1,0 +1,183 @@
+[
+ {
+  "say": "In this town, there's one rule. If you get a text from your own number, you do exactly what it says.",
+  "pause": 0.6
+ },
+ {
+  "say": "Mom told me that when I was six. Nobody I knew had ever gotten one. I always thought she made it up to scare me.",
+  "pause": 0.6
+ },
+ {
+  "say": "Then last night, Mom left for her night shift, and I was alone on the couch with the TV on.",
+  "pause": 0.6
+ },
+ {
+  "say": "Then the clock hit twelve.",
+  "pause": 0.6,
+  "show": "Then the clock hit 12:00.",
+  "sfx": [
+   [
+    "whoosh",
+    0.2
+   ],
+   [
+    "boom",
+    0.9
+   ]
+  ]
+ },
+ {
+  "say": "My phone buzzed. A text. From my own number.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "buzz",
+    0.0
+   ],
+   [
+    "sting",
+    1.4
+   ]
+  ]
+ },
+ {
+  "say": "Turn off the TV. Right now.",
+  "pause": 0.6
+ },
+ {
+  "say": "I laughed. Somebody was pranking me. I didn't turn it off.",
+  "pause": 0.6
+ },
+ {
+  "say": "Then the TV changed by itself. Just static. And a sound like slow breathing.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "whoosh",
+    0.2
+   ]
+  ]
+ },
+ {
+  "say": "Another text. Please. It can see the light.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "buzz",
+    0.0
+   ]
+  ]
+ },
+ {
+  "say": "So I turned it off. The whole room went black.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "click",
+    0.9
+   ],
+   [
+    "boom",
+    1.0
+   ]
+  ]
+ },
+ {
+  "say": "The phone lit up my face again. Text number three.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "buzz",
+    0.0
+   ]
+  ]
+ },
+ {
+  "say": "Don't move. It's in the kitchen.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "sting",
+    0.2
+   ]
+  ]
+ },
+ {
+  "say": "Then I heard it. Footsteps on the kitchen floor. Slow. Heavy.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "steps",
+    0.6
+   ]
+  ]
+ },
+ {
+  "say": "I held my breath. My heart was so loud I thought it could hear it.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "heartbeat",
+    0.0
+   ]
+  ]
+ },
+ {
+  "say": "Another text. It's behind the couch now. Don't answer it.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "buzz",
+    0.0
+   ]
+  ]
+ },
+ {
+  "say": "Then a voice whispered right behind my ear. Honey, are you awake? It sounded exactly like Mom.",
+  "pause": 0.6
+ },
+ {
+  "say": "I didn't answer. I didn't move. I stayed like that until the sun came up.",
+  "pause": 0.6
+ },
+ {
+  "say": "At six in the morning, one last text. You did good. It's gone.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "buzz",
+    0.0
+   ]
+  ]
+ },
+ {
+  "say": "When Mom got home, I told her everything, and I thanked her for the rule.",
+  "pause": 0.6
+ },
+ {
+  "say": "She went pale. Honey, I never told you that rule.",
+  "pause": 0.6,
+  "sfx": [
+   [
+    "boom",
+    0.4
+   ],
+   [
+    "sting",
+    0.4
+   ]
+  ]
+ },
+ {
+  "say": "So who did?",
+  "pause": 0.6,
+  "speed": 1.0,
+  "tail": 3.0,
+  "sfx": [
+   [
+    "buzz",
+    1.2
+   ]
+  ]
+ }
+]

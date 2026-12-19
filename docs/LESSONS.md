@@ -63,3 +63,8 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 - Part 1 (63.9 s): public on YouTube ~5:20 AM Pacific, youtube.com/shorts/tiAPxuUpHm4. Views: (add when shared)
 - Part 2 (62.1 s): public on YouTube ~7:15 AM Pacific, youtube.com/shorts/L43JMLO7gwQ. Views: (add when shared)
 - door2 full render: 42 segments in ~105 min (Cycles CPU, 540x960, 6 samples, 2 jobs), then finish.sh upscale.
+
+### A Text From My Own Number, Part 1 (Dec 19, 2026), low-usage run
+- Person found the three.js/engine videos still low quality and costly in usage, so this went back to the original doorbell Blender stills pipeline (blender/textfromme.py, copied from doorbell.py).
+- Not a door story (person: it doesn't always need to be about doors). Reused 8 stills of the house set, rendered 6 new ones (5 phone texts from "Me" + dark couch) in ~11 min. 61.5 s.
+- Usage lessons: one short script edit instead of many shot fixes, one contact sheet instead of many image checks, long background renders with few check-ins. A new dark shot first came out fully black: check still brightness numerically (PIL mean) before assembling.
