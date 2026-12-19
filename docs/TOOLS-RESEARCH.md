@@ -32,3 +32,14 @@ https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-gener
 2. **Hook check:** the first second must show the rule happening, with real motion.
 3. **Library first:** every set, prop and character we build goes into reusable files and gets reused.
 4. **Springy pose-to-pose animation** as QUALITY-ROADMAP Step 1, using the engine's timing table as the target.
+
+## Round 4 (Dec 19, 2026): RandomAI tutorial "How to Make Viral 'In This Town' Roblox Animations With Claude AI"
+Saved by the person: https://youtu.be/uIqUz_-RrlQ (transcript read, not re-watched frame by frame).
+- Format of the channel they study (107M views in 7 days): one town, one strange rule, one kid who breaks it. Their example ("every lie shrinks you 1 inch"; dad is tiny because he lies to protect his kid) is heartfelt, not horror: the twist recasts the "bad" character as the hero. Try an emotional-twist episode, not only scares.
+- Pipeline: Blender only for assets (characters, houses), three.js for animation and camera, render ~30 min per minute of video. Blender-only animation took them 3-4 h render. This matches our three.js style.
+- Quality came from a 4-second test clip matched against reference screenshots, then a couple of hours of iteration, then "save these quality settings" so later videos run hands-off. Usage note: that iteration is the expensive part; do it once, freeze settings in the repo, then make episodes with one prompt.
+- Captions: Remotion for animated captions (we use our own word captions; Remotion is an option, ask before adding).
+- Voice: speed + pitch up with ffmpeg (we already do: Kokoro am_adam, tape 1.35x). They used an audio MCP for TTS.
+- Sound effects and background music composed in code (we do this in lib/sfx.py); add a constant background bed (person asked Dec 19).
+- They used Opus 5.5 over Fable 5.2 because Fable costs much more usage for little gain.
+- Paid kit in their Skool community; not needed, our toolkit covers the same parts.
