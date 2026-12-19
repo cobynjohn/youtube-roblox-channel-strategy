@@ -1,0 +1,70 @@
+# Lessons log
+
+Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" lists at the top are the running summary; update them when an entry teaches something new.
+
+## Do
+
+- Frame 1 is the scariest image, with big on-screen words that ask a question.
+- Part 2 and later open with a one-line recap for new viewers.
+- Change the picture every 2-3 seconds (new shot, zoom, shake or cut on a word).
+- Whoever the voice talks about is on screen, every face is visible, anything held is big enough to read.
+- Last line loops back into the first line, so a rewatch feels seamless.
+- Keep the end badge to 1-2 seconds.
+- Aim for just over 1 minute (61-75 s): TikTok's Creator Rewards only pays for videos over a minute (person agreed Dec 19). Shorts allow up to 3 minutes.
+- Narrator: Kokoro am_adam read at speed 1.0, then played 1.35x faster (pitch rises with it). The person picked this from 4 samples on Dec 19; it imitates the ElevenLabs Adam voice used in trend videos. Real ElevenLabs Adam is pending their account.
+- Upload copy: hook first in the title (about 40 characters show), 3-5 hashtags, pin an easy yes/no question, link Part N to Part N+1.
+- Reuse sets from earlier parts. It saves render time and keeps the series consistent.
+
+## Don't
+
+- Don't use Roblox assets, logos or names in the video itself (generic blocky style only).
+- Don't push the voice much past 1.35x. Part 1 at 1.9 felt rushed and only reached 21 seconds.
+- Don't put 9+ hashtags in the description.
+- Don't commit renders to git.
+
+## Known weaknesses to fix next (from reviewing Parts 1-3)
+
+- Every shot is a still picture with a slow zoom. Nothing moves: no walking, blinking, head turns or mouth movement.
+- Rooms are sparse and flat-coloured. Walls and floors have no texture or clutter, so the house reads as "test scene".
+- No music bed, just a drone and sound effects.
+- Characters are plain boxes with drawn faces. They need a little more personality (hair shapes, clothes details, accessories).
+
+## Entries
+
+### Don't Answer the Doorbell, Part 1 (Dec 16 2026)
+- 21 s, 18 stills, voice speed 1.9. First Blender video. Cycles, ~25 min for 18 stills on 4 cores.
+- Results: posted on TikTok. Numbers: not shared yet.
+
+### Don't Answer the Doorbell, Part 2 (Dec 19 2026)
+- 42 s, 23 stills, voice speed 1.35. Added stairs and bedroom sets, knock/slam/creak sounds.
+- Final render ~33 min on 4 cores.
+- Results: public on YouTube (youtube.com/shorts/e0OsFBiUU2A). Numbers: not shared yet.
+
+### Don't Answer the Doorbell, Part 3 finale (Dec 19 2026)
+- 42 s. Reuses 7 Part 2 stills; adds a car, the night porch and a wider bed. Ends with "THE END".
+- Results: not posted yet.
+
+### The Number Above The Door, Parts 1-2 (Dec 19 2026)
+- First series on town-story-engine (real animation: walking, bouncing, door sign that counts). 64 s and 62 s.
+- Cycles CPU at 540x960, samples 6, bounces 2, every other frame: about 10 frames/min on 4 shared cores (~2 h a part). Upscaled to 1080x1920.
+- Fixed in preview: dining room too orange (use hall_night), captions over faces (moved lower), upbeat default music (replaced with a dark drone).
+- "Mr." splits sentences in the engine: write "Mister".
+- Results: not shared yet.
+
+### The Lie Bell and Where Shadows Go (Dec 19 2026, spare series, not posted)
+- First episodes in the three.js animated style the person picked (see `animation/README.md`). 2 parts each, 60-65 s.
+- Renders about 1 s a frame on 4 cores even while Blender runs: a whole part in 30-40 min, far faster than Blender.
+- Voice made sentence by sentence with 0.3 s gaps: a 230-word script lands near 61 s. One long Kokoro call came out much faster (43 s), so don't voice the whole script in one call.
+- Every shot was checked on a contact sheet first. Most common bug: a head between camera and subject, or the camera inside a wall.
+- Ideas that worked: red BONG caption + bell flash, a pale face (lerp skin colour to grey), flat black cut-out "shadows", a too-wide smile (scale the head sideways), gray crowd in fog.
+- Results: not posted yet.
+
+### Results: The Number Above The Door (posted Dec 19, 2026)
+- Part 1 (63.9 s): public on YouTube ~5:20 AM Pacific, youtube.com/shorts/tiAPxuUpHm4. Views: (add when shared)
+- Part 2 (62.1 s): public on YouTube ~7:15 AM Pacific, youtube.com/shorts/L43JMLO7gwQ. Views: (add when shared)
+- door2 full render: 42 segments in ~105 min (Cycles CPU, 540x960, 6 samples, 2 jobs), then finish.sh upscale.
+
+### A Text From My Own Number, Part 1 (Dec 19, 2026), low-usage run
+- Person found the three.js/engine videos still low quality and costly in usage, so this went back to the original doorbell Blender stills pipeline (blender/textfromme.py, copied from doorbell.py).
+- Not a door story (person: it doesn't always need to be about doors). Reused 8 stills of the house set, rendered 6 new ones (5 phone texts from "Me" + dark couch) in ~11 min. 61.5 s.
+- Usage lessons: one short script edit instead of many shot fixes, one contact sheet instead of many image checks, long background renders with few check-ins. A new dark shot first came out fully black: check still brightness numerically (PIL mean) before assembling.

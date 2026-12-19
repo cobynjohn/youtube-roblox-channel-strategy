@@ -1,0 +1,268 @@
+[
+ {
+  "stills": [
+   [
+    "p00",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.06
+ },
+ {
+  "stills": [
+   [
+    "p01b",
+    0
+   ],
+   [
+    "p01a",
+    "doorbell"
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.12
+ },
+ {
+  "stills": [
+   [
+    "p02",
+    0
+   ]
+  ],
+  "move": "out",
+  "zoom": 0.1,
+  "shake": 0.003
+ },
+ {
+  "stills": [
+   [
+    "p03",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.12
+ },
+ {
+  "stills": [
+   [
+    "p04",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.14
+ },
+ {
+  "stills": [
+   [
+    "p05",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.1
+ },
+ {
+  "stills": [
+   [
+    "p04",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.18,
+  "shake": 0.003
+ },
+ {
+  "stills": [
+   [
+    "p06",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.06
+ },
+ {
+  "stills": [
+   [
+    "p06",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.06
+ },
+ {
+  "stills": [
+   [
+    "p08",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.08
+ },
+ {
+  "stills": [
+   [
+    "p09",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.14,
+  "shake": 0.006
+ },
+ {
+  "stills": [
+   [
+    "p10",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.08,
+  "shake": 0.004
+ },
+ {
+  "stills": [
+   [
+    "p01b",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.06
+ },
+ {
+  "stills": [
+   [
+    "p12",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.1
+ },
+ {
+  "stills": [
+   [
+    "p13",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.14
+ },
+ {
+  "stills": [
+   [
+    "p14",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.2,
+  "shake": 0.004
+ },
+ {
+  "stills": [
+   [
+    "p15",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.12
+ },
+ {
+  "stills": [
+   [
+    "p16",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.12
+ },
+ {
+  "stills": [
+   [
+    "p17",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.06,
+  "shake": 0.004
+ },
+ {
+  "stills": [
+   [
+    "p18",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.1
+ },
+ {
+  "stills": [
+   [
+    "p18",
+    0
+   ]
+  ],
+  "move": "out",
+  "zoom": 0.06
+ },
+ {
+  "stills": [
+   [
+    "p20",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.08
+ },
+ {
+  "stills": [
+   [
+    "p21",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.2,
+  "shake": 0.005
+ },
+ {
+  "stills": [
+   [
+    "p22a",
+    0
+   ],
+   [
+    "p22b",
+    0.9
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.1
+ },
+ {
+  "stills": [
+   [
+    "p23",
+    0
+   ]
+  ],
+  "move": "in",
+  "zoom": 0.1,
+  "flicker": 0
+ }
+]

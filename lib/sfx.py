@@ -1,7 +1,7 @@
 # Music bed + sound effects + narration -> <story>/audio/mix.wav
 # usage: python3 lib/sfx.py stories/<name>
 # Each line in lines.json may have "sfx": [["name", offset_seconds_from_line_start], ...]
-# names: click, boom, whoosh, sting, doorbell, buzz, steps, heartbeat, lock
+# names: click, boom, whoosh, sting, doorbell, buzz, steps, heartbeat, lock, knock, slam, creak
 import json, sys, numpy as np, soundfile as sf
 from scipy.signal import lfilter
 
@@ -52,7 +52,19 @@ def heartbeat():
 def lock():
     x = tt(0.3); return rng.standard_normal(len(x)) * np.exp(-x * 120) * 0.7 + np.sin(2 * np.pi * 1800 * x) * np.exp(-x * 60) * 0.3
 
-FX = dict(click=(click, 0.7), boom=(boom, 0.9), whoosh=(whoosh, 0.6), sting=(sting, 0.3), doorbell=(doorbell, 0.8),
+def knock():
+    out = np.zeros(int(1.2 * SR))
+    for off in (0.0, 0.42):
+        x = tt(0.3); at(out, (np.sin(2 * np.pi * 120 * x) + 0.4 * rng.standard_normal(len(x))) * np.exp(-x * 35), off)
+    return lp(out, 0.2) * 2.2
+def slam():
+    x = tt(1.2); return lp(rng.standard_normal(len(x)), 0.1) * np.exp(-x * 18) * 2 + np.sin(2 * np.pi * 60 * x) * np.exp(-x * 8)
+def creak():
+    x = tt(1.4); f = 300 + 180 * np.sin(2 * np.pi * 0.6 * x)
+    saw = (np.cumsum(f) / SR) % 1.0 * 2 - 1
+    return saw * (0.5 + 0.5 * np.sin(2 * np.pi * 23 * x)) * np.clip(x / 0.1, 0, 1) * np.clip((1.4 - x) / 0.3, 0, 1) * 0.35
+
+FX = dict(knock=(knock, 0.9), slam=(slam, 0.9), creak=(creak, 0.5), click=(click, 0.7), boom=(boom, 0.9), whoosh=(whoosh, 0.6), sting=(sting, 0.3), doorbell=(doorbell, 0.8),
           buzz=(buzz, 0.5), steps=(steps, 0.6), heartbeat=(heartbeat, 0.9), lock=(lock, 0.6))
 
 mix = np.zeros(n)

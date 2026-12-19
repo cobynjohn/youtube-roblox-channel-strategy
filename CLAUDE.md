@@ -1,0 +1,24 @@
+# Read this before making or changing any video
+
+This repo is the channel's memory. Every video should come out a little better than the last, so each session builds on what earlier sessions learned instead of starting over.
+
+## Before you start a new video
+
+1. Read `docs/LESSONS.md` (what worked, what didn't, what viewers said). Apply every "Do" item.
+2. Read `docs/QUALITY-ROADMAP.md` and pick the next unchecked upgrade. Build at least one upgrade into this video, so quality climbs one step per video.
+3. Read `docs/IDEAS.md` for the person's TikTok references and story ideas, and `docs/TOOLS-RESEARCH.md` for how other creators make these videos (10-second reference loop, library first).
+4. Start from the newest story's files, not from scratch: copy `blender/<latest>.py` and `stories/<latest>/` and change them. Reusable parts (characters, sets, lights, sounds) belong in `blender/kit.py`, `blender/face.py`, `lib/`.
+
+## After the video is done
+
+1. Commit the story's script, shot list and scene file to `stories/<name>/` and `blender/<name>.py` (never the renders).
+2. Add a dated entry to `docs/LESSONS.md`: what you changed, what looked better or worse, render time.
+3. Tick the roadmap item you did, and add any new idea you thought of.
+4. When the person shares view numbers or Studio screenshots, add them to the video's row in `docs/LESSONS.md` under "Results".
+
+## Storage rules
+
+- Code, scripts and notes live here in the repo. Renders (stills, audio, mp4) never do: `.gitignore` blocks them.
+- Finished mp4s go to the project's `videos/` folder only until they are live on both YouTube and TikTok. Then delete the mp4 (keep its .txt). The person chose this on Dec 19; YouTube Studio's Download is the backup. GitHub Releases are blocked for these sessions, so there is no GitHub copy.
+- Each video's title, description and tags live in `stories/<name>/upload.txt`.
+- Clean up after every video and every test (the person asked for this, Dec 19): delete samples that weren't picked, test renders, scratch files, and project `uploads/` copies of files that are already saved elsewhere. Once a PR that moves files into this repo is merged, delete the project-folder copies (e.g. `video-toolkit/`). Never delete anything that helps future videos: memory, notes, scripts, the toolkit, channel art, the chosen voice setup, research. Only true throwaways go. Ask before deleting anything you're not sure about.
