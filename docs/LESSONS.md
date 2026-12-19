@@ -43,3 +43,18 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 ### Don't Answer the Doorbell, Part 3 finale (Dec 19 2026)
 - 42 s. Reuses 7 Part 2 stills; adds a car, the night porch and a wider bed. Ends with "THE END".
 - Results: not posted yet.
+
+### The Number Above The Door, Parts 1-2 (Dec 19 2026)
+- First series on town-story-engine (real animation: walking, bouncing, door sign that counts). 64 s and 62 s.
+- Cycles CPU at 540x960, samples 6, bounces 2, every other frame: about 10 frames/min on 4 shared cores (~2 h a part). Upscaled to 1080x1920.
+- Fixed in preview: dining room too orange (use hall_night), captions over faces (moved lower), upbeat default music (replaced with a dark drone).
+- "Mr." splits sentences in the engine: write "Mister".
+- Results: not shared yet.
+
+### The Lie Bell and Where Shadows Go (Dec 19 2026, spare series, not posted)
+- First episodes in the three.js animated style the person picked (see `animation/README.md`). 2 parts each, 60-65 s.
+- Renders about 1 s a frame on 4 cores even while Blender runs: a whole part in 30-40 min, far faster than Blender.
+- Voice made sentence by sentence with 0.3 s gaps: a 230-word script lands near 61 s. One long Kokoro call came out much faster (43 s), so don't voice the whole script in one call.
+- Every shot was checked on a contact sheet first. Most common bug: a head between camera and subject, or the camera inside a wall.
+- Ideas that worked: red BONG caption + bell flash, a pale face (lerp skin colour to grey), flat black cut-out "shadows", a too-wide smile (scale the head sideways), gray crowd in fog.
+- Results: not posted yet.

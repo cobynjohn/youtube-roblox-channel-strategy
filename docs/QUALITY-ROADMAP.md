@@ -8,14 +8,14 @@ The person wants the quality upgrades done before starting the new town series (
 ## Step 1: Make things move (biggest jump in quality)
 - [ ] Blinks and eye darts on every face shot (swap face textures over a few frames).
 - [ ] Mouth flaps when a character speaks, timed from `audio/words.json`.
-- [ ] Short animated clips instead of stills for key moments: a 1-2 s head turn, door swinging, walking, hand reaching. Render at 12 fps ("Roblox-style" choppy motion looks intentional) and low samples with denoising to keep render time near today's.
-- [ ] Real camera moves inside Blender (dolly, push-in, handheld wobble) for clips, instead of only zooming a flat still in the editor.
+- [x] Short animated clips instead of stills (Dec 19: whole videos now animate, town-story-engine and three.js) for key moments: a 1-2 s head turn, door swinging, walking, hand reaching. Render at 12 fps ("Roblox-style" choppy motion looks intentional) and low samples with denoising to keep render time near today's.
+- [x] Real camera moves (Dec 19: dolly/push-in shot keys in the three.js scenes) (dolly, push-in, handheld wobble) for clips, instead of only zooming a flat still in the editor.
 
 ## Step 2: Make the world look lived-in
 - [ ] Textures: wood floor, wallpaper, carpet, brick, made procedurally in `kit.py` (no downloads needed).
 - [ ] Clutter kit: shoes by the door, pictures on walls, cups, books, toys, a rug. Reusable props in `kit.py`.
-- [ ] Better lighting: volumetric haze in doorways, flicker on lights, colour contrast (warm safe rooms vs cold or red danger).
-- [ ] Characters with personality: hair shapes, hoodies, accessories, unique colour per character.
+- [x] Better lighting (Dec 19: warm lamp vs red danger light, bell flash, siren lights): volumetric haze in doorways, flicker on lights, colour contrast (warm safe rooms vs cold or red danger).
+- [x] Characters with personality (Dec 19: kit hair, hoodies, hats, glasses, badges): hair shapes, hoodies, accessories, unique colour per character.
 
 ## Step 3: Make it sound better
 - [ ] Simple music bed per mood (tense pulse, calm, chase), generated in `lib/sfx.py`.
