@@ -2,6 +2,9 @@
 
 Do at least one unchecked item per new video, roughly in this order. Each step builds on the one before. Tick it and note the date and video when done. Render times assume the 4-core, no-GPU cloud machine.
 
+## Before the next series
+The person wants the quality upgrades done before starting the new town series (see IDEAS.md). Build the town as a reusable set in `kit.py` so every episode reuses it, and look into new plugins/connectors that could raise quality once their reference videos are in.
+
 ## Step 1: Make things move (biggest jump in quality)
 - [ ] Blinks and eye darts on every face shot (swap face textures over a few frames).
 - [ ] Mouth flaps when a character speaks, timed from `audio/words.json`.
