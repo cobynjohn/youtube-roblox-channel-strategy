@@ -49,3 +49,20 @@ Text research only: video pages and thumbnails couldn't be opened from the cloud
 - Other TikTok titles in the search: "in this town, if nobody...", "In this Town every Wea...", "In this town, we live on a giant [ship]" (StoriesByMa..., whatifstoriess, nitestrs, RjayM). Many are multi-part ("S2 | Part 1").
 
 **Gap vs ours:** they show the TOWN (wide establishing shots, streets, crowds), use textured materials and real hair/clothes shapes, move the camera, and put the rule on screen as a sign or title. Ours is dark interiors and close-ups of untextured boxes.
+
+## Top "In this town" Shorts on YouTube (#inthistown page, Dec 19 2026, by views)
+1. 4.7M - HydraVR, "HUSS HUSS HUSS" (meme, VR painting)
+2. 2.1M - Uncrider, "HUSS HUSS HUSS" (meme)
+3. **1.9M - Zyven, "Everyone Has A Number Above Their Door"** (story). Hook: a glowing number over each front door, changing as people walk in (4, 3, then a red 5).
+4. **1.8M - In This Town, "Every Tuesday At Noon, The Floor Turns Into Lava"** (story)
+5. 1.8M - Uncrider, "Huss Huss phonk" (meme)
+6. 1.2M - Did It Pass?, "Ranking The Funniest HUSS HUSS HUSS Moments" (compilation)
+7. 1.0M - Goated Visual Studio, "75 HP vs 4,000 HP" (story/fight)
+8. 0.97M - Ranked By Yeti, "Ranking The FUNNIEST HUSS HUSS HUSS Trend" (compilation)
+9. 0.68M - Zyrix, "In this town, your neck grows" (story)
+10. 0.60M - TheTownSays, "Half Of Us Turn To Stone... Then We Switch" (story)
+Also: TikTok bellhollow.stories, "missing posters... today they had my face", 1.1M likes (horror, 2:54).
+Pattern: the winning hook is ONE visible, strange rule you can see in the first frame (a number, a sign, lava, a poster), often a counter or object.
+
+## Pitch: our twist (proposed Dec 19, not yet approved)
+"In this town, the number above your door shows how many people are inside. Ours says 3. It's just me and my mom." Horror twist on the #3 hit, and it ties back to our Doorbell series (same channel feel). First frame: the number above our door ticking from 2 to 3 at midnight while the kid stands outside. Over 1 minute, 2-3 parts.
