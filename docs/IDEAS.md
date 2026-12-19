@@ -34,3 +34,12 @@ Text research only: video pages and thumbnails couldn't be opened from the cloud
 3. More wide/medium shots of the town and crowd, fewer face close-ups.
 4. Add a looping music bed (Step 3).
 5. Our angle: horror "town rules" (e.g. "In this town, nobody answers the door after midnight") fits the channel and stands apart from the comedy versions.
+
+### Watched in Chrome (Dec 19 2026, muted, judged from stills taken every ~5 s)
+- YouTube #inthistown: 267K videos from 73K channels. Huge, crowded trend, so the angle has to stand out.
+- **Favorite / closest to us: bellhollow.stories (TikTok), "In this town, missing posters go up the night before a kid vanishes. Today, they had my face."** 1.1M likes, 1,238 comments, **2:54 long**. Horror. Looks Blender-made (like ours) but richer: textured wood porch and siding, picket fences, pine trees, telephone poles, starry night sky, depth of field, character with real hair shape and hoodie, slow camera pans across the street. Proof that a 3-minute horror town story can work. https://www.tiktok.com/@bellhollow.stories/video/7719561170373348621
+- @TheTownSays (YouTube), "In This Town, Half Of Us Turn To Stone... Then We Switch", 601K views. Bright daytime town square: bell tower, yellow line down the street, colorful shopfronts. The rule appears as BIG IN-WORLD SIGNS ("NEVER STAND ON THE LINE", "STOP MOVING ME AT NIGHT"). Captions 2 words at a time, white + yellow emphasis. Split-face shot (half stone, half normal). Made in Roblox itself, so we copy the ideas, not the look.
+- @oofiehead (YouTube), "You Only Get One Undo". Blender-quality renders: wood floors, posters on walls, detailed props in extreme close-up (a big green "1" button, an F test paper), sunny street with clouds and houses. Title text pinned at the top for the whole video, small caption word low on screen.
+- Other TikTok titles in the search: "in this town, if nobody...", "In this Town every Wea...", "In this town, we live on a giant [ship]" (StoriesByMa..., whatifstoriess, nitestrs, RjayM). Many are multi-part ("S2 | Part 1").
+
+**Gap vs ours:** they show the TOWN (wide establishing shots, streets, crowds), use textured materials and real hair/clothes shapes, move the camera, and put the rule on screen as a sign or title. Ours is dark interiors and close-ups of untextured boxes.
