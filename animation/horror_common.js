@@ -4,6 +4,7 @@
 // ##################################################################################################
 const stage = makeStage({ sky: '#141d38', sun: .7, hemi: .6, ground: '#2a3560', sunFrom: [6, 20, 14], shadow: [-14, 14, 16, -20], glow: .75 });
 const { scene, camera } = stage;
+lockStyle(stage);   // frozen look from style_lock.js (Dec 19 2026 tuning pass)
 const YELLOW = '#ffd23f', BLOOD = '#ff3b3b';
 // ---------- captions driven by narration word times. chunks of 1-2 words, yellow; "Bong." in red, big, tilted
 function wordCaptions(words, { y = 1460, size = 112, special = {} } = {}) {

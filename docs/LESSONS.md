@@ -29,6 +29,17 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 - No music bed, just a drone and sound effects.
 - Characters are plain boxes with drawn faces. They need a little more personality (hair shapes, clothes details, accessories).
 
+## STYLE LOCK (three.js animated style, frozen Dec 19 2026)
+
+Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bright warm daylight, soft background blur, a longer lens, rich colour. The values live in `animation/style_lock.js` and load automatically through `horror_common.js`. Do not change them per episode.
+- Lens 50 degrees (kit was 58); the camera dollies back so framing is unchanged. Existing shot lists still work.
+- Background blur focused on whatever the camera looks at; foreground blurs at a third of that, so a kid near the lens stays readable.
+- Warm rim light from behind the subject, filmic tone curve (exposure 1.1, contrast 1.13, saturation 1.2), cool shadows and warm highlights, vignette, light grain, faint surface texture on big plain blocks.
+- Normal scenes use `setLook({ ...DAY_LOOK, at: [...] })` like the viral videos. Keep the dark night presets only for the scary beats; a whole episode at night looks flat next to the references.
+- Render cost unchanged: about 0.8 s a frame on 4 cores.
+- Every mix gets a background bed: `mix.py ... events.json room|wind|rain|crickets|none` (default room).
+- Still not matched (needs asset work, not settings): textured sets (brick, cobblestone, lockers, tiles), detailed clothes and hair, crowds.
+
 ## Entries
 
 ### Don't Answer the Doorbell, Part 1 (Dec 16 2026)
