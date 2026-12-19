@@ -2,6 +2,12 @@
 
 When the person shares a TikTok, video or idea, add it here: link, what they liked about it (style, pacing, effect, story), and which roadmap item it relates to. Don't store the video file itself.
 
+## How to study a reference video
+- Open it in your own Claude in Chrome tab. Take stills every few seconds for the look and pacing.
+- Claude can't hear audio, so sound being on doesn't help directly. For the words and pacing, open YouTube's "Show transcript" (or the auto-captions) and read it with get_page_text, or read the on-screen captions in the stills. TikTok: read captions from stills and the description.
+- For the voice, music and sounds, read the comments, description and tutorials that name them, and ask the person to listen and describe.
+- Don't download other people's videos.
+
 ## References from the person
 (none yet)
 
