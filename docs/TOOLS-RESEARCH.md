@@ -85,3 +85,65 @@ https://github.com/mromidev/claude-animated-shorts. The free skill from the tuto
 
 ## Needs the person's OK
 - Installing `artemnovitckii/claude-animation-skills` and running a 10-second `/roblox`-style test of a doorbell scene. If its 2-minute renders look good enough, it could cut render time from ~33 min a video to a few minutes and add real motion.
+
+---
+
+# Round 3: the most complete video tutorials, studied from their transcripts (Dec 19 2026)
+
+I read the full transcripts in the browser. Ranked by how much they teach.
+
+## 1. Mr omi, "How to Make Viral Animated Shorts Using Claude (Full Workflow)" (1.8M views, 12 min)
+https://www.youtube.com/watch?v=OtbLL6OBNE4. Free skill: mromidev/claude-animated-shorts (see Round 2).
+- **Make Claude watch every frame.** If you just ask it to "analyze a video" it samples a few frames. Ask it to go through the references at 30 fps; the quality is in micro-animation, small camera drift and light changes.
+- **Measure, don't ask for opinions.** "You can't recreate an opinion. You can recreate a number." Claude wrote tools to make contact sheets (60 frames per image), track camera motion, flag cuts and measure brightness, contrast and saturation.
+- **Script formula found in 20 hits:** a paradox in the first sentence with no intro, then escalation, a pivot ("You see..."), then payoff with a final twist line. About 4 words a second with no dead air.
+- **Look:** saturated colour, warm highlights and cool blue shadows; lighting follows the story (warm for setup, deep night blue for the reveal); no pure black anywhere.
+- **Camera:** it almost never hard-cuts. It glides into the next moment over about 23 frames with slow in and slow out, instead of snapping in 3 frames. It's moving slowly in about 65% of frames.
+- **Check stills before rendering.** Stills caught a camera stuck inside a house, wrong colours and a prop blocking faces.
+- **When it looks cheap,** put your frame next to a reference frame and have separate agents compare one topic each: colour, outlines, light and shadow, textures, characters, depth, motion. Give each rebuilding agent its own files so they don't overwrite each other.
+- **Check facts first** if the story is true; a fact (the river was only 2 ft deep) became the best joke.
+- Story pick: skip a topic the reference channel already covered.
+
+## 2. laSenu, "How to Make ACTUALLY Viral Roblox Shorts (Full Free Workflow)" (157K views, 15 min)
+https://www.youtube.com/watch?v=U62htHO08QI. Free skill: github.com/laSenu/roblox-in-t... (link truncated in the description). Claude builds the scenes **inside Roblox Studio** through Studio's Claude connection.
+- **Story beats production.** Same channel, same look: one story got 140K likes, the next 5.5K. "Good animation gets you in the door. The story gets you the views."
+- **Compare hits AND flops**, shot by shot. That gave 88 rules.
+- Measured from hits: 71 to 108 seconds, the characters have **names**, the audio is **never silent** (a quarter of their first try was dead air), and the worlds are full.
+- **More is not better.** Random extra characters reacting late made things worse.
+- **Build places, not shots:** one place that's alive (one street, seven angles, background people reacting) beats four empty places.
+- **Hook:** a face from the very first frame. The flop pattern was an aerial shot with the hero tiny and the first face at 3.6 s.
+- **Characters:** each one gets an archetype and one strong colour you'd recognise from across the street. Don't spam the same shocked face.
+- **Camera:** a wide "player camera" above head height with two or more people in frame, instead of 70% close-ups of one person. One continuous camera move instead of five cuts.
+- Pros "barely animate": they pose characters and swap faces. Keep everything as code so a crash costs minutes, not days.
+- **Script rules:** (1) the first line is a rule nobody's heard, said like it's normal; (2) a whole story with names, exact numbers and dialogue; (3) hide small details early that pay off at the end, so people rewatch; (4) an ending that flips the start; (5) give people a reason to comment.
+- Give feedback in plain words ("too close", "feels dead", "way too much").
+
+## 3. Goretska AI, "How I Make ANY Style of Viral 3D Shorts with Claude for FREE" (127K views, 31 min)
+https://www.youtube.com/watch?v=8-iWyt-L20U. Ten styles in one video, including "In this town" Roblox.
+- Same core method: sort the channel by **Popular**, take 3 or 4 top videos as references, have Claude study them frame by frame, write a **style bible**, then make a **10 to 15 second demo** before any full video.
+- Name what's unique about the reference in the prompt (camera, transitions, faces) and ask for a **critique agent** that compares the demo to the references.
+- Note recurring errors once ("objects must not pass through each other") so the skill remembers.
+- For realistic 3D characters, it downloads rigged characters and animations (Mixamo) instead of modelling.
+- Using many agents in parallel is faster but costs much more usage; use it only for the first style study.
+- **Skip:** its tips for running Claude Code on "free" third-party model proxies, and paid AI video APIs. They add cost or account risk, and we don't need them.
+
+## 4. Lumenstick Studio, "YouTube Demonetized Animation Channels? Here's Why" (92K views, Dec 4 2026, 20 min)
+https://www.youtube.com/watch?v=XUiPZK5hYc4. **The most important risk for this channel.**
+- A Roblox animated-story channel with 1M subscribers (a real team) lost monetization on all its linked channels in Nov 2026 for "inauthentic content". Stick figure, story-time and even hand-drawn channels were hit too.
+- YouTube's July 2026 wording: "generic or repetitive" includes **templated story lines** and **characters put in the same situation over and over with the same outcome**; "unsatisfying" includes content with **no clear narrative arc**.
+- A machine does the first review and judges patterns, and clusters of channels using the same AI template get removed together.
+- **Protect the channel:**
+  1. Every video is a **different story**. A series with the same characters is fine if each has a distinct storyline. Test: would a one-sentence summary sound like the last 10 videos?
+  2. **Formula vs template:** repeating packaging (title style, thumbnail idea) is fine; repeating content isn't.
+  3. Every video has a **setup, problem and payoff**.
+  4. Put a **human touch** in: the creator's own ideas, jokes and point of view.
+  5. Audit what a reviewer sees: main theme, top videos, newest videos and the About section. Say a real person makes the channel (no personal details needed).
+  6. **Keep proof of process:** scripts, project files, storyboards. Our repo already does this.
+  7. Never run clone channels or re-upload the same videos across channels.
+- If it happens: appeal within 7 days (scheduled) or 21 days (suspended), **don't mass-delete videos first**, and make an unlisted appeal video under 5 minutes showing the process.
+
+## What changes for us
+1. **Story first.** Each episode needs a distinct storyline with named characters, exact details, a planted clue that pays off, and an ending that flips the start. The doorbell series qualifies; future series must not reuse the same "something's at the door" shape.
+2. **No dead air, face in frame 1,** wide camera with more than one person when possible, glide the camera instead of hard cuts.
+3. **Style bible from measured references** (5 to 10 top animated horror Shorts, every frame), then a 10 to 15 second demo per new style, checked by a critique pass before full renders.
+4. **Keep proof of process** (this repo, scripts, render files) in case of an appeal, and keep the channel's About section saying a real person makes it.
