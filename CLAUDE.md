@@ -14,7 +14,7 @@ This repo is the channel's memory. Every video should come out a little better t
 - Girls talk in their own voice (person, Dec 19 2026): when a girl or woman is in the story, give her spoken lines and voice them with the girl voice. In `lines.json` add `"voice": "girl"` to her lines (`lib/voice.py` uses Kokoro `af_bella` with the same 1.35x tape speed-up as the narrator).
 - Titles (person, Dec 19 2026): Part 1 never says "Part 1". Part 2 and later always say the part number in the title (e.g. "... (Part 2)") and caption.
 - Every video gets a background sound bed (music or ambience) under the voice.
-- Length (person, Dec 20 2026): about 20 seconds per video.
+- Length (person, Dec 20 2026): about 30 seconds (25-35 s), one complete story; matches the research in PR 7.
 - The first 3 seconds are a random weird action (e.g. `OPENERS.franticSquats`); the squats get a clap sound on every squat (person, Dec 20 2026).
 
 ## After the video is done
