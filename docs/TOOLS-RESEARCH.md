@@ -43,3 +43,14 @@ Saved by the person: https://youtu.be/uIqUz_-RrlQ (transcript read, not re-watch
 - Sound effects and background music composed in code (we do this in lib/sfx.py); add a constant background bed (person asked Dec 19).
 - They used Opus 5.5 over Fable 5.2 because Fable costs much more usage for little gain.
 - Paid kit in their Skool community; not needed, our toolkit covers the same parts.
+
+## Round 5 (Dec 20, 2026): side-by-side with top "In This Town" Shorts
+Watched as 12-frame contact sheets (tab was muted, so voices were not compared by ear) and set against Party Town Part 1.
+- "You Are Not Allowed To Speak" 6.9M (43 s), "You Respawn" 3.5M (94 s, heartfelt twist: grandpa can't respawn), "If You Frown, The Grin Takes You" 354K in 5 days (71 s), "There Is a Town" 5.2M (11 s infinite zoom loop).
+- All are made in real Roblox (Studio maps + real avatars), not Blender/three.js.
+- Gaps vs ours, biggest first:
+  1. Characters: textured shirts/hoodies with prints, real hair shapes, expressive face decals (blush, tears, wide eyes, grins), every character visually distinct. Ours are plain coloured blocks with simple faces; this is what reads as "low quality".
+  2. A new place for almost every sentence (porch, train, bedroom, kitchen, tree, ship deck, woods, red-tinted monster shot, black-and-white flashback). Ours stays on one street for most of the video.
+  3. Frame 1 shows the rule as a striking picture (a giant grinning stilt creature, a kid holding a "Hello!" sign, a kid jumping off a roof). Ours opens on a smiling crowd at night.
+  4. One complete story per video (43-94 s) with a single twist; emotional twists do as well as horror. We split one 65 s story into two parts.
+  5. Captions are one or two words, centred mid-screen, white with a coloured emphasis word. Ours are similar; small gap.
