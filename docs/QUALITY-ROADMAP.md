@@ -39,6 +39,7 @@ The person wants the quality upgrades done before starting the new town series (
 ## Step 5: Polish
 - [ ] Thumbnail/cover frame designed on purpose for each video.
 - [ ] Captions with a pop-in animation and a coloured emphasis word.
+- [x] New animation styles (Dec 20): hand-drawn stick figures and flat pastel cartoon, both 2D canvas in `animation/flat/` (0.03 s a frame vs 0.8 s for 3D).
 - [ ] Transition effects on scary cuts (glitch, black flash, zoom punch).
 
 ## Done

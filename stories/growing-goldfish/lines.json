@@ -1,0 +1,53 @@
+[
+ {
+  "say": "My goldfish gets bigger every night.",
+  "pause": 0.1
+ },
+ {
+  "say": "Monday, he was the size of a grape.",
+  "pause": 1.6
+ },
+ {
+  "say": "Wednesday, a banana. Friday, he didn't fit in the bowl.",
+  "pause": 0.3
+ },
+ {
+  "say": "Mom bought a bigger tank.",
+  "pause": 0.3
+ },
+ {
+  "say": "He's just a big boy, sweetie.",
+  "pause": 0.2,
+  "voice": "girl"
+ },
+ {
+  "say": "His name is Bubbles. He waves at me with his fin.",
+  "pause": 0.3
+ },
+ {
+  "say": "Last night I woke up, and the tank was empty.",
+  "pause": 0.4
+ },
+ {
+  "say": "Just water on the floor. And footprints.",
+  "pause": 0.35
+ },
+ {
+  "say": "Wet footprints. Going down the hall.",
+  "pause": 0.3
+ },
+ {
+  "say": "Past Mom's room. Past the kitchen.",
+  "pause": 0.3
+ },
+ {
+  "say": "And they stopped right next to my bed.",
+  "pause": 0.35
+ },
+ {
+  "say": "Then something under my blanket went, blub.",
+  "pause": 0.35,
+  "show": "Then something under my blanket went, BLUB.",
+  "tail": 1.6
+ }
+]

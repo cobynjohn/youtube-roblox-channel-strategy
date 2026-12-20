@@ -13,11 +13,13 @@ This repo is the channel's memory. Every video should come out a little better t
 
 - Girls talk in their own voice (person, Dec 19 2026): when a girl or woman is in the story, give her spoken lines and voice them with the girl voice. In `lines.json` add `"voice": "girl"` to her lines (`lib/voice.py` uses Kokoro `af_bella` with the same 1.35x tape speed-up as the narrator).
 - Titles (person, Dec 19 2026): Part 1 never says "Part 1". Part 2 and later always say the part number in the title (e.g. "... (Part 2)") and caption.
-- Every video gets a background sound bed (music or ambience) under the voice. Default bed (person, Dec 20 2026): `music/mystery-bed-roblox-story-bg.mp3` in the project folder, in a lot of videos, not just mysteries. Sad stories get soft sad music.
-- Target look (person, Dec 20 2026): the 2M-like Grandpa story TikTok. Use the 3D animated style (not the 2D stick-figure/flat ones) and follow `docs/REFERENCE-LOOK.md`: a new shot every ~1.5 s, big body actions, white one-word captions with a black edge.
+- Every video gets a background sound bed (music or ambience) under the voice, with the narrator talking on top (person, Dec 20 2026). Default bed (person, Dec 20 2026): `music/mystery-bed-roblox-story-bg.mp3` in the project folder, in a lot of videos, not just mysteries (`animation/tools/freeze_audio.py` shows how). Sad stories get soft sad music.
+- AI label (person, Dec 20 2026, 12:54 PM Pacific; replaces the earlier "label every video as AI" rule): do NOT mark new videos as AI when posting (YouTube "altered or synthetic content" = No; TikTok "AI-generated content" off).
+- Endings (person, Dec 20 2026): every story ends on a CRAZY cliffhanger that makes viewers need the next one, like "The Monster Under My Bed" ("don't look up" -> the ceiling thing) and "One Word Above Everyone's Head" (a word floating with no one under it). Keep stories creative and weird. Asking viewers "what should I do?" at the frozen moment works too (person, Dec 20).
+- Style (person, Dec 20 2026, ~2 PM Pacific; replaces the earlier "2D is the default" rule): the 2D videos aren't doing well, so use the 3D animated style (three.js, `animation/`) upgraded toward the target look: the 2M-like Grandpa story TikTok, see `docs/REFERENCE-LOOK.md` (a new shot every ~1.5 s, big body actions, white one-word captions with a black edge). First episode in it: `animation/freeze1_scene.js`.
 - Skills in `.claude/skills/` (see `docs/PLUGINS.md`): run `humanizer` on titles, descriptions and scripts; use `copywriting`/`social` for upload copy.
 - Length (person, Dec 20 2026): about 30 seconds (25-35 s), one complete story; matches the research in PR 7.
-- The first 3 seconds are a random weird action (e.g. `OPENERS.franticSquats`); the squats get a clap sound on every squat (person, Dec 20 2026).
+- The first 3 seconds are a random weird action (squats, spinning, windmill arms, jitter jumps...: vary it, the person wants new attention grabbers; squats are liked); the squats get a SOFT, quiet clap on every squat (person, Dec 20 2026: loud claps were obnoxious on headphones; see `animation/tools/week_audio.py`).
 
 ## After the video is done
 

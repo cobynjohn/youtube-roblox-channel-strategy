@@ -1,0 +1,10 @@
+SERIES: A Tiny Dragon Lives In Our Toaster (new series, Dec 20 2026, flat cartoon style: animation/flat/toaster1_scene.js). Part 1 only; Part 2 only if views are good.
+Voice: stories/toaster-dragon/lines.json (Mom = girl voice). Audio: animation/tools/week_audio.py toaster + tools/mix.py room bed. Soft opener claps.
+
+Title: A Tiny Dragon Lives In Our Toaster #shorts
+Description: Every morning my toast comes out on fire. Every time he eats, he grows. Then the whole house shook... Follow for Part 2.
+#animation #dragon #funny #storytime
+Pinned comment: Would you keep him? Yes or no 👇
+AI label: none (person, Dec 20 12:54 PM Pacific: stop marking videos as AI).
+
+Part 2 idea: Mom dragon wants her baby back, and she brought Dad dragon. Mom (human) just puts the kettle on.

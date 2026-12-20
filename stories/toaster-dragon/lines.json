@@ -1,0 +1,54 @@
+[
+ {
+  "say": "A tiny dragon lives in our toaster.",
+  "pause": 0.1
+ },
+ {
+  "say": "Every morning my toast comes out on fire.",
+  "pause": 1.6
+ },
+ {
+  "say": "Who burned the toast again?",
+  "pause": 0.2,
+  "voice": "girl"
+ },
+ {
+  "say": "I can't tell her. He's my best friend.",
+  "pause": 0.3
+ },
+ {
+  "say": "His name is Crumbs. He eats butter, jam, and one time, a whole fork.",
+  "pause": 0.3
+ },
+ {
+  "say": "But every time he eats, he grows.",
+  "pause": 0.35
+ },
+ {
+  "say": "Monday, the size of a mouse. Wednesday, a cat.",
+  "pause": 0.3
+ },
+ {
+  "say": "Friday, the toaster was sitting on his head like a hat.",
+  "pause": 0.3
+ },
+ {
+  "say": "Okay. Who left a dragon in my kitchen?",
+  "pause": 0.35,
+  "voice": "girl"
+ },
+ {
+  "say": "Sweetie, that's not a dragon. That's a baby.",
+  "pause": 0.35,
+  "voice": "girl"
+ },
+ {
+  "say": "Then the whole house shook, and the window went dark.",
+  "pause": 0.35
+ },
+ {
+  "say": "Something was looking in. And it was way bigger.",
+  "pause": 0.3,
+  "tail": 1.6
+ }
+]

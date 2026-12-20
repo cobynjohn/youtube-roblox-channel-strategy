@@ -1,0 +1,52 @@
+[
+ {
+  "say": "My reflection is always three seconds late.",
+  "pause": 0.1
+ },
+ {
+  "say": "I wave. Three seconds later, it waves.",
+  "pause": 1.6
+ },
+ {
+  "say": "I brush my teeth, and it's still putting on its socks.",
+  "pause": 0.3
+ },
+ {
+  "say": "My sister Lily says I'm making it up.",
+  "pause": 0.3
+ },
+ {
+  "say": "It's just a mirror, weirdo.",
+  "pause": 0.2,
+  "voice": "girl"
+ },
+ {
+  "say": "So I tried to trick it. I stood perfectly still for a whole minute.",
+  "pause": 0.35
+ },
+ {
+  "say": "It didn't move either. Good.",
+  "pause": 0.3
+ },
+ {
+  "say": "But this morning, it was early.",
+  "pause": 0.4
+ },
+ {
+  "say": "It was screaming before I even opened my mouth.",
+  "pause": 0.3
+ },
+ {
+  "say": "Pointing at something behind me.",
+  "pause": 0.3
+ },
+ {
+  "say": "Something I couldn't see yet.",
+  "pause": 0.35
+ },
+ {
+  "say": "I had three seconds.",
+  "pause": 0.3,
+  "tail": 1.6
+ }
+]

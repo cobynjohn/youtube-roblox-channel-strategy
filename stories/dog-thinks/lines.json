@@ -1,0 +1,68 @@
+[
+ {
+  "say": "I can hear what my dog Biscuit thinks.",
+  "pause": 0.1
+ },
+ {
+  "say": "Mostly it's, food. Ball. Food. Squirrel. Food.",
+  "pause": 1.6
+ },
+ {
+  "say": "He steals my socks and loses every staring contest.",
+  "pause": 0.3
+ },
+ {
+  "say": "But today he stared at me, and thought.",
+  "pause": 0.35
+ },
+ {
+  "say": "He still thinks I'm the dog.",
+  "voice": "bm_george",
+  "pause": 0.2
+ },
+ {
+  "say": "I laughed. Biscuit didn't.",
+  "pause": 0.3
+ },
+ {
+  "say": "Then he stood up. On two legs.",
+  "pause": 0.35
+ },
+ {
+  "say": "Sit.",
+  "voice": "bm_george",
+  "pause": 0.2
+ },
+ {
+  "say": "And I sat. I didn't even mean to.",
+  "pause": 0.3
+ },
+ {
+  "say": "Good boy.",
+  "voice": "bm_george",
+  "pause": 0.2
+ },
+ {
+  "say": "He patted my head and gave me a treat.",
+  "pause": 0.3
+ },
+ {
+  "say": "Honestly? It was delicious.",
+  "pause": 0.35
+ },
+ {
+  "say": "Aww, you two are so cute!",
+  "voice": "girl",
+  "pause": 0.3
+ },
+ {
+  "say": "Now all day I hear him think.",
+  "pause": 0.3
+ },
+ {
+  "say": "Food. Ball. Walk the human.",
+  "voice": "bm_george",
+  "pause": 0.2,
+  "tail": 1.6
+ }
+]

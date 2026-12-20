@@ -1,0 +1,11 @@
+SERIES: I Shrink When I Lie (new series, Dec 20 2026, our usual 3D blocky style). Part 1 only; Part 2 only if views are good. No "Part 1" anywhere.
+Scene: animation/shrink1_scene.js (reuses the Room Outside town + bedroom). Voice: stories/shrink-when-i-lie/lines.json (Mom = girl voice, Dad = Kokoro am_michael).
+Audio: animation/tools/week_audio.py shrink + tools/mix.py room bed.
+
+Title: Every Time I Lie, I Shrink One Inch #shorts
+Description: By Friday I was the size of a cereal box. Then Mom told me her secret... and Dad walked in. Follow for Part 2.
+#animation #storytime #funny #shorts
+Pinned comment: Would you survive one day without lying? Yes or no 👇
+AI label (person, Dec 20 2026: label every video as AI): YouTube "altered or synthetic content" = Yes. TikTok: turn on "AI-generated content".
+
+Part 2 idea (only if Part 1 does well): Dad is stuck in the roof, so the family has to make him tell the truth to shrink back. Grandma visits: she floats when she lies.

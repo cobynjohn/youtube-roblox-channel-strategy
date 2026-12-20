@@ -1,0 +1,67 @@
+[
+ {
+  "say": "I can pause time by snapping my fingers.",
+  "pause": 0.1
+ },
+ {
+  "say": "Snap. Birds stop in the sky.",
+  "pause": 1.6
+ },
+ {
+  "say": "Snap. Rain hangs in the air like glass.",
+  "pause": 0.3
+ },
+ {
+  "say": "Snap. My little brother freezes mid sneeze.",
+  "pause": 0.3
+ },
+ {
+  "say": "I use it to win at tag, and to eat the last cookie.",
+  "pause": 0.3
+ },
+ {
+  "say": "But yesterday I snapped, and Grandma kept knitting.",
+  "pause": 0.35
+ },
+ {
+  "say": "She looked right at me.",
+  "pause": 0.3
+ },
+ {
+  "say": "You're snapping wrong, dear.",
+  "voice": "girl",
+  "pause": 0.2
+ },
+ {
+  "say": "She snapped once. Everything paused. Even me.",
+  "pause": 0.35
+ },
+ {
+  "say": "I've been pausing it since nineteen sixty two.",
+  "voice": "girl",
+  "pause": 0.2,
+  "show": "I've been pausing it since 1962."
+ },
+ {
+  "say": "Then she ate my cookie.",
+  "pause": 0.3
+ },
+ {
+  "say": "Slowly. Staring right at me.",
+  "pause": 0.3
+ },
+ {
+  "say": "And whispered.",
+  "pause": 0.3
+ },
+ {
+  "say": "Your turn.",
+  "voice": "girl",
+  "pause": 0.2
+ },
+ {
+  "say": "Snap.",
+  "pause": 0.3,
+  "tail": 1.6
+ }
+]
