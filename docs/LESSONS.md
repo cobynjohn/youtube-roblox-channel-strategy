@@ -5,7 +5,7 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 ## Do
 
 - Frame 1 is the scariest image, with big on-screen words that ask a question.
-- THE 3-SECOND "WHAT IS GOING ON?" OPENER (person's rule, Dec 19 2026): in the first 3 seconds a character does something absolutely insane, weird or random (walks up a wall, eats a whole couch, sneezes out a tiny version of himself). The rest of the story explains it. No calm setup first.
+- THE 3-SECOND "WHAT IS GOING ON?" OPENER (person's rule, Dec 19 2026): the first 3 seconds show the main character doing a random, weird ACTION that has nothing to do with the story, e.g. squatting up and down super fast, a strange jerky dance, spinning in place. It's a pure attention grab; the story starts right after. Make a small library of these moves in the animation kit and reuse them.
 - Pick ideas that are ONE kid with ONE power, or ONE creature you can see (top outliers 6-15x their channel's median; abstract rules flop). See docs/TOOLS-RESEARCH.md Round 6.
 - Part 2 and later open with a one-line recap for new viewers.
 - Change the picture every 2-3 seconds (new shot, zoom, shake or cut on a word).
