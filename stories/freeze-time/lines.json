@@ -1,0 +1,71 @@
+[
+ {
+  "say": "In this town, everyone has a superpower.",
+  "pause": 4.05
+ },
+ {
+  "say": "Max can fly. Zoe shoots sparks.",
+  "pause": 0.35
+ },
+ {
+  "say": "Mine is freezing time.",
+  "pause": 0.35
+ },
+ {
+  "say": "Math class was so boring, so I snapped my fingers.",
+  "pause": 0.4
+ },
+ {
+  "say": "Everything stopped. The teacher. The paper ball. Even the clock.",
+  "pause": 0.35
+ },
+ {
+  "say": "So I drew a mustache on Mister Grant.",
+  "pause": 0.4
+ },
+ {
+  "say": "Then a pencil hit me in the head.",
+  "pause": 0.45
+ },
+ {
+  "say": "Somebody else was moving.",
+  "pause": 0.35
+ },
+ {
+  "say": "Finally. I thought I was the only one.",
+  "voice": "girl",
+  "pause": 0.45
+ },
+ {
+  "say": "It was Lily. The new girl. My crush.",
+  "pause": 0.35
+ },
+ {
+  "say": "Snap again. I dare you.",
+  "voice": "girl",
+  "pause": 0.45
+ },
+ {
+  "say": "I snapped. Nothing happened.",
+  "pause": 0.4
+ },
+ {
+  "say": "My turn.",
+  "voice": "girl",
+  "pause": 0.45
+ },
+ {
+  "say": "She snapped, and everyone started moving again. Except me.",
+  "pause": 0.4
+ },
+ {
+  "say": "Now nobody will ever remember you.",
+  "voice": "girl",
+  "pause": 0.5
+ },
+ {
+  "say": "I can't move. What should I do? Tell me in the comments.",
+  "pause": 0.5,
+  "tail": 1.8
+ }
+]

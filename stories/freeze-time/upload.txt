@@ -1,0 +1,13 @@
+SERIES: Everyone Has A Superpower (new series, Dec 20 2026). Part 1 only for now; Part 2 only if views are good. No "Part 1" anywhere.
+Story idea: the person ("in this town everyone has a superpower, mine is freezing time, I'm at school and I'm bored"; add a girl he has a crush on; crazy cliffhanger where he asks viewers what to do).
+Scene: animation/freeze1_scene.js (words animation/freeze1_words.json). Voice: stories/freeze-time/lines.json (Lily uses the girl voice).
+Audio: animation/tools/freeze_audio.py (default bed roblox-story-bg + snap, time-stop sweep, ticks, bonk) + tools/mix.py ambience none.
+
+Title: In This Town, Everyone Has A Superpower #shorts
+Description: Mine is freezing time. But when I froze my whole class, somebody else was still moving... What should I do? Tell me in the comments.
+#inthistown #animation #storytime #superpower
+YouTube: public Dec 20 2026 ~2:25 PM Pacific, youtube.com/shorts/dMndJufx990. TikTok: not yet (person posts TikTok).
+Pinned comment: What should he do next? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 idea (only if Part 1 does well): use the best comment idea. Lily's power is stealing powers; frozen kids are her "collection"; Max the flyer notices one kid is a statue.

@@ -19,6 +19,7 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 - Titles and captions (person's rule, Dec 19 2026): Part 2 and later always say "Part 2", "Part 3" etc.; Part 1 never says "Part 1" anywhere (title, description, on screen).
 - Upload copy: hook first in the title (about 40 characters show), 3-5 hashtags, pin an easy yes/no question, link Part N to Part N+1.
 - Reuse sets from earlier parts. It saves render time and keeps the series consistent.
+- MATCH THE REFERENCE (person, Dec 20 2026, the 2M-like Grandpa story): new shot every ~1.5 s, the characters do big readable actions (walk, fall, pull, hug) while the camera mostly holds or drifts, object close-ups between people shots, golden-hour light, white one-word captions with a black edge. Details: docs/REFERENCE-LOOK.md. Our 2D stick-figure/flat videos underperformed, so stay in 3D.
 
 ## Don't
 
@@ -123,3 +124,18 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Where Shadows Go P1 (67 s, same style, same night): 22 views, only 17.4% stayed, 82.6% swiped. Same look and length, so the difference is the idea and the opening, not the render style or length.
 - Channel board then: Doorbell P1-3 939-1,337, Party Town P1-2 1,181-1,278, Lie Bell P2 63, Room Outside 27, Text 29, Door Number 17-21, the Dec 20 ~25 s power shorts 1-10 (only hours old).
 - Takeaways: familiar threat (fake Mom at the door) + rule shown in frame 1 + repeating sound payoff + cliffhanger end ("I love you." BONG). A 63 s video held 77%, so length isn't what kills a video; the opening is.
+
+### Reference look test (Dec 20 2026), 12 s, not for posting
+- Person sent the 2M-like Grandpa story TikTok as the target look, plus the "roblox-story-bg.mp3" bed they want in many videos, plus a plugins video (see docs/PLUGINS.md).
+- Built `animation/look_test_scene.js` (words: `animation/look_test_words.json`, no narration, bed only): sunset sky dome + sun disc, snowfall, footprints, beanie/scarf, crying close-up with tears, ice crack with impact lines + splash + shake, gold sparkle fade, reference-style white captions, 8 shots in 12 s.
+- Render: 372 frames, 3 frames.js workers, ~0.8 s a frame, about 3 minutes.
+- Gotchas: snapshot contact sheets sort t11 before t2 (name snaps with zero padding or read them in order). Cloning a kid's materials to fade them: keep the face material transparent (else the face goes black); only switch the body to transparent while it fades, or the DOF pass makes it look like glass.
+- Still behind the reference: snow too white (should take the sunset colour), no hair under hats, no object close-ups or interiors yet. Next steps are listed in docs/REFERENCE-LOOK.md.
+
+### Everyone Has A Superpower / Freeze Time, Part 1 (Dec 20 2026), first video in the reference look
+- Story idea from the person ("in this town everyone has a superpower, mine is freezing time, I'm bored at school"), plus a crush (Lily, girl voice) and a cliffhanger asking viewers what to do. 33.6 s, 16 lines.
+- Scene `animation/freeze1_scene.js`: one classroom set, a new shot every ~1.5 s (24 shots), object close-ups (clock, paper ball frozen mid-air), impact bursts on each snap and on the pencil hit, blue tint + white flash while time is frozen, everyone else's clock stops (`ft(t)`), me turning ice-blue when Lily unfreezes everyone but me (clone my materials, lerp to pale blue), white one-word captions.
+- Audio `animation/tools/freeze_audio.py`: the person's default bed (roblox-story-bg, loudness-normalised to -12 LUFS so it sits ~6 dB under the -18.5 LUFS voice), soft claps, snap, time-stop / time-start sweeps, clock ticks, pencil bonk, a low hit under Lily's last line.
+- Fixes from contact sheets: first close-ups were too tight (faces filled the frame); keep ~5.5 units from a seated kid's head. 'pony' hair reads as a boy from the front: use 'long' for girls. A camera looking +z flips left/right on screen (+x shows on the left). Big lean + nod hides a face: lean <= 4.
+- Render 1008 frames, 3 workers, ~0.85 s a frame, ~13 min. YouTube public Dec 20 ~2:25 PM Pacific: youtube.com/shorts/dMndJufx990 (checks passed, no copyright issue with the bed).
+- Results: (add when shared)
