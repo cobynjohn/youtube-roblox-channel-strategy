@@ -1,0 +1,24 @@
+SERIES: Party Town (new series, Dec 19 2026). Episode 1 is a standalone story; no part number in the title.
+Scene: animation/party1_scene.js. Voice: stories/party-town/lines.json (Kayla's lines use the girl voice).
+Audio: animation/tools/party_audio.py (party beat, drone, sound effects) + tools/mix.py room bed.
+
+Split in two (person, Dec 19): Part 1 = 0-37.3 s of the render + 1.6 s "FOLLOW FOR PART 2" freeze (38.9 s).
+Part 2 = 31.2-64.6 s (33.4 s); it opens on "Nobody talks about it", which works as the recap. Cut with ffmpeg from the same frames.
+
+PART 1 (public on YouTube Dec 19 2026 ~5:25 PM Pacific: youtube.com/shorts/4IoJOKM3VAw)
+Title: In This Town, All We Do Is Party At ASU... Nobody Remembers It #shorts
+Description: Every Friday the whole street parties. Dust storms, scooters in the lake, dancing palm trees. Every Saturday morning, nobody remembers a thing. So I hid my phone in a bush and hit record. Follow for Part 2.
+#inthistown #asu #animation #storytime
+Pinned comment: Would you go to this party? Yes or no 👇
+
+PART 2 (scheduled public on YouTube Dec 20 2026 5:30 PM Pacific: youtube.com/shorts/x7LaCoWPZpc)
+Title: I Hid My Phone At The ASU Party... At 3AM Everyone Froze #shorts
+Description: Part 2 of Party Town. Nobody remembers Friday night, so I recorded it. At 3 AM, everyone lined up for iced coffee.
+#inthistown #asu #animation #storytime
+Pinned comment: Would you drink the iced coffee? Yes or no 👇
+
+Upload: Part 2 24-48 h after Part 1. Related video: Part 1 -> Part 2, Part 2 -> Part 1.
+
+Notes: research hooks used (all PG, no real people, no logos): the viral time-lapse of a dust storm swallowing the ASU stadium,
+e-scooters everywhere, 115 degree Tempe heat, Tempe Town Lake, ASU's party-school reputation, maroon and gold colours,
+and a smiling "devil" in a red hoodie (Sun Devils). AI question: No.
