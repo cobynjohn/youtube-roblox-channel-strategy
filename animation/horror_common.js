@@ -92,7 +92,7 @@ function setLook({ sky = '#141d38', sun = .7, hemi = .6, sunColor = '#cfe0ff', g
 }
 
 // ---------- 3-second "what is going on?" openers (person's rule, Dec 19 2026): a random, weird action unrelated to the story.
-// Use as a pose: pose(k, { ...OPENERS.franticSquats(t), x, z, yaw }). Pair with openerCam() for the punch-in + shake.
+// Use as a pose: pose(k, { ...OPENERS.franticSquats(t), x, z, yaw }). Pair with openerShake() for the punch-in + shake. Sound: a hand clap on every squat bottom (person, Dec 19), one every 1/rate s.
 const OPENERS = {
   franticSquats: (t, { rate = 3.6, s = 0 } = {}) => {
     const ph = t * rate * 2 * Math.PI + s, k = (1 - Math.cos(ph)) / 2;              // 0 = standing, 1 = deep squat

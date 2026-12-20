@@ -12,7 +12,7 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 - Whoever the voice talks about is on screen, every face is visible, anything held is big enough to read.
 - Last line loops back into the first line, so a rewatch feels seamless.
 - Keep the end badge to 1-2 seconds.
-- Aim for just over 1 minute (61-75 s): TikTok's Creator Rewards only pays for videos over a minute (person agreed Dec 19). Shorts allow up to 3 minutes.
+- LENGTH (person, Dec 19 2026, replaces the old 61-75 s rule): aim for about 30 seconds (25-35 s), one complete story, no parts unless it goes viral. Why: YouTube ranks Shorts on swipe-away rate and loops, and a short video that loops past 100% beats a long one held 70% once (GitHub growth toolkits, TOOLS-RESEARCH Round 6). Our own data agrees: Doorbell Part 1 (21 s) is our most-viewed video, while the 61-64 s videos got under 10 views. Trade-off: TikTok Creator Rewards only pays over 60 s, so revisit once a video takes off.
 - Narrator: Kokoro am_adam read at speed 1.0, then played 1.35x faster (pitch rises with it). The person picked this from 4 samples on Dec 19; it imitates the ElevenLabs Adam voice used in trend videos. Real ElevenLabs Adam is pending their account.
 - Titles and captions (person's rule, Dec 19 2026): Part 2 and later always say "Part 2", "Part 3" etc.; Part 1 never says "Part 1" anywhere (title, description, on screen).
 - Upload copy: hook first in the title (about 40 characters show), 3-5 hashtags, pin an easy yes/no question, link Part N to Part N+1.
