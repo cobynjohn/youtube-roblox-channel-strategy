@@ -6,6 +6,8 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 
 - Frame 1 is the scariest image, with big on-screen words that ask a question.
 - THE 3-SECOND "WHAT IS GOING ON?" OPENER (person's rule, Dec 19 2026): the first 3 seconds show the main character doing a random, weird ACTION that has nothing to do with the story, e.g. squatting up and down super fast, a strange jerky dance, spinning in place. It's a pure attention grab; the story starts right after. Make a small library of these moves in the animation kit and reuse them. Sound for the squats opener: a clap on every squat (person, Dec 20), not a squeaky boing; see the claps block in `animation/tools/room_audio.py`.
+- MOM AT THE DOOR WINS (our data, Dec 20): every video over 900 views is a mom/door/midnight story or Party Town. Lie Bell Part 1 (impostor Mom knocks at midnight, the bell says she's lying) is our best at 4.6K. Give new ideas a familiar danger (someone pretending to be family, something at the door) plus one simple rule the viewer can test along with the kid.
+- Show the rule's object in frame 1 and give it a sound that repeats (the bell tower in shot 1, BONG on every lie). Viewers learn the rule in 3 seconds and wait for the next BONG.
 - Pick ideas that are ONE kid with ONE power, or ONE creature you can see (top outliers 6-15x their channel's median; abstract rules flop). See docs/TOOLS-RESEARCH.md Round 6.
 - Part 2 and later open with a one-line recap for new viewers.
 - Change the picture every 2-3 seconds (new shot, zoom, shake or cut on a word).
@@ -100,3 +102,9 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Gotchas: the camera far plane is 260, so far-away "outside" sets must fit inside that (my first window view rendered black). Don't name a helper `W` (clashes with the kit). `-x ** 2` is a JS syntax error, write `-(x ** 2)`.
 - Low-usage run (person at 50% weekly usage): 2 contact sheets, 1 full render. 65.1 s, 1953 frames, 3 frames.js workers: ~22 min.
 - Results: (add when shared)
+
+### Results: The Lie Bell Part 1 and Where Shadows Go Part 1 (checked Dec 20 2026, ~12:30 PM Pacific)
+- Lie Bell P1 (63 s, youtube.com/shorts/ym4O9IrZMw4): 4,647 public views (Studio: 6.6K views incl. repeats, 3.2K engaged), 76.7% stayed vs 23.3% swiped, avg view 0:49 of 1:04 (~77%), 117 likes. Traffic: 88% Shorts feed, 5% search (incl. "in this town").
+- Where Shadows Go P1 (67 s, same style, same night): 22 views, only 17.4% stayed, 82.6% swiped. Same look and length, so the difference is the idea and the opening, not the render style or length.
+- Channel board then: Doorbell P1-3 939-1,337, Party Town P1-2 1,181-1,278, Lie Bell P2 63, Room Outside 27, Text 29, Door Number 17-21, the Dec 20 ~25 s power shorts 1-10 (only hours old).
+- Takeaways: familiar threat (fake Mom at the door) + rule shown in frame 1 + repeating sound payoff + cliffhanger end ("I love you." BONG). A 63 s video held 77%, so length isn't what kills a video; the opening is.
