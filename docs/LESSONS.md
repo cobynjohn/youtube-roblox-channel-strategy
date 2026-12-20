@@ -109,3 +109,9 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Lesson: 2D styles cost almost nothing to render; the expensive part is writing the scene once. Audio for all three: `animation/tools/week_audio.py`.
 - Fix found in snaps: over-the-shoulder 3D shots hide the other face; use side-on cameras for two-person talks.
 - Results: (add views here)
+
+### Ten more 2D Part 1s, Dec 20 2026 (overnight)
+- Person: "these videos are great"; loves the cliffhangers (One Word/Emma, Monster), the voices, the squat opener (but vary it). Loud claps were "obnoxious on headphones": claps are now soft (gain .12, muffled).
+- Moved the rigs into `animation/flat/stick_kit.js` and `toon_kit.js` (scene's first line `// KIT: stick|toon` pulls it in). New openers: `stickOpener('spin'|'windmill'|'squats')`, `kidOpener('spin'|'jitter'|'squats')`.
+- Made: Word Above Heads, Draw It Real, Toaster Dragon, Monster Scared (scheduled on YouTube Sun/Mon), then Late Reflection, Dad's Thoughts, Sneeze Swap, Growing Goldfish, Teddy Blink, No-Shadow Sitter. Each ~25 s, ~0.02 s a frame to render (under 20 s per video).
+- Lesson: the expensive part is now only writing the scene (~60-90 lines with the kits).

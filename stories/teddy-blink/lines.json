@@ -1,0 +1,53 @@
+[
+ {
+  "say": "My teddy bear moves every time I blink.",
+  "pause": 0.1
+ },
+ {
+  "say": "Blink. He's on the shelf.",
+  "pause": 1.6
+ },
+ {
+  "say": "Blink. He's on my pillow.",
+  "pause": 0.3
+ },
+ {
+  "say": "Blink. He's holding my toothbrush.",
+  "pause": 0.3
+ },
+ {
+  "say": "Mom says I just forget where I put him.",
+  "pause": 0.3
+ },
+ {
+  "say": "Stop being silly and go to sleep.",
+  "pause": 0.2,
+  "voice": "girl"
+ },
+ {
+  "say": "So last night I didn't blink. Not once. For a whole minute.",
+  "pause": 0.35
+ },
+ {
+  "say": "My eyes burned. He just sat there. Staring.",
+  "pause": 0.35
+ },
+ {
+  "say": "Finally, I blinked.",
+  "pause": 0.4
+ },
+ {
+  "say": "He was gone.",
+  "pause": 0.4
+ },
+ {
+  "say": "Then, right behind my ear, a tiny voice whispered.",
+  "pause": 0.35
+ },
+ {
+  "say": "Blink again.",
+  "pause": 0.3,
+  "voice": "bm_lewis",
+  "tail": 1.6
+ }
+]

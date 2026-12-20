@@ -1,0 +1,54 @@
+[
+ {
+  "say": "Every time I sneeze, I swap bodies with whoever's closest.",
+  "pause": 0.1
+ },
+ {
+  "say": "Achoo! I was the dog for a whole afternoon.",
+  "pause": 1.6
+ },
+ {
+  "say": "Achoo! I was Mom. I had to go to her job.",
+  "pause": 0.3
+ },
+ {
+  "say": "Honey, why is my body eating cereal off the floor?",
+  "pause": 0.3,
+  "voice": "girl"
+ },
+ {
+  "say": "I always sneeze back before dinner. Easy.",
+  "pause": 0.3
+ },
+ {
+  "say": "But today, old Mr. Green from next door leaned in close.",
+  "pause": 0.35
+ },
+ {
+  "say": "Bless you, kid.",
+  "pause": 0.2,
+  "voice": "bm_george"
+ },
+ {
+  "say": "Achoo!",
+  "pause": 0.3
+ },
+ {
+  "say": "Suddenly my back hurt, and I had a cane.",
+  "pause": 0.3
+ },
+ {
+  "say": "And my body was running away down the street, laughing.",
+  "pause": 0.35
+ },
+ {
+  "say": "Thanks for the young body, kid!",
+  "pause": 0.2,
+  "voice": "bm_george"
+ },
+ {
+  "say": "And he's not allergic to anything.",
+  "pause": 0.35,
+  "tail": 1.6
+ }
+]

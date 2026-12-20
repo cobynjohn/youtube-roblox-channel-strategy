@@ -87,3 +87,13 @@ function stickDog(x, y, s, still, wag = 0) { line([[x - 70 * s, y - 80 * s], [x 
   ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(x + 108 * s, y - 128 * s, 5 * s, 0, TAU); ctx.fill(); ctx.beginPath(); ctx.arc(x + 132 * s, y - 115 * s, 8 * s, 0, TAU); ctx.fill(); }
 // reveal a drawing left-to-right like it's being drawn: call before, then restore with ctx.restore()
 function drawOn(x, y, w, h, k) { ctx.save(); ctx.beginPath(); ctx.rect(x, y, w * clamp(k), h); ctx.clip(); }
+// 3-second openers for stick figures (person: vary them). kind: squats | spin | windmill
+function stickOpener(kind, t, x, o, s = 1.25) {
+  if (kind === 'spin') { const ph = t * 9; ctx.save(); ctx.translate(x, 0); ctx.scale(Math.cos(ph) || .01, 1); ctx.translate(-x, 0); const m = stick(x, GROUND, s, { ...STAND(t), armL: [100, 0], armR: [-100, 0], legL: [20, 0], legR: [-20, 0], face: 'grin', f: Math.cos(ph) > 0 ? 1 : -1 }, o); ctx.restore(); return m; }
+  if (kind === 'windmill') { const a = t * 900; return stick(x, GROUND - 30 * Math.abs(Math.sin(t * 12)), s, { armL: [a % 360, 0], armR: [(a + 180) % 360, 0], legL: [25 * Math.sin(t * 24), 10], legR: [-25 * Math.sin(t * 24), 10], lean: 0, face: 'o' }, o); }
+  const k = squatK(t); return stick(x, GROUND, s, { legL: [80 * k, 140 * k], legR: [70 * k, 130 * k], armL: [90 * k + 10, -20 * k], armR: [90 * k - 10, -20 * k], lean: 28 * k, face: k > .5 ? 'angry' : 'grin' }, o);
+}
+function bathroom(dark) { ground(false); rect(470, 520, 560, 700, { w: 12, fill: dark ? '#1a2036' : '#cfe4f6', id: 95 }); line([[440, 1220], [1060, 1220]], { w: 14, id: 96 }); }
+function bubbleWord(x, y, text, color = INK, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#fffef8'; ctx.strokeStyle = INK; ctx.lineWidth = 6; for (const [a, b, r] of [[-60, 0, 60], [0, -20, 70], [60, 0, 60], [0, 25, 55]]) { ctx.beginPath(); ctx.arc(a, b, r, 0, TAU); ctx.fill(); ctx.stroke(); } ctx.beginPath(); ctx.ellipse(0, 0, 110, 55, 0, 0, TAU); ctx.fill();
+  for (const [a, b, r] of [[-70, 90, 14], [-95, 125, 8]]) { ctx.beginPath(); ctx.arc(a, b, r, 0, TAU); ctx.fill(); ctx.stroke(); }
+  ctx.font = `800 ${text.length > 9 ? 34 : 48}px Montserrat`; ctx.fillStyle = color; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 0); ctx.restore(); }

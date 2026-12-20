@@ -77,6 +77,25 @@ elif story == 'draw':
 elif story == 'monster':
     parts = [(0, L[7], 'silly'), (L[7], L[11], 'tense'), (L[11], total, 'drone')]; mute = []
     ev += [[L[2], BARK, .3], [word('up', 2) + .2, BOOM, .6], [word('up', 2), WHOOSH, .4]]
+elif story == 'mirror':
+    parts = [(0, L[7], 'silly'), (L[7], L[9], 'tense'), (L[9], total, 'drone')]; mute = []
+    ev += [[word('wave') + 3, POP, .4], [L[7], BOOM, .5], [L[8], WHOOSH, .4], [L[11], BOOM, .6]]
+elif story == 'dad':
+    parts = [(0, L[5], 'silly'), (L[5], L[10], 'mystery'), (L[10], total, 'drone')]; mute = []
+    ev += [[L[i] + .5, POP, .4] for i in (1, 2, 3, 4)] + [[LS[6], WHOOSH, .4], [L[7] + .3, TICK, .6], [L[8] + .2, WHOOSH, .5], [word('now'), BOOM, .8]]
+elif story == 'sneeze':
+    parts = [(0, L[5], 'silly'), (L[5], L[8], 'mystery'), (L[8], total, 'tense')]; mute = []
+    ev += [[word('achoo', n), WHOOSH, .5] for n in (1, 2, 3)] + [[word('achoo', 3), BOOM, .5], [L[11], BOOM, .5]]
+elif story == 'fish':
+    parts = [(0, L[6], 'silly'), (L[6], total, 'drone')]; mute = []
+    ev += [[word('grape'), POP, .4], [word('banana'), POP, .4], [word('friday'), UP, .4], [word('blub'), BOING, .7], [word('blub') + .2, BOOM, .5]]
+    ev += [[L[7] + .3 + i * .45, STEP, .35] for i in range(8)]
+elif story == 'teddy':
+    parts = [(0, L[6], 'silly'), (L[6], total, 'tense')]; mute = []
+    ev += [[word('blink', n), WHOOSH, .35] for n in (2, 3, 4)] + [[word('blinked'), WHOOSH, .45], [word('gone'), BOOM, .5], [LS[11], TAPE, .3]]
+elif story == 'sitter':
+    parts = [(0, L[6], 'mystery'), (L[6], L[9], 'tense'), (L[9], total, 'drone')]; mute = []
+    ev += [[L[6] + .3, TICK, .5], [L[6] + .7, TICK, .5], [word('cancelled'), BOOM, .4], [L[10], WHOOSH, .4], [LS[11], BOOM, .6]]
 music = np.zeros(N)
 for a0, b0, k in parts:
     n0, n1 = int(a0 * SR), min(N, int(b0 * SR))

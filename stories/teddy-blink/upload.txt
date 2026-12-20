@@ -1,0 +1,8 @@
+SERIES: My Teddy Bear Moves Every Time I Blink (new series, Dec 20 2026, flat cartoon style: animation/flat/teddy1_scene.js). Part 1 only; Part 2 only if views are good. Crazy-cliffhanger ending (person rule).
+Voice: stories/teddy-blink/lines.json. Audio: animation/tools/week_audio.py teddy + tools/mix.py room bed. Soft opener.
+
+Title: My Teddy Bear Moves Every Time I Blink #shorts
+Description: My Teddy Moves Every Time I Blink Follow for Part 2.
+Shelf. Pillow. Holding my toothbrush. So I stopped blinking...
+Pinned comment: #animation #creepy #teddy #storytime
+AI label: YouTube altered/synthetic = Yes. TikTok AI-generated content = on.

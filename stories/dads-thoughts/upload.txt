@@ -1,0 +1,8 @@
+SERIES: I Can Hear Everyone's Thoughts. Except Dad's. (new series, Dec 20 2026, stick-figure style: animation/flat/dad1_scene.js). Part 1 only; Part 2 only if views are good. Crazy-cliffhanger ending (person rule).
+Voice: stories/dads-thoughts/lines.json. Audio: animation/tools/week_audio.py dad + tools/mix.py room bed. Soft opener.
+
+Title: I Can Hear Everyone's Thoughts. Except Dad's. #shorts
+Description: I Can Hear Everyone's Thoughts. Except Dad's. Follow for Part 2.
+Pizza. Is my hair weird? Silence from Dad for 11 years. Until tonight at dinner...
+Pinned comment: #animation #stickman #creepy #storytime
+AI label: YouTube altered/synthetic = Yes. TikTok AI-generated content = on.

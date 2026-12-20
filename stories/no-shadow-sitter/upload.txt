@@ -1,0 +1,8 @@
+SERIES: Our New Babysitter Has No Shadow (new series, Dec 20 2026, flat cartoon style: animation/flat/sitter1_scene.js). Part 1 only; Part 2 only if views are good. Crazy-cliffhanger ending (person rule).
+Voice: stories/no-shadow-sitter/lines.json. Audio: animation/tools/week_audio.py sitter + tools/mix.py room bed. Soft opener.
+
+Title: Our New Babysitter Has No Shadow #shorts
+Description: Our New Babysitter Has No Shadow Follow for Part 2.
+No shadow. Never blinks. Not in mirrors. Then Mom called: the babysitter cancelled.
+Pinned comment: #animation #creepy #babysitter #storytime
+AI label: YouTube altered/synthetic = Yes. TikTok AI-generated content = on.

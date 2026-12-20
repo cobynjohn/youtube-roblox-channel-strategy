@@ -86,12 +86,12 @@ function dog(x, y, s, p = {}) {
 }
 function bone(x, y, s) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.roundRect(-50, -14, 100, 28, 14); for (const a of [-1, 1]) for (const b of [-1, 1]) { ctx.moveTo(a * 52 + 18, b * 16); ctx.arc(a * 52, b * 16, 18, 0, TAU); } fillStroke('#fff4dc', 7); ctx.restore(); }
 function mom(x, y, s, p = {}) {
-  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); shadow(0, 0, 120);
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); if (!p.noShadow) shadow(0, 0, 120);
   limb([[-30, -170], [-36, -10]], '#f5c79f', 30); limb([[30, -170], [36, -10]], '#f5c79f', 30);
-  ctx.beginPath(); ctx.moveTo(-60, -360); ctx.lineTo(60, -360); ctx.lineTo(100, -150); ctx.lineTo(-100, -150); ctx.closePath(); fillStroke('#ff7eb6');
+  ctx.beginPath(); ctx.moveTo(-60, -360); ctx.lineTo(60, -360); ctx.lineTo(100, -150); ctx.lineTo(-100, -150); ctx.closePath(); fillStroke(p.dress || '#ff7eb6');
   limb([[-60, -340], [-110, -250]], '#f5c79f', 28); limb([[60, -340], [120, -380 + 30 * Math.sin(T * 9)]], '#f5c79f', 28);
-  ell(0, -460, 100, 95, '#f5c79f'); ctx.beginPath(); ctx.moveTo(-104, -440); ctx.bezierCurveTo(-130, -600, 130, -600, 104, -440); ctx.lineTo(116, -330); ctx.lineTo(70, -400); ctx.bezierCurveTo(40, -480, -40, -480, -70, -400); ctx.lineTo(-116, -330); ctx.closePath(); fillStroke('#7a3f1f');
-  eyes(0, -460, 24, 38, { mode: p.eyes || 'happy' }); mouth(0, -410, 48, p.mouth || 'smile');
+  ell(0, -460, 100, 95, '#f5c79f'); ctx.beginPath(); ctx.moveTo(-104, -440); ctx.bezierCurveTo(-130, -600, 130, -600, 104, -440); ctx.lineTo(116, -330); ctx.lineTo(70, -400); ctx.bezierCurveTo(40, -480, -40, -480, -70, -400); ctx.lineTo(-116, -330); ctx.closePath(); fillStroke(p.hair || '#7a3f1f');
+  eyes(0, -460, 24, 38, { mode: p.eyes || 'happy', look: p.look || 0 }); mouth(0, -410, 48, p.mouth || 'smile');
   ctx.restore();
 }
 function bubble(x, y, t0, t, draw, w = 330, h = 250) {   // thought bubble that pops in at t0
@@ -121,4 +121,10 @@ function set(dark) {   // bedroom in world coords (about -300..1400 wide)
   rr(-560, 1080, 560, 250, 40, '#6fa8ff'); rr(-560, 1000, 160, 100, 30, '#ffffff');   // bed
   ctx.fillStyle = '#ff9ec7'; ctx.beginPath(); ctx.ellipse(560, FLOOR + 120, 420, 70, 0, 0, TAU); ctx.fill();
   if (dark) { ctx.fillStyle = `rgba(30,10,60,${.45 * dark})`; ctx.fillRect(-800, -400, 2800, 3000); }
+}
+// 3-second openers for the cartoon kid (person: vary them). kind: squats | spin | jitter
+function kidOpener(kind, t, x) {
+  if (kind === 'spin') { ctx.save(); ctx.translate(x, 0); ctx.scale(Math.cos(t * 9) || .01, 1); ctx.translate(-x, 0); kid(x, FLOOR + 20, 1, { arms: [100, 100], eyes: 'happy', mouth: 'laugh' }); ctx.restore(); return; }
+  if (kind === 'jitter') { const j = Math.abs(Math.sin(t * 11)); kid(x + 18 * Math.sin(t * 37), FLOOR + 20 - 160 * j, 1, { squat: 1 - j, arms: [150 - 60 * j, 150 - 60 * j], eyes: 'wide', mouth: 'o' }); return; }
+  const k = squatK(t); kid(x, FLOOR + 20, 1, { squat: k, arms: [lerp(20, 80, k), lerp(20, 80, k)], eyes: k > .5 ? 'blink' : 'open', mouth: k > .5 ? 'o' : 'laugh' });
 }

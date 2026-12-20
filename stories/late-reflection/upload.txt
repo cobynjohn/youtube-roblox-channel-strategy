@@ -1,0 +1,8 @@
+SERIES: My Reflection Is Always 3 Seconds Late (new series, Dec 20 2026, stick-figure style: animation/flat/mirror1_scene.js). Part 1 only; Part 2 only if views are good. Crazy-cliffhanger ending (person rule).
+Voice: stories/late-reflection/lines.json. Audio: animation/tools/week_audio.py mirror + tools/mix.py room bed. Soft opener.
+
+Title: My Reflection Is Always 3 Seconds Late #shorts
+Description: My Reflection Is Always 3 Seconds Late Follow for Part 2.
+I wave, it waves 3 seconds later. Then one morning it was EARLY... and screaming.
+Pinned comment: #animation #stickman #creepy #storytime
+AI label: YouTube altered/synthetic = Yes. TikTok AI-generated content = on.

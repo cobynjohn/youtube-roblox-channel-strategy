@@ -1,0 +1,8 @@
+SERIES: My Goldfish Gets Bigger Every Night (new series, Dec 20 2026, flat cartoon style: animation/flat/fish1_scene.js). Part 1 only; Part 2 only if views are good. Crazy-cliffhanger ending (person rule).
+Voice: stories/growing-goldfish/lines.json. Audio: animation/tools/week_audio.py fish + tools/mix.py room bed. Soft opener.
+
+Title: My Goldfish Gets Bigger Every Night #shorts
+Description: My Goldfish Gets Bigger Every Night Follow for Part 2.
+Grape. Banana. Too big for the bowl. Then the tank was empty... and the footprints stopped at my bed.
+Pinned comment: #animation #creepy #goldfish #storytime
+AI label: YouTube altered/synthetic = Yes. TikTok AI-generated content = on.
