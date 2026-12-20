@@ -1,0 +1,112 @@
+[
+ {
+  "say": "In this town, whatever you do in your room, you have to do outside.",
+  "pause": 0.1
+ },
+ {
+  "say": "So I sleep on the front lawn.",
+  "pause": 0.35
+ },
+ {
+  "say": "My neighbor Leo plays video games on the sidewalk.",
+  "pause": 0.35
+ },
+ {
+  "say": "My sister Mia does homework in the middle of the street.",
+  "pause": 0.35
+ },
+ {
+  "say": "The cars just drive around her.",
+  "pause": 0.3
+ },
+ {
+  "say": "And Dad brushes his teeth at the mailbox.",
+  "pause": 0.35
+ },
+ {
+  "say": "Even my goldfish lives in a bucket on the porch.",
+  "pause": 0.35
+ },
+ {
+  "say": "Nobody knows why. Our bedrooms are still there. Perfectly clean, and totally empty.",
+  "pause": 0.42
+ },
+ {
+  "say": "I asked Mom.",
+  "pause": 0.35
+ },
+ {
+  "say": "Because it's the rule, sweetie.",
+  "voice": "girl",
+  "pause": 0.25
+ },
+ {
+  "say": "That's what she says about everything.",
+  "pause": 0.35
+ },
+ {
+  "say": "But some things here are weird. The clouds never move. Every single one hangs on a string. And sometimes the whole sky shakes, like somebody bumped into it.",
+  "pause": 0.42
+ },
+ {
+  "say": "And every night at nine, the sun turns off. With a click.",
+  "pause": 0.42
+ },
+ {
+  "say": "Then Mia broke the rule. She played with her dolls in her room.",
+  "pause": 0.42
+ },
+ {
+  "say": "The next morning, her bed was made, her dolls were lined up, and there was a note on the floor, written in giant crayon.",
+  "pause": 0.42
+ },
+ {
+  "say": "No playing in your room.",
+  "voice": "girl",
+  "pause": 0.2,
+  "show": "NO PLAYING IN YOUR ROOM."
+ },
+ {
+  "say": "So last night, I stayed in my room.",
+  "pause": 0.42
+ },
+ {
+  "say": "At nine, click.",
+  "pause": 0.3
+ },
+ {
+  "say": "Then my whole roof lifted off, and an eye, bigger than my bed, looked down at me.",
+  "pause": 0.42
+ },
+ {
+  "say": "Mom! One of my dolls is in his room again!",
+  "voice": "girl",
+  "pause": 0.3
+ },
+ {
+  "say": "That's when I got it. Our whole town is a toy, on a giant girl's bedroom floor.",
+  "pause": 0.42
+ },
+ {
+  "say": "The sun is her lamp. The clouds hang from her ceiling.",
+  "pause": 0.35
+ },
+ {
+  "say": "She picked me up with two fingers, and smiled.",
+  "pause": 0.35
+ },
+ {
+  "say": "You know the rule. Whatever you do in your room, you have to do outside.",
+  "voice": "girl",
+  "pause": 0.3
+ },
+ {
+  "say": "Then she carried me to her window. Her window.",
+  "pause": 0.4
+ },
+ {
+  "say": "And outside, the clouds were hanging on strings.",
+  "pause": 0.35,
+  "tail": 1.0
+ }
+]

@@ -5,7 +5,7 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 ## Do
 
 - Frame 1 is the scariest image, with big on-screen words that ask a question.
-- THE 3-SECOND "WHAT IS GOING ON?" OPENER (person's rule, Dec 19 2026): the first 3 seconds show the main character doing a random, weird ACTION that has nothing to do with the story, e.g. squatting up and down super fast, a strange jerky dance, spinning in place. It's a pure attention grab; the story starts right after. Make a small library of these moves in the animation kit and reuse them.
+- THE 3-SECOND "WHAT IS GOING ON?" OPENER (person's rule, Dec 19 2026): the first 3 seconds show the main character doing a random, weird ACTION that has nothing to do with the story, e.g. squatting up and down super fast, a strange jerky dance, spinning in place. It's a pure attention grab; the story starts right after. Make a small library of these moves in the animation kit and reuse them. Sound for the squats opener: a clap on every squat (person, Dec 20), not a squeaky boing; see the claps block in `animation/tools/room_audio.py`.
 - Pick ideas that are ONE kid with ONE power, or ONE creature you can see (top outliers 6-15x their channel's median; abstract rules flop). See docs/TOOLS-RESEARCH.md Round 6.
 - Part 2 and later open with a one-line recap for new viewers.
 - Change the picture every 2-3 seconds (new shot, zoom, shake or cut on a word).
@@ -90,4 +90,13 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Camera gotcha: style_lock's `camera.lookAt` dollies the camera back about 1.19x from the look point, so a far look target puts the lens way behind where you set it (it ended up inside a house). Use `fix: true` on a shot to give the real lens position (see party1_scene.js renderAt).
 - Kids standing on porches: house fronts are at x = +-9, so put people at x = +-7.6 or they stand inside the wall.
 - 64.6 s, 1938 frames. 3 frames.js workers in parallel on different time ranges (same output folder, it skips existing frames): about 17 min total instead of ~45.
+- Results: (add when shared)
+
+### Room Outside, episode 1 (Dec 20 2026), new series, Part 1 only
+- "In this town, whatever you do in your room, you have to do outside": bed on the lawn, Leo gaming on the sidewalk, Mia's homework desk in the road, Dad brushing at the mailbox, goldfish in a porch bucket. Clues: clouds on strings, the sky shakes, the sun clicks off at nine. Twist: the town is a toy on a giant girl's bedroom floor (same `buildTown()` scaled 0.075 inside her room). Hook for Part 2: outside HER window the clouds hang on strings too.
+- Opens with `OPENERS.franticSquats` next to the bed on the lawn (3 s), so the opener also shows the rule.
+- Upgrade this video: music per mood (`animation/tools/room_audio.py`, sections keyed to narration lines) + click/rumble/creak/boom effects.
+- New tricks: shot times come from narration lines (`SPEC.lines`, added in the words-json step), so retiming the voice doesn't break shots. A giant looking into a room = the normal kid scaled 16x, root rotated x +90 (face down) and placed 4.6 x scale back along -z so the head sits over the room.
+- Gotchas: the camera far plane is 260, so far-away "outside" sets must fit inside that (my first window view rendered black). Don't name a helper `W` (clashes with the kit). `-x ** 2` is a JS syntax error, write `-(x ** 2)`.
+- Low-usage run (person at 50% weekly usage): 2 contact sheets, 1 full render. 65.1 s, 1953 frames, 3 frames.js workers: ~22 min.
 - Results: (add when shared)

@@ -1,0 +1,11 @@
+SERIES: Room Outside (new series, Dec 20 2026). Part 1 only for now; Part 2 only if views are good (person's rule). No "Part 1" anywhere.
+Scene: animation/room1_scene.js. Voice: stories/room-outside/lines.json (Mom and the giant girl use the girl voice).
+Audio: animation/tools/room_audio.py (music per mood + sound effects) + tools/mix.py room bed.
+
+Title: In This Town, Everything You Do In Your Room Happens Outside #shorts
+Description: I sleep on the front lawn. My sister does homework in the middle of the street. Nobody knows why... until the sun turned off with a click. Follow for Part 2.
+#inthistown #animation #storytime #mystery
+Pinned comment: Would you sleep on your front lawn? Yes or no 👇
+AI question (altered or synthetic content): No (clearly a cartoon).
+
+Part 2 idea (only if Part 1 does well): her window shows clouds on strings too. Her town is a toy in an even bigger room. She has the same rule from HER mom.
