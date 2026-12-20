@@ -17,6 +17,7 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 - Titles and captions (person's rule, Dec 19 2026): Part 2 and later always say "Part 2", "Part 3" etc.; Part 1 never says "Part 1" anywhere (title, description, on screen).
 - Upload copy: hook first in the title (about 40 characters show), 3-5 hashtags, pin an easy yes/no question, link Part N to Part N+1.
 - Reuse sets from earlier parts. It saves render time and keeps the series consistent.
+- MATCH THE REFERENCE (person, Dec 20 2026, the 2M-like Grandpa story): new shot every ~1.5 s, the characters do big readable actions (walk, fall, pull, hug) while the camera mostly holds or drifts, object close-ups between people shots, golden-hour light, white one-word captions with a black edge. Details: docs/REFERENCE-LOOK.md. Our 2D stick-figure/flat videos underperformed, so stay in 3D.
 
 ## Don't
 
@@ -100,3 +101,10 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Gotchas: the camera far plane is 260, so far-away "outside" sets must fit inside that (my first window view rendered black). Don't name a helper `W` (clashes with the kit). `-x ** 2` is a JS syntax error, write `-(x ** 2)`.
 - Low-usage run (person at 50% weekly usage): 2 contact sheets, 1 full render. 65.1 s, 1953 frames, 3 frames.js workers: ~22 min.
 - Results: (add when shared)
+
+### Reference look test (Dec 20 2026), 12 s, not for posting
+- Person sent the 2M-like Grandpa story TikTok as the target look, plus the "roblox-story-bg.mp3" bed they want in many videos, plus a plugins video (see docs/PLUGINS.md).
+- Built `animation/look_test_scene.js` (words: `animation/look_test_words.json`, no narration, bed only): sunset sky dome + sun disc, snowfall, footprints, beanie/scarf, crying close-up with tears, ice crack with impact lines + splash + shake, gold sparkle fade, reference-style white captions, 8 shots in 12 s.
+- Render: 372 frames, 3 frames.js workers, ~0.8 s a frame, about 3 minutes.
+- Gotchas: snapshot contact sheets sort t11 before t2 (name snaps with zero padding or read them in order). Cloning a kid's materials to fade them: keep the face material transparent (else the face goes black); only switch the body to transparent while it fades, or the DOF pass makes it look like glass.
+- Still behind the reference: snow too white (should take the sunset colour), no hair under hats, no object close-ups or interiors yet. Next steps are listed in docs/REFERENCE-LOOK.md.

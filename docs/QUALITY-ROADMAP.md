@@ -29,6 +29,13 @@ The person wants the quality upgrades done before starting the new town series (
 - [ ] Full-story compilation: stitch Parts 1-3 into one horizontal 16:9 long-form video (2-3 min) with a title card. Cheap, since the shots already exist; render 16:9 versions of the stills.
 - [ ] A true long-form episode (4-8 min) once Step 1 and 2 are done, built from reusable sets.
 
+## Step 4b: Reference look (Dec 20 2026, docs/REFERENCE-LOOK.md)
+- [x] Golden-hour sky, snow, footprints, impact lines, tears, sparkle fade, white captions (Dec 20, look test).
+- [ ] Snow/ground that takes the sunset colour.
+- [ ] Hair under hats, more hair styles, mustaches, printed jacket logos.
+- [ ] Object close-up prop kit (clock, pancakes, calendar, newspaper, pet) cut in between people shots.
+- [ ] Warm interiors with wallpaper, fridge, TV and photos.
+
 ## Step 5: Polish
 - [ ] Thumbnail/cover frame designed on purpose for each video.
 - [ ] Captions with a pop-in animation and a coloured emphasis word.

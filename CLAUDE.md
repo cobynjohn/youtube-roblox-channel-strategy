@@ -13,7 +13,9 @@ This repo is the channel's memory. Every video should come out a little better t
 
 - Girls talk in their own voice (person, Dec 19 2026): when a girl or woman is in the story, give her spoken lines and voice them with the girl voice. In `lines.json` add `"voice": "girl"` to her lines (`lib/voice.py` uses Kokoro `af_bella` with the same 1.35x tape speed-up as the narrator).
 - Titles (person, Dec 19 2026): Part 1 never says "Part 1". Part 2 and later always say the part number in the title (e.g. "... (Part 2)") and caption.
-- Every video gets a background sound bed (music or ambience) under the voice.
+- Every video gets a background sound bed (music or ambience) under the voice. Default bed (person, Dec 20 2026): `music/mystery-bed-roblox-story-bg.mp3` in the project folder, in a lot of videos, not just mysteries. Sad stories get soft sad music.
+- Target look (person, Dec 20 2026): the 2M-like Grandpa story TikTok. Use the 3D animated style (not the 2D stick-figure/flat ones) and follow `docs/REFERENCE-LOOK.md`: a new shot every ~1.5 s, big body actions, white one-word captions with a black edge.
+- Skills in `.claude/skills/` (see `docs/PLUGINS.md`): run `humanizer` on titles, descriptions and scripts; use `copywriting`/`social` for upload copy.
 - Length (person, Dec 20 2026): about 30 seconds (25-35 s), one complete story; matches the research in PR 7.
 - The first 3 seconds are a random weird action (e.g. `OPENERS.franticSquats`); the squats get a clap sound on every squat (person, Dec 20 2026).
 
