@@ -70,3 +70,12 @@ Read: Jakeschincariol/youtube-agent-skill (10.7K stars; skills yt-viral, yt-rete
 
 ### Our channel, public counts Dec 19 ~7:15 PM Pacific
 Doorbell P1 1.1K, P2 924, P3 874; Party Town P1 424; Door Number P1 5, P2 3; Text From My Own Number 5; Party Town P2 10 (went public Dec 19 7:11 PM Pacific). The first series (mom, doorbell, clear danger) is still our best; the door-number and text videos barely got shown, which points at the hook/first frame, not the length.
+
+## Round 7 (Dec 20, 2026): tutorial "How to Make Viral 3D Roblox Shorts Using Claude (Free Skill)"
+https://www.youtube.com/watch?v=xYR6AItHfFI (303K views, 10 days old; transcript read). Same Claude + code pipeline as ours, no Roblox Studio or Blender.
+- The channel it studies (34M views on one video, ~30 videos): early 30 s "I became a pirate" clips stayed under 2M. Hits came after switching to "a world with one strange rule", about 2 minutes long, one emoji in the title. NOTE: this cuts against our ~30 s rule; that channel already had an audience. Test one ~2 min story once a short video does well.
+- ElevenLabs "Auto Tag" adds emotion cues (whisper, chuckle) so the narrator sounds like a storyteller. Another reason to get ElevenLabs when the person is ready.
+- Every character gets a face sheet (fixed set of expressions) so faces stay consistent. Fits the character upgrade.
+- 87 shots in a 2-minute story: a new shot on almost every sentence.
+- Preview the storyboard (one still per shot) and fix it before rendering, to save time and usage. We already do this with contact sheets.
+- Their example story is gentle and specific (every kid gets one key at ten; mine opens the broom cupboard; everyone calls me Mop). Concrete names, a funny low point, a mystery hook ("nobody knows who made the locks").
