@@ -5,7 +5,7 @@ Audio: animation/tools/party_audio.py (party beat, drone, sound effects) + tools
 Split in two (person, Dec 19): Part 1 = 0-37.3 s of the render + 1.6 s "FOLLOW FOR PART 2" freeze (38.9 s).
 Part 2 = 31.2-64.6 s (33.4 s); it opens on "Nobody talks about it", which works as the recap. Cut with ffmpeg from the same frames.
 
-PART 1
+PART 1 (public on YouTube Dec 19 2026 ~5:25 PM Pacific: youtube.com/shorts/4IoJOKM3VAw)
 Title: In This Town, All We Do Is Party At ASU... Nobody Remembers It #shorts
 Description: Every Friday the whole street parties. Dust storms, scooters in the lake, dancing palm trees. Every Saturday morning, nobody remembers a thing. So I hid my phone in a bush and hit record. Follow for Part 2.
 #inthistown #asu #animation #storytime
