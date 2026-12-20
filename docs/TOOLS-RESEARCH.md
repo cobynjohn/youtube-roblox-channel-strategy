@@ -54,3 +54,19 @@ Watched as 12-frame contact sheets (tab was muted, so voices were not compared b
   3. Frame 1 shows the rule as a striking picture (a giant grinning stilt creature, a kid holding a "Hello!" sign, a kid jumping off a roof). Ours opens on a smiling crowd at night.
   4. One complete story per video (43-94 s) with a single twist; emotional twists do as well as horror. We split one 65 s story into two parts.
   5. Captions are one or two words, centred mid-screen, white with a coloured emphasis word. Ours are similar; small gap.
+
+## Round 6 (Dec 20, 2026): GitHub research on getting the most views per Short
+Read: Jakeschincariol/youtube-agent-skill (10.7K stars; skills yt-viral, yt-retention, yt-shorts) and sergebulaev/youtube-skills (references/algorithm-heuristics.md). Then applied their "outlier" method by hand to In This Town channels.
+- **Rank ideas by how far a video beats its own channel's median, not by raw views** (yt-viral). Done on 6 channels (48 latest Shorts each, Dec 20):
+  - cannonanimates (median 2.5M): best were "The Kid Who Could Phase Through Anything" (8.4x), "He Could See One Word Above Everyone's Head" (6.4x), "The Boy Who Could Borrow People's Talent" (6.0x). Weakest were abstract ideas ("Everyone Can See How Many People Miss Them", 112K).
+  - jiegamingstudio (median 0.9M): relatable kid life in a blocky world: "Boys Vs Girls On Christmas Morning" (3.9x), "Everyone in my family has a SECRET account" (3.6x), "School Fire Drill" (3.6x).
+  - ultimatelyAnimated (median 24K, 32 Shorts): one hit, "If You Frown, The Grin Takes You" (14.8x, a giant creature you can see in frame 1). Abstract rules flopped ("If Your Reflection Blinks First", 2K).
+  - Gneef (median 4.3M): one-word emoji titles; volume and consistency. 
+  - Pattern: hits are ONE kid with ONE power or ONE visible creature, said in under 8 words. Abstract rules and counters flop.
+- **Shorts rank mainly on swipe-away rate and loops.** Frame 1 is the whole funnel; state the tension with on-screen text so it works muted; write the ending to flow into line 1. A Short that loops past 100% beats a longer one held 70% once. Under 60 s performs best on YouTube (but TikTok pays only over 60 s: test both).
+- **Retention export** (yt-retention): Studio > video > Analytics > Engagement > retention chart > download. Fix the hook leak first (first 3 s on a Short), then cliffs (one steep drop = one bad moment), then the slow slide (cut).
+- **Packaging:** title 40-60 chars, click words first, no keyword stuffing; never promise what the first seconds don't show. Reply to comments in the first hour.
+- **Volume:** a hit comes after many tries (ultimatelyAnimated: 1 hit in 32). Post often and consistently rather than polishing one video for days.
+
+### Our channel, public counts Dec 20 ~7:15 PM Pacific
+Doorbell P1 1.1K, P2 924, P3 874; Party Town P1 424; Door Number P1 5, P2 3; Text From My Own Number 5; Party Town P2 10 (went public Dec 19 7:11 PM Pacific). The first series (mom, doorbell, clear danger) is still our best; the door-number and text videos barely got shown, which points at the hook/first frame, not the length.
