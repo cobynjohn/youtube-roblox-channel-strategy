@@ -194,3 +194,7 @@ https://www.youtube.com/watch?v=XUiPZK5hYc4. **The most important risk for this 
 2. **No dead air, face in frame 1,** wide camera with more than one person when possible, glide the camera instead of hard cuts.
 3. **Style bible from measured references** (5 to 10 top animated horror Shorts, every frame), then a 10 to 15 second demo per new style, checked by a critique pass before full renders.
 4. **Keep proof of process** (this repo, scripts, render files) in case of an appeal, and keep the channel's About section saying a real person makes it.
+
+## Round 8 (Dec 20, 2026): two more tutorials, quick look
+- "Claude + Blender Is The Best Way To Make AI Videos (Full Course)" (814K views, OO6J2w_FBnE): Blender (via Blender MCP) is used only to block out scenes and camera moves for consistency, then the render is fed as a reference into paid AI video generators (Seedance, Higgsfield) that repaint it "realistic and cinematic". Not for us: paid, and AI-repainted video is the kind the Nov 2026 demonetization wave targeted. Takeaway we can use: render a clean blocking pass first, check it, then spend on the final look.
+- "How to Make Viral Roblox 'In This Town' 3D Animations in One Prompt (FREE PRESET)" (301K, IJT0jXZidkY): no transcript available; skipped.
