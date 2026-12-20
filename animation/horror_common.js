@@ -90,3 +90,15 @@ function setLook({ sky = '#141d38', sun = .7, hemi = .6, sunColor = '#cfe0ff', g
   stage.sun.position.set(at[0] + 8.4, 28, at[2] + 19.6); stage.sun.target.position.set(at[0], 0, at[2]); stage.sun.target.updateMatrixWorld();
   const c = stage.sun.shadow.camera; if (c.left !== shadow[0] || c.top !== shadow[2]) { Object.assign(c, { left: shadow[0], right: shadow[1], top: shadow[2], bottom: shadow[3] }); c.updateProjectionMatrix(); }
 }
+
+// ---------- 3-second "what is going on?" openers (person's rule, Dec 19 2026): a random, weird action unrelated to the story.
+// Use as a pose: pose(k, { ...OPENERS.franticSquats(t), x, z, yaw }). Pair with openerCam() for the punch-in + shake.
+const OPENERS = {
+  franticSquats: (t, { rate = 3.6, s = 0 } = {}) => {
+    const ph = t * rate * 2 * Math.PI + s, k = (1 - Math.cos(ph)) / 2;              // 0 = standing, 1 = deep squat
+    const leg = [100 * k, 10 + 8 * k, 120 * k], arm = [15 + 75 * k, 12, 12 + 18 * k];
+    return { legL: leg, legR: leg, armL: arm, armR: arm, lean: 16 * k, head: [-12 * k, 8 * Math.sin(ph * .5), 0], sq: 1 - .08 * k + .05 * (1 - k), face: k > .5 ? 'focus' : 'go' };
+  },
+};
+// camera helper for openers: quick punch-in on each squat bottom plus small shake. Returns [dx, dy, dz, zoomMul].
+function openerShake(t, rate = 3.6) { const k = (1 - Math.cos(t * rate * 2 * Math.PI)) / 2; return [.06 * Math.sin(t * 47), .06 * Math.sin(t * 53) - .12 * k, 0, 1 - .05 * k]; }
