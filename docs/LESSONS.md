@@ -5,6 +5,8 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 ## Do
 
 - Frame 1 is the scariest image, with big on-screen words that ask a question.
+- THE 3-SECOND "WHAT IS GOING ON?" OPENER (person's rule, Dec 19 2026): the first 3 seconds show the main character doing a random, weird ACTION that has nothing to do with the story, e.g. squatting up and down super fast, a strange jerky dance, spinning in place. It's a pure attention grab; the story starts right after. Make a small library of these moves in the animation kit and reuse them.
+- Pick ideas that are ONE kid with ONE power, or ONE creature you can see (top outliers 6-15x their channel's median; abstract rules flop). See docs/TOOLS-RESEARCH.md Round 6.
 - Part 2 and later open with a one-line recap for new viewers.
 - Change the picture every 2-3 seconds (new shot, zoom, shake or cut on a word).
 - Whoever the voice talks about is on screen, every face is visible, anything held is big enough to read.
@@ -12,6 +14,7 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 - Keep the end badge to 1-2 seconds.
 - Aim for just over 1 minute (61-75 s): TikTok's Creator Rewards only pays for videos over a minute (person agreed Dec 19). Shorts allow up to 3 minutes.
 - Narrator: Kokoro am_adam read at speed 1.0, then played 1.35x faster (pitch rises with it). The person picked this from 4 samples on Dec 19; it imitates the ElevenLabs Adam voice used in trend videos. Real ElevenLabs Adam is pending their account.
+- Titles and captions (person's rule, Dec 19 2026): Part 2 and later always say "Part 2", "Part 3" etc.; Part 1 never says "Part 1" anywhere (title, description, on screen).
 - Upload copy: hook first in the title (about 40 characters show), 3-5 hashtags, pin an easy yes/no question, link Part N to Part N+1.
 - Reuse sets from earlier parts. It saves render time and keeps the series consistent.
 

@@ -8,6 +8,7 @@ The door-number series stays on town-story-engine (see `../engine-patches/`).
 - `style_lock.js`: the frozen look (lens, background blur, rim light, colour grade, grain, `DAY_LOOK`). Loaded by `tools/prep.py` before `horror_common.js`. Don't change it per episode; see STYLE LOCK in `docs/LESSONS.md`.
 - `horror_common.js`: night stage, church bell, street lamps, couch, TV, night window, word captions from narration timings,
   end badge ("FOLLOW FOR PART 2" / "THE END"), shot list helpers, bell swing/flash/shake.
+- Openers (`OPENERS` in `horror_common.js`): reusable 3-second "what is going on?" moves for the first shot of every video (person's rule). `OPENERS.franticSquats(t)` is the first; `openerShake(t)` adds the punch-in + shake. Demo: `opener_squats_test_scene.js` (3 s, words file `{"dur":3,"words":[]}`).
 - `shadow_common.js`: extra pieces for "Where Shadows Go" (flat black shadow cut-outs, dog, mailbox, forest).
 - `<story><part>_scene.js`: one episode each. A shot list (`SHOTS`) of sets + camera keys, then `update(t)` poses everyone.
 - `tools/prep.py`: glues the kit's STYLE KIT part + common + scene into a render folder.
