@@ -18,9 +18,11 @@ The person wants the quality upgrades done before starting the new town series (
 - [x] Characters with personality (Dec 19: kit hair, hoodies, hats, glasses, badges): hair shapes, hoodies, accessories, unique colour per character.
 
 ## Step 3: Make it sound better
-- [ ] Simple music bed per mood (tense pulse, calm, chase), generated in `lib/sfx.py`.
+- [x] Simple music bed per mood. Done Dec 20 in Room Outside: `animation/tools/room_audio.py` switches between silly plucks, a ticking mystery pulse, a tense pulse, a drone and a music-box "wonder" theme, timed from the narration lines. Copy it and re-map PARTS for the next story.
 - [ ] Room tone and footsteps that match the floor.
-- [ ] A second voice for other characters (Mom, the monster) from Kokoro's other voices.
+- [x] A second voice for other characters (Mom, the monster) from Kokoro's other voices. Done Dec 19 in Party Town: girl voice `af_bella` (tape 1.35x) via `"voice": "girl"` in lines.json. Next: a deep voice for monsters/men.
+
+- [ ] Idea (Dec 20): a reusable "giant world" trick: build a set once, then show it as a tiny toy inside a bigger room (scale the same builder by 0.075). Cheap twist reveals.
 
 ## Step 4: Longer videos
 - [ ] Shorts can now be up to 3 minutes. Try one 90-second single story (about 50 lines) and compare retention with the 40-60 s ones.

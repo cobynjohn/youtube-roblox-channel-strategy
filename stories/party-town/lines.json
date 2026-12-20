@@ -1,0 +1,111 @@
+[
+ {
+  "say": "In this town, all we do is party.",
+  "pause": 0.1
+ },
+ {
+  "say": "I'm a freshman at A S U, and every Friday night, the whole street turns into one giant party.",
+  "pause": 0.42,
+  "show": "I'm a freshman at ASU, and every Friday night, the whole street turns into one giant party."
+ },
+ {
+  "say": "Glow sticks, loud music, and way too many scooters.",
+  "pause": 0.42
+ },
+ {
+  "say": "Last Friday, a dust storm as tall as the stadium rolled in and swallowed the whole party.",
+  "pause": 0.42
+ },
+ {
+  "say": "We kept dancing anyway.",
+  "pause": 0.37
+ },
+ {
+  "say": "A guy rode a scooter off a roof, straight into the lake.",
+  "pause": 0.42
+ },
+ {
+  "say": "The music got so loud, the palm trees started dancing.",
+  "pause": 0.42
+ },
+ {
+  "say": "And at midnight, it was so hot, my shoes melted into the sidewalk.",
+  "pause": 0.42
+ },
+ {
+  "say": "The next morning, I ran to my neighbor Kayla.",
+  "pause": 0.52
+ },
+ {
+  "say": "What party? You were asleep by nine.",
+  "pause": 0.37,
+  "voice": "girl"
+ },
+ {
+  "say": "The scooter guy was in class. Bone dry.",
+  "pause": 0.42
+ },
+ {
+  "say": "The palm trees stood perfectly still.",
+  "pause": 0.37
+ },
+ {
+  "say": "And my shoes were back on my feet.",
+  "pause": 0.37
+ },
+ {
+  "say": "Nobody talks about it. Not the teachers. Not the news. Not even the group chat.",
+  "pause": 0.42
+ },
+ {
+  "say": "So this Friday, I hid my phone in a bush and hit record.",
+  "pause": 0.47
+ },
+ {
+  "say": "Hours of dust, music and screaming.",
+  "pause": 0.42
+ },
+ {
+  "say": "Then, at exactly three A M, everybody froze.",
+  "pause": 0.42,
+  "show": "Then, at exactly 3 AM, everybody froze."
+ },
+ {
+  "say": "They turned and walked to the end of the street in one perfect line.",
+  "pause": 0.42
+ },
+ {
+  "say": "A tall man in a red hoodie was waiting there, handing out iced coffee.",
+  "pause": 0.42
+ },
+ {
+  "say": "Every person took one sip, and smiled.",
+  "pause": 0.42
+ },
+ {
+  "say": "Then he turned and looked straight at my phone.",
+  "pause": 0.42
+ },
+ {
+  "say": "He had the biggest smile I've ever seen.",
+  "pause": 0.42
+ },
+ {
+  "say": "The video ended.",
+  "pause": 0.47
+ },
+ {
+  "say": "The next morning, Kayla knocked on my door, holding an iced coffee.",
+  "pause": 0.52
+ },
+ {
+  "say": "Here. You look tired.",
+  "pause": 0.37,
+  "voice": "girl"
+ },
+ {
+  "say": "I took a sip. And honestly? I don't remember any of that. Nothing weird ever happens here.",
+  "pause": 0.42,
+  "tail": 1.6
+ }
+]
