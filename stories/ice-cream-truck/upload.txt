@@ -1,0 +1,16 @@
+SERIES: The Ice Cream Truck (new series, Dec 20 2026, summer town). Part 1 only; Part 2 only if views are good. No "Part 1" anywhere.
+Story: Claude's pick, built from the Snowman template (quality/styling, not theme). The truck comes every day at 3 with free ice cream;
+one night it comes at 3 AM playing its song backwards, neighbor Mia goes out, next morning her cone never melts and she never blinks;
+tonight the smiling driver waves outside my window holding a strawberry cone with MY name (MAX) on it.
+Scene: animation/ice1_scene.js (words animation/ice1_words.json). Voice: stories/ice-cream-truck/lines.json (Mia uses the girl voice).
+Audio: animation/tools/ice_audio.py (default bed + soft claps, original music-box jingle, the same jingle reversed, low hits, a ding).
+NOT POSTED (person, Dec 20: make it but don't post).
+
+Title: In This Town, The Ice Cream Truck Comes At 3 #shorts
+Description: Every day at 3 it's free ice cream. Last night it came at 3 AM, and now it knows my name... Part 2 is coming. Follow so you don't miss it.
+#inthistown #animation #storytime #icecream
+Pinned comment: Would you go outside for free ice cream at 3 AM? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 idea (only if Part 1 does well): Max doesn't go out; the truck parks outside every night and the music gets closer; Mia knocks on his
+window holding two cones; the town's kids who ate the 3 AM ice cream all stand in a smiling line behind the truck.

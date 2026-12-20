@@ -1,0 +1,51 @@
+[
+ {
+  "say": "In this town, the ice cream truck comes every day at three.",
+  "pause": 0.15
+ },
+ {
+  "say": "Huss, huss, huss.",
+  "pause": 0.2
+ },
+ {
+  "say": "Everybody gets one free ice cream. Mine is always strawberry."
+ },
+ {
+  "say": "The driver never talks. He just smiles."
+ },
+ {
+  "say": "But last night, the truck came at three in the morning."
+ },
+ {
+  "say": "And the music was playing backwards."
+ },
+ {
+  "say": "It's free! Come on!",
+  "voice": "girl"
+ },
+ {
+  "say": "My neighbor Mia ran outside. I stayed in bed."
+ },
+ {
+  "say": "This morning, Mia was at the bus stop, still eating it."
+ },
+ {
+  "say": "It wasn't melting. And she hasn't blinked once."
+ },
+ {
+  "say": "Her mom says she's fine. She's not."
+ },
+ {
+  "say": "Tonight, the truck stopped right outside my window."
+ },
+ {
+  "say": "The driver leaned out and waved."
+ },
+ {
+  "say": "He was holding a strawberry cone."
+ },
+ {
+  "say": "With my name on it.",
+  "tail": 2.0
+ }
+]
