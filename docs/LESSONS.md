@@ -100,3 +100,12 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Gotchas: the camera far plane is 260, so far-away "outside" sets must fit inside that (my first window view rendered black). Don't name a helper `W` (clashes with the kit). `-x ** 2` is a JS syntax error, write `-(x ** 2)`.
 - Low-usage run (person at 50% weekly usage): 2 contact sheets, 1 full render. 65.1 s, 1953 frames, 3 frames.js workers: ~22 min.
 - Results: (add when shared)
+
+### Three new series, Dec 20 2026 (Part 1 each, ~27 s)
+- Person asked for one in the usual 3D style and two in NEW animation styles. Built a small 2D canvas kit (`animation/flat/`: build.py, frames.js, flat_common.js) with the same captions, end badge and squat opener.
+- I Shrink When I Lie (3D, `animation/shrink1_scene.js`, 28.1 s): reuses the Room Outside town + bedroom. Render 0.81 s a frame (~12 min). Public on YouTube Dec 20 (youtube.com/shorts/9tFtIe3sqUE), first upload labelled AI.
+- I Can Pause Time (stick figures on paper, boiling lines, 26.6 s): paused world = blue tint + PAUSED badge + lines stop boiling; music cuts out on each snap. Render 0.03 s a frame (27 s total!). Person liked its audio.
+- My Dog Thinks I'm The Dog (flat pastel cartoon, thick outlines, thought bubbles, 26.4 s): same speed.
+- Lesson: 2D styles cost almost nothing to render; the expensive part is writing the scene once. Audio for all three: `animation/tools/week_audio.py`.
+- Fix found in snaps: over-the-shoulder 3D shots hide the other face; use side-on cameras for two-person talks.
+- Results: (add views here)
