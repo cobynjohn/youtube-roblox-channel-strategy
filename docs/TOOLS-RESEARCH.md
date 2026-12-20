@@ -68,5 +68,5 @@ Read: Jakeschincariol/youtube-agent-skill (10.7K stars; skills yt-viral, yt-rete
 - **Packaging:** title 40-60 chars, click words first, no keyword stuffing; never promise what the first seconds don't show. Reply to comments in the first hour.
 - **Volume:** a hit comes after many tries (ultimatelyAnimated: 1 hit in 32). Post often and consistently rather than polishing one video for days.
 
-### Our channel, public counts Dec 20 ~7:15 PM Pacific
+### Our channel, public counts Dec 19 ~7:15 PM Pacific
 Doorbell P1 1.1K, P2 924, P3 874; Party Town P1 424; Door Number P1 5, P2 3; Text From My Own Number 5; Party Town P2 10 (went public Dec 19 7:11 PM Pacific). The first series (mom, doorbell, clear danger) is still our best; the door-number and text videos barely got shown, which points at the hook/first frame, not the length.
