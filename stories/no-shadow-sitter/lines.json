@@ -1,0 +1,55 @@
+[
+ {
+  "say": "Our new babysitter has no shadow.",
+  "pause": 0.1
+ },
+ {
+  "say": "Her name is Miss June. She never blinks.",
+  "pause": 1.6
+ },
+ {
+  "say": "She doesn't show up in mirrors, or in photos.",
+  "pause": 0.3
+ },
+ {
+  "say": "And she always knows what I'm thinking.",
+  "pause": 0.3
+ },
+ {
+  "say": "Pancakes for dinner? I thought so.",
+  "pause": 0.3,
+  "voice": "girl"
+ },
+ {
+  "say": "I wanted to tell Mom, but Miss June was always there.",
+  "pause": 0.35
+ },
+ {
+  "say": "Tonight, Mom finally called.",
+  "pause": 0.35
+ },
+ {
+  "say": "Sweetie, I'm so sorry.",
+  "pause": 0.2,
+  "voice": "af_nicole"
+ },
+ {
+  "say": "The babysitter cancelled. Nobody's coming tonight.",
+  "pause": 0.3,
+  "voice": "af_nicole"
+ },
+ {
+  "say": "I looked up.",
+  "pause": 0.4
+ },
+ {
+  "say": "Miss June was standing in the doorway, smiling.",
+  "pause": 0.35
+ },
+ {
+  "say": "Bedtime.",
+  "pause": 0.3,
+  "voice": "girl",
+  "tail": 1.6
+ }
+]

@@ -14,8 +14,11 @@ This repo is the channel's memory. Every video should come out a little better t
 - Girls talk in their own voice (person, Dec 19 2026): when a girl or woman is in the story, give her spoken lines and voice them with the girl voice. In `lines.json` add `"voice": "girl"` to her lines (`lib/voice.py` uses Kokoro `af_bella` with the same 1.35x tape speed-up as the narrator).
 - Titles (person, Dec 19 2026): Part 1 never says "Part 1". Part 2 and later always say the part number in the title (e.g. "... (Part 2)") and caption.
 - Every video gets a background sound bed (music or ambience) under the voice.
+- AI label (person, Dec 20 2026, 12:54 PM Pacific; replaces the earlier "label every video as AI" rule): do NOT mark new videos as AI when posting (YouTube "altered or synthetic content" = No; TikTok "AI-generated content" off).
+- Endings (person, Dec 20 2026): every story ends on a CRAZY cliffhanger that makes viewers need the next one, like "The Monster Under My Bed" ("don't look up" -> the ceiling thing) and "One Word Above Everyone's Head" (a word floating with no one under it). Keep stories creative and weird.
+- Style (person, Dec 20 2026): the 2D styles (stick figures, flat cartoon in `animation/flat/`) are the default now: cheap, fast, and the person loves them and the voices.
 - Length (person, Dec 20 2026): about 30 seconds (25-35 s), one complete story; matches the research in PR 7.
-- The first 3 seconds are a random weird action (e.g. `OPENERS.franticSquats`); the squats get a clap sound on every squat (person, Dec 20 2026).
+- The first 3 seconds are a random weird action (squats, spinning, windmill arms, jitter jumps...: vary it, the person wants new attention grabbers; squats are liked); the squats get a SOFT, quiet clap on every squat (person, Dec 20 2026: loud claps were obnoxious on headphones; see `animation/tools/week_audio.py`).
 
 ## After the video is done
 

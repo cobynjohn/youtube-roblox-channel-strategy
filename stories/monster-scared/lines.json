@@ -1,0 +1,55 @@
+[
+ {
+  "say": "The monster under my bed is scared of me.",
+  "pause": 0.1
+ },
+ {
+  "say": "Every night I look under, and he screams.",
+  "pause": 1.6
+ },
+ {
+  "say": "Aaah! Not the kid!",
+  "pause": 0.2,
+  "voice": "bm_lewis"
+ },
+ {
+  "say": "His name is Gus. He has six eyes, and he sleeps with a night light.",
+  "pause": 0.3
+ },
+ {
+  "say": "He says kids are the scariest thing in the world.",
+  "pause": 0.3
+ },
+ {
+  "say": "Who are you talking to down there?",
+  "pause": 0.3,
+  "voice": "girl"
+ },
+ {
+  "say": "Nobody, Mom.",
+  "pause": 0.3
+ },
+ {
+  "say": "But last night, Gus wasn't screaming. He was shaking.",
+  "pause": 0.35
+ },
+ {
+  "say": "Don't look up.",
+  "pause": 0.2,
+  "voice": "bm_lewis"
+ },
+ {
+  "say": "I asked him why.",
+  "pause": 0.3
+ },
+ {
+  "say": "Because the thing on your ceiling isn't scared of anything.",
+  "pause": 0.2,
+  "voice": "bm_lewis"
+ },
+ {
+  "say": "So of course, I looked up.",
+  "pause": 0.35,
+  "tail": 1.6
+ }
+]

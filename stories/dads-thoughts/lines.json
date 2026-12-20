@@ -1,0 +1,53 @@
+[
+ {
+  "say": "I can hear everyone's thoughts. Except Dad's.",
+  "pause": 0.1
+ },
+ {
+  "say": "My teacher thinks, pizza, pizza, pizza.",
+  "pause": 1.6
+ },
+ {
+  "say": "My best friend Max thinks, is my hair weird?",
+  "pause": 0.3
+ },
+ {
+  "say": "Mom thinks, I love him, but he's so loud.",
+  "pause": 0.3
+ },
+ {
+  "say": "But Dad? Nothing. Total silence. For eleven years.",
+  "pause": 0.35
+ },
+ {
+  "say": "Until tonight, at dinner, I finally heard him.",
+  "pause": 0.35
+ },
+ {
+  "say": "He's starting to hear us.",
+  "pause": 0.3,
+  "voice": "am_michael"
+ },
+ {
+  "say": "Mom put her fork down.",
+  "pause": 0.3
+ },
+ {
+  "say": "And every person at the table looked at me at once.",
+  "pause": 0.35
+ },
+ {
+  "say": "Even my baby sister.",
+  "pause": 0.3
+ },
+ {
+  "say": "And they all thought the exact same word.",
+  "pause": 0.35
+ },
+ {
+  "say": "Now.",
+  "pause": 0.3,
+  "voice": "am_michael",
+  "tail": 1.6
+ }
+]

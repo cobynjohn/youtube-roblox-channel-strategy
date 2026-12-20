@@ -1,0 +1,10 @@
+SERIES: I See One Word Above Everyone's Head (new series, Dec 20 2026, stick-figure style: animation/flat/word1_scene.js). Part 1 only; Part 2 only if views are good.
+Voice: stories/word-above-head/lines.json (Emma = girl voice). Audio: animation/tools/week_audio.py word + tools/mix.py room bed. Soft opener claps.
+
+Title: I See One Word Above Everyone's Head #shorts
+Description: Mom's says TIRED. Dad's says WIG. The new girl's says LIAR. Then I checked the mirror... Follow for Part 2.
+#animation #stickman #storytime #creepy
+Pinned comment: What word would be above YOUR head? 👇
+AI label: none (person, Dec 20 12:54 PM Pacific: stop marking videos as AI).
+
+Part 2 idea: I ask Emma what's above MY head. She says: "Nothing. That's what scares me."

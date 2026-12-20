@@ -1,0 +1,66 @@
+[
+ {
+  "say": "Every time I lie, I shrink one inch.",
+  "pause": 0.1
+ },
+ {
+  "say": "I told Mom I brushed my teeth.",
+  "pause": 0.3
+ },
+ {
+  "say": "I told my teacher my dog ate my homework.",
+  "pause": 0.3
+ },
+ {
+  "say": "I told Leo his drawing was amazing.",
+  "pause": 0.3
+ },
+ {
+  "say": "By Friday, I was the size of a cereal box.",
+  "pause": 0.35
+ },
+ {
+  "say": "My backpack turned into a sleeping bag.",
+  "pause": 0.3
+ },
+ {
+  "say": "Mom picked me up.",
+  "pause": 0.3
+ },
+ {
+  "say": "Are you okay, sweetie?",
+  "voice": "girl",
+  "pause": 0.2
+ },
+ {
+  "say": "I said yes. Big mistake.",
+  "pause": 0.3
+ },
+ {
+  "say": "Oh honey. Me too. I told Dad I love his cooking.",
+  "voice": "girl",
+  "pause": 0.3
+ },
+ {
+  "say": "Then Dad walked in.",
+  "pause": 0.3
+ },
+ {
+  "say": "In our family, Dad grows when he lies.",
+  "pause": 0.3
+ },
+ {
+  "say": "I'm not mad about the shrinking.",
+  "voice": "am_michael",
+  "pause": 0.2
+ },
+ {
+  "say": "His head went through the roof.",
+  "pause": 0.3
+ },
+ {
+  "say": "Now he's stuck up there, telling everyone he's totally fine.",
+  "pause": 0.3,
+  "tail": 1.6
+ }
+]

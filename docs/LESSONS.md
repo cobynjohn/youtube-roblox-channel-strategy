@@ -103,6 +103,21 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Low-usage run (person at 50% weekly usage): 2 contact sheets, 1 full render. 65.1 s, 1953 frames, 3 frames.js workers: ~22 min.
 - Results: (add when shared)
 
+### Three new series, Dec 20 2026 (Part 1 each, ~27 s)
+- Person asked for one in the usual 3D style and two in NEW animation styles. Built a small 2D canvas kit (`animation/flat/`: build.py, frames.js, flat_common.js) with the same captions, end badge and squat opener.
+- I Shrink When I Lie (3D, `animation/shrink1_scene.js`, 28.1 s): reuses the Room Outside town + bedroom. Render 0.81 s a frame (~12 min). Public on YouTube Dec 20 (youtube.com/shorts/9tFtIe3sqUE), first upload labelled AI.
+- I Can Pause Time (stick figures on paper, boiling lines, 26.6 s): paused world = blue tint + PAUSED badge + lines stop boiling; music cuts out on each snap. Render 0.03 s a frame (27 s total!). Person liked its audio.
+- My Dog Thinks I'm The Dog (flat pastel cartoon, thick outlines, thought bubbles, 26.4 s): same speed.
+- Lesson: 2D styles cost almost nothing to render; the expensive part is writing the scene once. Audio for all three: `animation/tools/week_audio.py`.
+- Fix found in snaps: over-the-shoulder 3D shots hide the other face; use side-on cameras for two-person talks.
+- Results: (add views here)
+
+### Ten more 2D Part 1s, Dec 20 2026 (overnight)
+- Person: "these videos are great"; loves the cliffhangers (One Word/Emma, Monster), the voices, the squat opener (but vary it). Loud claps were "obnoxious on headphones": claps are now soft (gain .12, muffled).
+- Moved the rigs into `animation/flat/stick_kit.js` and `toon_kit.js` (scene's first line `// KIT: stick|toon` pulls it in). New openers: `stickOpener('spin'|'windmill'|'squats')`, `kidOpener('spin'|'jitter'|'squats')`.
+- Made: Word Above Heads, Draw It Real, Toaster Dragon, Monster Scared (scheduled on YouTube Sun/Mon), then Late Reflection, Dad's Thoughts, Sneeze Swap, Growing Goldfish, Teddy Blink, No-Shadow Sitter. Each ~25 s, ~0.02 s a frame to render (under 20 s per video).
+- Lesson: the expensive part is now only writing the scene (~60-90 lines with the kits).
+
 ### Results: The Lie Bell Part 1 and Where Shadows Go Part 1 (checked Dec 20 2026, ~12:30 PM Pacific)
 - Lie Bell P1 (63 s, youtube.com/shorts/ym4O9IrZMw4): 4,647 public views (Studio: 6.6K views incl. repeats, 3.2K engaged), 76.7% stayed vs 23.3% swiped, avg view 0:49 of 1:04 (~77%), 117 likes. Traffic: 88% Shorts feed, 5% search (incl. "in this town").
 - Where Shadows Go P1 (67 s, same style, same night): 22 views, only 17.4% stayed, 82.6% swiped. Same look and length, so the difference is the idea and the opening, not the render style or length.

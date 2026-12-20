@@ -1,0 +1,8 @@
+SERIES: Every Time I Sneeze, I Swap Bodies (new series, Dec 20 2026, stick-figure style: animation/flat/sneeze1_scene.js). Part 1 only; Part 2 only if views are good. Crazy-cliffhanger ending (person rule).
+Voice: stories/sneeze-swap/lines.json. Audio: animation/tools/week_audio.py sneeze + tools/mix.py room bed. Soft opener.
+
+Title: Every Time I Sneeze, I Swap Bodies #shorts
+Description: Every Time I Sneeze, I Swap Bodies Follow for Part 2.
+I was the dog. I was Mom. Then old Mr. Green leaned in close...
+Pinned comment: #animation #stickman #funny #twist
+AI label: none (person, Dec 20 12:54 PM Pacific: stop marking videos as AI).
