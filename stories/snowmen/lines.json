@@ -1,0 +1,60 @@
+[
+ {
+  "say": "In this town, every kid gets their own snowman.",
+  "pause": 0.15
+ },
+ {
+  "say": "Huss, huss, huss.",
+  "pause": 0.2
+ },
+ {
+  "say": "They walk us to school, carry our backpacks, and play goalie.",
+  "pause": 0.35
+ },
+ {
+  "say": "Mine is called Mister Buttons. He's the best snowman in town.",
+  "pause": 0.35
+ },
+ {
+  "say": "He gives the best hugs. Freezing, but the best.",
+  "pause": 0.35
+ },
+ {
+  "say": "But on Christmas Eve, every snowman on my street turned to face my house.",
+  "pause": 0.4
+ },
+ {
+  "say": "All of them. At the same time.",
+  "pause": 0.35
+ },
+ {
+  "say": "It's nothing, sweetie. Go to sleep.",
+  "voice": "girl",
+  "pause": 0.4
+ },
+ {
+  "say": "But her snowman was standing in our hallway. Inside.",
+  "pause": 0.4
+ },
+ {
+  "say": "Then something tapped on my window.",
+  "pause": 0.45
+ },
+ {
+  "say": "It was Mister Buttons. His carrot nose was gone.",
+  "pause": 0.4
+ },
+ {
+  "say": "He wrote three words in the frost.",
+  "pause": 0.4
+ },
+ {
+  "say": "They are not snowmen.",
+  "pause": 0.5
+ },
+ {
+  "say": "And behind him, every snowman smiled.",
+  "pause": 0.45,
+  "tail": 2.0
+ }
+]

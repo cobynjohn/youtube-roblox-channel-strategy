@@ -20,6 +20,9 @@ This repo is the channel's memory. Every video should come out a little better t
 - Skills in `.claude/skills/` (see `docs/PLUGINS.md`): run `humanizer` on titles, descriptions and scripts; use `copywriting`/`social` for upload copy.
 - Length (person, Dec 20 2026): about 30 seconds (25-35 s), one complete story; matches the research in PR 7.
 - The first 3 seconds are a random weird action (squats, spinning, windmill arms, jitter jumps...: vary it, the person wants new attention grabbers; squats are liked); the squats get a SOFT, quiet clap on every squat (person, Dec 20 2026: loud claps were obnoxious on headphones; see `animation/tools/week_audio.py`).
+- Open in the town and start talking at once (person, Dec 20 2026, ~2:25 PM Pacific): the first spoken words are "In this town, ..." OVER the squats (don't wait for them to finish), and the next line is always "Huss, huss, huss." Frame 1 shows a decorated town, sometimes the whole town.
+- Everyone looks different in every video (person, Dec 20 2026): give each character its own outfit (printed shirts, hats, hair, scarves) with the outfit kit in `animation/snow1_scene.js` (`outfit(seed)` / `person()`); use new seeds each episode so nobody repeats. Sets get decorated (lights, wreaths, lamps, props), not plain blocks.
+- Before each new series, watch a few current YouTube "In this town" Shorts first (12-frame contact sheets) and note what to copy (person, Dec 20 2026).
 
 ## After the video is done
 

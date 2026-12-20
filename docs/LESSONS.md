@@ -139,3 +139,10 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Fixes from contact sheets: first close-ups were too tight (faces filled the frame); keep ~5.5 units from a seated kid's head. 'pony' hair reads as a boy from the front: use 'long' for girls. A camera looking +z flips left/right on screen (+x shows on the left). Big lean + nod hides a face: lean <= 4.
 - Render 1008 frames, 3 workers, ~0.85 s a frame, ~13 min. YouTube public Dec 20 ~2:25 PM Pacific: youtube.com/shorts/dMndJufx990 (checks passed, no copyright issue with the bed).
 - Results: (add when shared)
+
+### Every Kid Gets A Snowman, Part 1 (Dec 20 2026), Christmas, 3D reference look
+- Person's feedback on Freeze Time: everyone looked the same, town too plain, too slow to reach "In this town". Fixes: outfit kit (each person gets a printed shirt, scarf, hat/hair, skin from a seed), a decorated Christmas street (roof lights, wreaths, lamps, trees), "In this town" spoken from second 0 over the squats, then "Huss, huss, huss."
+- YouTube research first (Grandma Is KING, It's Not Santa): printed costumes, richly decorated rooms, rule-as-text title card in frame 1, a creature reveal at the end.
+- Gotchas: my cam values were pre-divided by the lens factor, which put cameras too close; dropped that so style_lock's dolly-back applies. A day-time sky sphere with colour 0 shows black, so hide it in day shots. Window frost: punched-out letters vanish against white snow; dark letters with a white edge read. Cute grins aren't scary: red eyes + angry brows on the smile.
+- Ending: cut outside to the grinning crowd so the faces fill the frame under the badge.
+- 29.6 s voice, 905 frames, ~14 min render with 3 workers.
