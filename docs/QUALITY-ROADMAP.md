@@ -35,6 +35,9 @@ The person wants the quality upgrades done before starting the new town series (
 - [ ] Hair under hats, more hair styles, mustaches, printed jacket logos.
 - [ ] Object close-up prop kit (clock, pancakes, calendar, newspaper, pet) cut in between people shots. (Dec 20: clock + paper ball inserts used in Freeze Time P1; still need a reusable kit.)
 - [ ] Warm interiors with wallpaper, fridge, TV and photos.
+- [x] Outfit kit: printed shirts (plaid, stripes, dots, sweater, camo, hearts...), scarves, headphones, random hair/hat/skin per seed (Dec 20, Snowman P1). Next: move it into a shared animation/outfits.js.
+- [x] Decorated town set: string lights on roofs, wreaths, lit lamps with garlands, trees, presents, fences (Dec 20, Snowman P1).
+- [ ] A whole-town aerial establishing shot (many streets, shops, a square).
 
 ## Step 5: Polish
 - [ ] Thumbnail/cover frame designed on purpose for each video.

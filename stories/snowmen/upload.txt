@@ -1,0 +1,16 @@
+SERIES: Every Kid Gets A Snowman (new series, Dec 20 2026, Christmas). Part 1 only; Part 2 only if views are good. No "Part 1" anywhere.
+Story: Claude's pick (person asked for a new series with a cliffhanger that sends viewers to the profile). Every kid has a living snowman;
+on Christmas Eve every snowman on the street turns to face my house, Mom's snowman is inside, Mister Buttons (no nose) writes
+"THEY ARE NOT SNOWMEN" in the window frost, and every snowman behind him smiles with red eyes.
+Scene: animation/snow1_scene.js (words animation/snow1_words.json). Voice: stories/snowmen/lines.json (Mom uses the girl voice).
+Audio: animation/tools/snow_audio.py (default bed + soft claps, snow-crunch turn, glass taps, frost squeak, low hits) + tools/mix.py none.
+
+Title: In This Town, Every Kid Gets Their Own Snowman #shorts
+Description: Mine is called Mister Buttons. On Christmas Eve he wrote me three words on my window... Part 2 is coming. Follow so you don't miss it.
+#inthistown #animation #storytime #christmas
+YouTube: SCHEDULED for Dec 20 2026, 5:00 PM Pacific. TikTok: not yet (person posts TikTok).
+Pinned comment: Would you let your snowman inside? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 idea (only if Part 1 does well): what the snowmen really are (they wear the snow like a coat; the carrot was Buttons' way of
+proving he's the only real one); the kids build a fire wall; Mom's snowman knocks on the bedroom door with Mom's voice.
