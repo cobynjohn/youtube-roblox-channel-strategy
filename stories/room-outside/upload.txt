@@ -2,6 +2,7 @@ SERIES: Room Outside (new series, Dec 20 2026). Part 1 only for now; Part 2 only
 Scene: animation/room1_scene.js. Voice: stories/room-outside/lines.json (Mom and the giant girl use the girl voice).
 Audio: animation/tools/room_audio.py (music per mood + sound effects) + tools/mix.py room bed.
 
+YouTube: public Dec 20 2026 ~9:10 PM Pacific, youtube.com/shorts/GZtogSQYoRQ. TikTok: posted Dec 20 ~8 PM Pacific.
 Title: In This Town, Everything You Do In Your Room Happens Outside #shorts
 Description: I sleep on the front lawn. My sister does homework in the middle of the street. Nobody knows why... until the sun turned off with a click. Follow for Part 2.
 #inthistown #animation #storytime #mystery
