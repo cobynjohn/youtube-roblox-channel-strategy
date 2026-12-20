@@ -131,3 +131,11 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Render: 372 frames, 3 frames.js workers, ~0.8 s a frame, about 3 minutes.
 - Gotchas: snapshot contact sheets sort t11 before t2 (name snaps with zero padding or read them in order). Cloning a kid's materials to fade them: keep the face material transparent (else the face goes black); only switch the body to transparent while it fades, or the DOF pass makes it look like glass.
 - Still behind the reference: snow too white (should take the sunset colour), no hair under hats, no object close-ups or interiors yet. Next steps are listed in docs/REFERENCE-LOOK.md.
+
+### Everyone Has A Superpower / Freeze Time, Part 1 (Dec 20 2026), first video in the reference look
+- Story idea from the person ("in this town everyone has a superpower, mine is freezing time, I'm bored at school"), plus a crush (Lily, girl voice) and a cliffhanger asking viewers what to do. 33.6 s, 16 lines.
+- Scene `animation/freeze1_scene.js`: one classroom set, a new shot every ~1.5 s (24 shots), object close-ups (clock, paper ball frozen mid-air), impact bursts on each snap and on the pencil hit, blue tint + white flash while time is frozen, everyone else's clock stops (`ft(t)`), me turning ice-blue when Lily unfreezes everyone but me (clone my materials, lerp to pale blue), white one-word captions.
+- Audio `animation/tools/freeze_audio.py`: the person's default bed (roblox-story-bg, loudness-normalised to -12 LUFS so it sits ~6 dB under the -18.5 LUFS voice), soft claps, snap, time-stop / time-start sweeps, clock ticks, pencil bonk, a low hit under Lily's last line.
+- Fixes from contact sheets: first close-ups were too tight (faces filled the frame); keep ~5.5 units from a seated kid's head. 'pony' hair reads as a boy from the front: use 'long' for girls. A camera looking +z flips left/right on screen (+x shows on the left). Big lean + nod hides a face: lean <= 4.
+- Render 1008 frames, 3 workers, ~0.85 s a frame, ~13 min. YouTube public Dec 20 ~2:25 PM Pacific: youtube.com/shorts/dMndJufx990 (checks passed, no copyright issue with the bed).
+- Results: (add when shared)

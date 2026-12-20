@@ -33,7 +33,7 @@ The person wants the quality upgrades done before starting the new town series (
 - [x] Golden-hour sky, snow, footprints, impact lines, tears, sparkle fade, white captions (Dec 20, look test).
 - [ ] Snow/ground that takes the sunset colour.
 - [ ] Hair under hats, more hair styles, mustaches, printed jacket logos.
-- [ ] Object close-up prop kit (clock, pancakes, calendar, newspaper, pet) cut in between people shots.
+- [ ] Object close-up prop kit (clock, pancakes, calendar, newspaper, pet) cut in between people shots. (Dec 20: clock + paper ball inserts used in Freeze Time P1; still need a reusable kit.)
 - [ ] Warm interiors with wallpaper, fridge, TV and photos.
 
 ## Step 5: Polish
