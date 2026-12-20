@@ -1,0 +1,49 @@
+[
+ {
+  "say": "Anything I draw becomes real.",
+  "pause": 0.1
+ },
+ {
+  "say": "I drew a cookie. I ate it.",
+  "pause": 1.6
+ },
+ {
+  "say": "I drew a dog. He licked my face.",
+  "pause": 0.3
+ },
+ {
+  "say": "I drew a door on my wall. Now my room has a secret exit.",
+  "pause": 0.3
+ },
+ {
+  "say": "Then I drew a sister, because I was lonely.",
+  "pause": 0.35
+ },
+ {
+  "say": "Hi, big brother! Can I borrow your pencil?",
+  "pause": 0.2,
+  "voice": "girl"
+ },
+ {
+  "say": "I said yes. That was a mistake.",
+  "pause": 0.3
+ },
+ {
+  "say": "She drew herself a crown. Then a castle. Then a dragon.",
+  "pause": 0.3
+ },
+ {
+  "say": "Then she looked at me, and picked up the eraser.",
+  "pause": 0.35
+ },
+ {
+  "say": "Sorry. You were in the way.",
+  "pause": 0.2,
+  "voice": "girl"
+ },
+ {
+  "say": "The last thing I saw was her drawing a new big brother.",
+  "pause": 0.35,
+  "tail": 1.6
+ }
+]

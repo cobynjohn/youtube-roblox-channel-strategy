@@ -1,0 +1,10 @@
+SERIES: Anything I Draw Becomes Real (new series, Dec 20 2026, stick-figure style: animation/flat/draw1_scene.js). Part 1 only; Part 2 only if views are good.
+Voice: stories/draw-it-real/lines.json (sister = girl voice). Audio: animation/tools/week_audio.py draw + tools/mix.py room bed. Soft opener claps.
+
+Title: Anything I Draw Becomes Real #shorts
+Description: A cookie. A dog. A secret door. Then I drew a sister... and she wanted my pencil. Follow for Part 2.
+#animation #stickman #storytime #twist
+Pinned comment: What would you draw first? 👇
+AI label: YouTube altered/synthetic = Yes. TikTok AI-generated content = on.
+
+Part 2 idea: the erased me wakes up on the back of the page, where everything she ever erased lives.

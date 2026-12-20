@@ -16,7 +16,7 @@ This repo is the channel's memory. Every video should come out a little better t
 - Every video gets a background sound bed (music or ambience) under the voice.
 - AI label (person, Dec 20 2026): label every video as AI when posting (YouTube "altered or synthetic content" = Yes; TikTok "AI-generated content" on).
 - Length (person, Dec 20 2026): about 30 seconds (25-35 s), one complete story; matches the research in PR 7.
-- The first 3 seconds are a random weird action (e.g. `OPENERS.franticSquats`); the squats get a clap sound on every squat (person, Dec 20 2026).
+- The first 3 seconds are a random weird action (e.g. `OPENERS.franticSquats`); the squats get a SOFT, quiet clap on every squat (person, Dec 20 2026: loud claps were obnoxious on headphones; see `animation/tools/week_audio.py`).
 
 ## After the video is done
 

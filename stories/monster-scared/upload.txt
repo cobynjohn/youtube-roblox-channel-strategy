@@ -1,0 +1,10 @@
+SERIES: The Monster Under My Bed Is Scared Of Me (new series, Dec 20 2026, flat cartoon style: animation/flat/monster1_scene.js). Part 1 only; Part 2 only if views are good.
+Voice: stories/monster-scared/lines.json (Gus = Kokoro bm_lewis, Mom = girl voice). Audio: animation/tools/week_audio.py monster + tools/mix.py room bed. Soft opener claps.
+
+Title: The Monster Under My Bed Is Scared Of Me #shorts
+Description: Every night I look under, and he screams. Last night he was shaking. "Don't look up." Follow for Part 2.
+#animation #monster #creepy #storytime
+Pinned comment: Would you look up? Yes or no 👇
+AI label: YouTube altered/synthetic = Yes. TikTok AI-generated content = on.
+
+Part 2 idea: the ceiling thing is scared of exactly one thing: Mom.

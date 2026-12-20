@@ -28,7 +28,7 @@ G = {'silly': silly, 'mystery': mystery, 'tense': tense, 'drone': drone, 'wonder
 def x(s): return np.arange(int(s * SR)) / SR
 def save(name, y): sf.write(f'{out}/sfx_{name}.wav', (y / (np.abs(y).max() + 1e-9) * .9).astype(np.float32), SR); return f'{out}/sfx_{name}.wav'
 # shared sounds
-a = x(3.0); claps = np.zeros(len(a)); cl = x(.09); one = r.normal(0, 1, len(cl)) * np.exp(-cl * 45); one = one - np.convolve(one, np.ones(12) / 12, 'same')
+a = x(3.0); claps = np.zeros(len(a)); cl = x(.06); one = np.convolve(r.normal(0, 1, len(cl)) * np.exp(-cl * 70), np.ones(24) / 24, 'same')   # SOFT clap (person, Dec 20: the squat sound was obnoxious on headphones): muffled, short, quiet
 for n in range(int(3.0 * 3.6)): i = int((n + .5) / 3.6 * SR); claps[i:i + len(one)] += one[:len(claps) - i]
 CLAPS = save('claps', claps)
 a = x(.35); POP = save('pop', np.sin(2 * np.pi * (500 + 900 * a / .35) * a) * np.exp(-a * 14))
@@ -44,7 +44,7 @@ a = x(.9); TAPE = save('tapestop', np.sin(2 * np.pi * np.cumsum(440 * (1 - a / .
 a = x(.12); CRUNCH = save('crunch', r.normal(0, 1, len(a)) * (r.random(len(a)) > .7) * np.exp(-a * 20))
 a = x(.25); BARK = save('bark', (np.sin(2 * np.pi * 420 * a) + .5 * np.sin(2 * np.pi * 840 * a) + .3 * r.normal(0, 1, len(a))) * np.exp(-a * 14) * np.minimum(1, a * 80))
 a = x(.08); TICK = save('knit', np.sin(2 * np.pi * 2600 * a) * np.exp(-a * 90))
-ev = [[0, CLAPS, .6]]
+ev = [[0, CLAPS, .12]]   # keep the opener claps quiet, well under the voice
 if story == 'shrink':
     parts = [(0, L[10], 'silly'), (L[10], L[12], 'mystery'), (L[12], L[14], 'tense'), (L[14], total, 'silly')]; mute = []
     for w in ['teeth', 'homework', 'amazing']: ev.append([word(w), DOWN, .55])
@@ -63,6 +63,20 @@ elif story == 'dog':
     for w, n in [('food', 1), ('ball', 1), ('food', 2), ('squirrel', 1), ('food', 3), ('food', 4), ('ball', 2), ('walk', 1)]: ev.append([word(w, n), POP, .5])
     ev += [[LS[4], POP, .5], [word('stood') - .1, UP, .55], [word('sat'), BOING, .7], [word('treat'), CRUNCH, .5], [word('treat') + .3, CRUNCH, .5], [L[12] + .4, BARK, .5], [L[12] + .45, WHOOSH, .35]]
     ev += [[word('patted') + i * .16, STEP, .3] for i in range(5)]
+elif story == 'word':
+    parts = [(0, L[7], 'silly'), (L[7], L[9], 'mystery'), (L[9], total, 'drone')]; mute = []
+    for w in ['tired', 'wig', 'robot', 'liar']: ev.append([word(w), POP, .45])
+    ev += [[L[6] + .1, TICK, .4], [L[6] + .5, TICK, .4], [L[6] + .9, TICK, .4], [L[9] + .2, WHOOSH, .4], [word('emma', 2), BOOM, .5]]
+elif story == 'toaster':
+    parts = [(0, L[10], 'silly'), (L[10], total, 'tense')]; mute = []
+    ev += [[L[1] + .9, POP, .5], [word('fork'), CRUNCH, .5], [word('mouse'), UP, .35], [word('cat'), UP, .4], [word('hat'), UP, .5], [L[10] + .3, BOOM, .7], [L[10] + .9, BOOM, .5]]
+elif story == 'draw':
+    parts = [(0, L[8], 'silly'), (L[8], total, 'tense')]; mute = []
+    for w, n in [('cookie', 1), ('dog', 1), ('door', 1), ('sister', 1), ('crown', 1), ('castle', 1), ('dragon', 1)]: ev.append([word(w, n), POP, .45])
+    ev += [[word('eraser'), WHOOSH, .4], [L[10] + .2, TAPE, .4]]
+elif story == 'monster':
+    parts = [(0, L[7], 'silly'), (L[7], L[11], 'tense'), (L[11], total, 'drone')]; mute = []
+    ev += [[L[2], BARK, .3], [word('up', 2) + .2, BOOM, .6], [word('up', 2), WHOOSH, .4]]
 music = np.zeros(N)
 for a0, b0, k in parts:
     n0, n1 = int(a0 * SR), min(N, int(b0 * SR))

@@ -1,0 +1,54 @@
+[
+ {
+  "say": "I can see one word above everyone's head.",
+  "pause": 0.1
+ },
+ {
+  "say": "Mom's says, tired.",
+  "pause": 1.6
+ },
+ {
+  "say": "Dad's says, wig. He doesn't know I know.",
+  "pause": 0.3
+ },
+ {
+  "say": "My teacher's says, robot. That explains a lot.",
+  "pause": 0.3
+ },
+ {
+  "say": "Then the new girl sat next to me. Hers said, liar.",
+  "pause": 0.35
+ },
+ {
+  "say": "Hi. I'm Emma. I just moved here.",
+  "pause": 0.2,
+  "voice": "girl"
+ },
+ {
+  "say": "Her word started blinking.",
+  "pause": 0.3
+ },
+ {
+  "say": "Last night I looked in the mirror, to see my own word.",
+  "pause": 0.35
+ },
+ {
+  "say": "There was nothing above my head.",
+  "pause": 0.3
+ },
+ {
+  "say": "But behind me, in the dark, a word was floating with no one under it.",
+  "pause": 0.35
+ },
+ {
+  "say": "It said, Emma.",
+  "pause": 0.3,
+  "show": "It said, EMMA."
+ },
+ {
+  "say": "Hi.",
+  "pause": 0.4,
+  "voice": "girl",
+  "tail": 1.6
+ }
+]
