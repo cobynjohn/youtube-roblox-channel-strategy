@@ -1,0 +1,10 @@
+SERIES: I Can Pause Time (new series, Dec 20 2026). NEW STYLE: hand-drawn stick figures on paper (animation/flat/pause1_scene.js + flat_common.js). Part 1 only; Part 2 only if views are good. No "Part 1" anywhere.
+Voice: stories/pause-time/lines.json (Grandma = girl voice). Audio: animation/tools/week_audio.py pause + tools/mix.py room bed (music pauses with time).
+
+Title: I Can Pause Time. Grandma Can't Be Paused. #shorts
+Description: Snap, and the whole world stops. Except Grandma. She's been doing it since 1962. Follow for Part 2.
+#animation #stickman #storytime #shorts
+Pinned comment: What would you do first with paused time? 👇
+AI label (person, Dec 20 2026): YouTube "altered or synthetic content" = Yes. TikTok: turn on "AI-generated content".
+
+Part 2 idea: it's my turn. I snap and Grandma freezes... but her knitting keeps moving by itself. Who taught HER?

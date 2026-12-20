@@ -1,0 +1,10 @@
+SERIES: My Dog Thinks I'm The Dog (new series, Dec 20 2026). NEW STYLE: flat pastel 2D cartoon (animation/flat/dog1_scene.js + flat_common.js). Part 1 only; Part 2 only if views are good. No "Part 1" anywhere.
+Voice: stories/dog-thinks/lines.json (Biscuit = Kokoro bm_george, Mom = girl voice). Audio: animation/tools/week_audio.py dog + tools/mix.py room bed.
+
+Title: I Can Hear My Dog's Thoughts... #shorts
+Description: Mostly it's food, ball, food. Then today he thought something else. Follow for Part 2.
+#animation #dog #funny #storytime
+Pinned comment: What do you think YOUR pet is thinking right now? 👇
+AI label (person, Dec 20 2026): YouTube "altered or synthetic content" = Yes. TikTok: turn on "AI-generated content".
+
+Part 2 idea: Biscuit takes me to the dog park. All the other "dogs" there are kids too, and the dogs sit on the benches.
