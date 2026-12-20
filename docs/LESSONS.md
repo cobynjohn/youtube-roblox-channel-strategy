@@ -14,6 +14,7 @@ Newest entries at the bottom. Every video adds one entry. The "Do" and "Don't" l
 - Keep the end badge to 1-2 seconds.
 - Aim for just over 1 minute (61-75 s): TikTok's Creator Rewards only pays for videos over a minute (person agreed Dec 19). Shorts allow up to 3 minutes.
 - Narrator: Kokoro am_adam read at speed 1.0, then played 1.35x faster (pitch rises with it). The person picked this from 4 samples on Dec 19; it imitates the ElevenLabs Adam voice used in trend videos. Real ElevenLabs Adam is pending their account.
+- Titles and captions (person's rule, Dec 19 2026): Part 2 and later always say "Part 2", "Part 3" etc.; Part 1 never says "Part 1" anywhere (title, description, on screen).
 - Upload copy: hook first in the title (about 40 characters show), 3-5 hashtags, pin an easy yes/no question, link Part N to Part N+1.
 - Reuse sets from earlier parts. It saves render time and keeps the series consistent.
 
