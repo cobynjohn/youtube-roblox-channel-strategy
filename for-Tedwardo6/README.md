@@ -5,12 +5,12 @@ Welcome! This folder has what you need to help with the Been Here Before? channe
 | Open this | What it is |
 | --- | --- |
 | [QUALITY.md](QUALITY.md) | Your part: the current look, what's still weak, and which files control it |
-| [STORIES.md](STORIES.md) | Three new story scripts, not picked or made yet |
+| [STORIES.md](STORIES.md) | Twelve new story scripts, plus Part 2 plans for three that are made |
 | [Story playbook](../docs/STORY-PLAYBOOK.md) | What hit Shorts do, how they set up a Part 2, and our numbers |
 | [CLAUDE.md](../CLAUDE.md) | The channel's standing rules (style, voice, sound, framing) |
 | [LESSONS.md](../docs/LESSONS.md) | What each past video taught us |
 
-No new videos are being made until the quality and story changes are ready.
+New videos are being made again (Dec 21): 3D at about 40 seconds and 2D at about a minute.
 
 ## Working on it
 

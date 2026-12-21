@@ -1,6 +1,6 @@
 # Story and hook playbook (Dec 21 2026)
 
-Read this before writing any script. Three draft scripts: `for-Tedwardo6/STORIES.md`.
+Read this before writing any script. Scripts ready to make: `for-Tedwardo6/STORIES.md`.
 The standing opener stays (squats with "In this town" over them, then huss): put the rule's picture behind the squats.
 Based on 10 current "In this town" Shorts followed through their captions and stills (7 hits from 531K to 17M, two mid-size Part 2s, one flop at 1K), plus our own Studio numbers. Small sample: treat these as strong hints and check them against each new upload.
 
@@ -19,6 +19,29 @@ Based on 10 current "In this town" Shorts followed through their captions and st
 | Doorbell P1 | 37.5% | 0:17 of 0:21 (84%) | 1.3K |
 
 Most Shorts, ours and other small channels', stop near 1,000-1,300 views. Lie Bell P1 is the only one of these nine that is strong on both numbers. Target: 75%+ stayed and 85%+ watched.
+
+## What the most-liked story Shorts do (Dec 21 2026)
+
+39 story Shorts compared by likes; 8 of them followed through captions or frames with the sound off. A small sample, so treat this as a strong hint.
+
+| Short | Likes | Views | Length |
+| --- | --- | --- | --- |
+| [A sad story about the boy's difficult childhood](https://www.youtube.com/shorts/YR6uC_oRaZA) | 1.31M | 37M | 0:59 |
+| [Nobody Steps on the Ground](https://www.youtube.com/shorts/VTJLSVSIfkQ) | 336K | 17.5M | 1:58 |
+| [Never Tell It Your Name](https://www.youtube.com/shorts/DR5lWsiVR1g) | 251K | 9.9M | 2:44 |
+| [Kid Who Could Phase Through Anything](https://www.youtube.com/shorts/8WEm8GKMT4w) | 235K | 21M | 0:47 |
+| [His Dad Is Gone](https://www.youtube.com/shorts/tgT4JLU1u7c) | 189K | 7.8M | 0:49 |
+| [I Was The Poorest Person In Town](https://www.youtube.com/shorts/eXFSN9w8e0c) | 161K | 6.4M | 0:58 |
+| [Secrets Turn To Mice](https://www.youtube.com/shorts/nn3_MOuxoho) | 155K | 9.4M | 1:40 |
+| [Mirrors Showed People's Happiest Moment](https://www.youtube.com/shorts/GyWVIAIqRYI) | 134K | 9.7M | 0:51 |
+
+- **Feelings get the likes.** The top of the list is family, being left out, friendship and somebody giving something up. Our older stories are mostly just creepy.
+- **The strange thing means something else.** What everyone reads as an insult or a power turns out to be the opposite, and an early insult comes back as the last line.
+- **The person you blamed was helping you.**
+- **A promise gets broken to save somebody.**
+- **Details are specific and funny** (a number, an object, a silly habit), and one object is in nearly every shot.
+
+Borrow these shapes with our own characters, plots and wording. Never retell one of these videos.
 
 ## Shape of a one-minute episode
 
@@ -55,6 +78,7 @@ Most Shorts, ours and other small channels', stop near 1,000-1,300 views. Lie Be
 - [ ] The last line opens a bigger problem
 - [ ] Part 2's first line is written
 - [ ] It doesn't sound like any of our last ten
+- [ ] Different kind of story, setting, lead and ending from the last video
 
 ## How to study a Short
 
