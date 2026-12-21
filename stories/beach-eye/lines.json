@@ -1,0 +1,15 @@
+[
+ {"say": "In this town, the beach closes at sunset. Every single night.", "pause": 0.15},
+ {"say": "Huss, huss, huss.", "pause": 0.2},
+ {"say": "In the day, it's the best beach ever. Sandcastles, surfing, snow cones."},
+ {"say": "But at sunset, the lifeguard blows her whistle."},
+ {"say": "Beach is closed! Everybody out, now!", "voice": "girl"},
+ {"say": "Nobody ever asks why."},
+ {"say": "Last night, I left my phone in my sandcastle, so I snuck back."},
+ {"say": "The ocean was gone. Completely gone."},
+ {"say": "And out where the water used to be, there was an eye."},
+ {"say": "A giant eye. In the sand. Looking at me."},
+ {"say": "Then the lifeguard grabbed my arm."},
+ {"say": "Don't move. It only sees you when you move.", "voice": "girl"},
+ {"say": "And then my phone started ringing.", "tail": 2.0}
+]
