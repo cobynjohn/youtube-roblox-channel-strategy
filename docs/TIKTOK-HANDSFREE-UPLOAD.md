@@ -100,5 +100,21 @@ f.size
 
 - TikTok Studio may show "A video you were editing was saved. Continue editing?" Leave it
   unless the person wants that draft.
-- Caption: the first `insertText` duplicates hashtags; select all and `insertText` again.
+- Caption hashtags: TikTok saves hashtags inserted with `execCommand('insertText')` TWICE
+  (the box looks right, the saved post doesn't). Insert only the text without hashtags by
+  JS, put the caret at the end (`getSelection().selectAllChildren(ed); collapseToEnd()`),
+  then type the hashtags with real keystrokes (`computer` type). Saved captions come out clean.
+- Scheduled posts can't be edited (delete and re-add). Posted ones can: pencil in the
+  Posts list, once a day, within 7 days.
+- Batches: one WebRTC connection can carry all the videos. TikTok Studio is a single-page
+  app, so `window` data survives Schedule -> Posts -> sidebar Upload. Dec 21 run: 12 videos
+  (~118 MB) sent in one go, then each one dropped from memory.
+- Scheduling: click `input[type=radio][value=schedule]`, click the hh:mm field, then the
+  `.TimePicker__column` buttons (column 0 hours "06", column 1 minutes "00"). The date
+  defaults to the next slot in local (GMT-8) time; TikTok allows up to 10 days ahead.
+- Wait until the "Content check lite" line no longer says "Checking in progress" before
+  pressing Schedule. Otherwise a "Continue to post? ... Post now" dialog appears; press
+  Cancel and wait instead of risking an immediate post.
+- The tool output may redact the `o=` session number in an SDP as a card number. Any
+  number works there; the fingerprint is what matters.
 - Rules: no AI label (TikTok "AI-generated content" off), Who can view = Everyone.
