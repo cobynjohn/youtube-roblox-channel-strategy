@@ -9,16 +9,18 @@ The target is Roblox-style characters inside our decorated 3D town, looking as c
 | [animation/style_lock.js](../animation/style_lock.js) | Lens, light, colour and sharpness for every video |
 | [animation/snow1_scene.js](../animation/snow1_scene.js) | The template episode: decorated town and the outfit kit |
 | [animation/README.md](../animation/README.md) | How to set up and render an episode |
-| [roblox_look.js](https://github.com/cobynjohn/youtube-roblox-channel-strategy/blob/claude/project-thread-figtz0/animation/roblox_look.js) | Roblox-style heads and faces (newest work) |
-| [collide.js](https://github.com/cobynjohn/youtube-roblox-channel-strategy/blob/claude/project-thread-figtz0/animation/tools/collide.js) | Finds characters overlapping or walking through walls (newest work) |
-| [number25_scene.js](https://github.com/cobynjohn/youtube-roblox-channel-strategy/blob/claude/project-thread-figtz0/animation/number25_scene.js) | Scene for the latest episode, Everyone Has A Number Above Their Head (newest work) |
+| [roblox_look.js](../animation/roblox_look.js) | Roblox-style heads and faces |
+| [collide.js](../animation/tools/collide.js) | Finds characters overlapping or walking through walls |
+| [number25_scene.js](../animation/number25_scene.js) | Scene for the latest episode, Everyone Has A Number Above Their Head |
 
-The three marked "newest work" are not on `main` yet. They're in [PR 28](https://github.com/cobynjohn/youtube-roblox-channel-strategy/pull/28), on the branch `claude/project-thread-figtz0`. That branch also has a newer `style_lock.js`, a wider camera and a sound effects helper, so **start from that branch** until PR 28 is merged.
+Everything is on `main`, so start your branch from there. Before a full render, run `collide.js` and fix what it reports until it says "no glitches found".
+
+The sound effects helper is [lib/sfxlib.py](../lib/sfxlib.py).
 
 ## Already decided, please keep
 
 - Crisp picture: no background blur, glow or grain.
-- Camera not too close, with a face visible in most shots.
+- Camera a little above head height and not too close, with a face visible in most shots.
 - Every character in a different outfit, and every set decorated.
 - Real recorded sound effects, never computer-made ones.
 - The current narrator voice.
