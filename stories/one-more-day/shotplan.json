@@ -1,0 +1,30 @@
+{
+ "look": "Warm, golden small town in autumn (ClockTime 17 for the day scenes): orange and red trees, leaf piles, pumpkins on porches, a lake with a wooden dock, a diner with a neon sign, a cozy kitchen with yellow light. Crisp, saturated, no bloom/blur. Night scenes (from 'eleven fifty nine') are warm lamp-lit interiors with blue moonlight outside. People on their one more day have a faint soft glow outline.",
+ "cast": {
+  "Grandpa": "old man: flannel shirt, suspenders, fishing hat with lures, white mustache, faint glow outline",
+  "Narrator": "boy: red hoodie, jeans, sneakers, short black hair; at the end HE gets the faint glow and his hands turn see-through",
+  "Mom": "woman: green sweater, hair in a bun, red eyes",
+  "Family": "dad in a plaid shirt, little sister in pajamas",
+  "Mrs. Patel": "old woman in a sun hat with a watering can, faint glow",
+  "Mr. Reed": "old man in a cardigan at a checkers table in the park, faint glow"
+ },
+ "lines": [
+  ["OPENER (0-1.8 s): narrator doing windmill arms super fast in a pile of autumn leaves, decorated town behind", "Wide golden town street, leaves falling"],
+  ["Town clock tower at midnight, push-in (huss plays)", "A glowing old man waving goodbye as he fades"],
+  ["Mrs. Patel planting flowers, faint glow", "Mr. Reed slamming down a checkers piece, cheering"],
+  ["Family calendar, Sunday circled", "Empty armchair with Grandpa's fishing hat"],
+  ["Kitchen at 7 AM: Grandpa at the table eating cereal, grinning", "Narrator in the doorway, shocked then smiling"],
+  ["Grandpa and narrator fishing on the dock", "Root beer floats at the diner", "Narrator behind the wheel of the old truck, Grandpa laughing, hand on the brake"],
+  ["Living room clock 11:59", "Grandpa hugging the narrator tight"],
+  ["Grandpa close-up, whispering, serious"],
+  ["Clock hand hitting 12", "Narrator closing his eyes"],
+  ["Narrator opening his eyes", "Grandpa still sitting there, glow gone, solid"],
+  ["Family around the room, all staring at the narrator", "Little sister hiding behind Dad"],
+  ["Mom's red eyes, tissues on the table", "Flashback flashes of Mom crying behind him during the day"],
+  ["Mom kneeling in front of the narrator, close-up"],
+  ["Mom close-up, tears"],
+  ["Narrator looking down at his hands", "His hands turning see-through, faint glow on him now"],
+  ["Grandpa smiling, leaning back in the armchair"]
+ ],
+ "end": "Hold on Grandpa in the armchair smiling while the narrator's glowing outline fades in the foreground, slow push-in. (Follow for Part 2 text added in post.)"
+}

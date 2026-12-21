@@ -1,0 +1,18 @@
+[
+ {"say": "In this town, when someone dies, they get one more day."},
+ {"say": "Twenty four hours. Then at midnight, they're gone for good.", "pause": 1.9},
+ {"say": "Mrs. Patel came back and finished her garden. Old Mr. Reed came back just to win one last game of checkers."},
+ {"say": "Last Sunday, it was my grandpa's turn."},
+ {"say": "He was sitting at the kitchen table at seven a.m., like nothing happened, eating my cereal."},
+ {"say": "We spent the whole day together. Fishing. Root beer floats. He almost let me drive his truck. Almost."},
+ {"say": "At eleven fifty nine, he hugged me really tight.", "pause": 4.4},
+ {"say": "He whispered, don't let them give you yours."},
+ {"say": "The clock hit midnight. I closed my eyes."},
+ {"say": "When I opened them, Grandpa was still there."},
+ {"say": "Nobody in my family was looking at him. They were all looking at me."},
+ {"say": "Mom's eyes were red. She'd been crying all day. And I never noticed."},
+ {"say": "Honey. Grandpa came back for you.", "voice": "girl"},
+ {"say": "He didn't die on Sunday. You did.", "voice": "girl"},
+ {"say": "I looked down. My hands were starting to fade."},
+ {"say": "And Grandpa just smiled and said, my turn to stay.", "tail": 2.4}
+]
