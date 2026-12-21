@@ -198,3 +198,14 @@ https://www.youtube.com/watch?v=XUiPZK5hYc4. **The most important risk for this 
 ## Round 8 (Dec 20, 2026): two more tutorials, quick look
 - "Claude + Blender Is The Best Way To Make AI Videos (Full Course)" (814K views, OO6J2w_FBnE): Blender (via Blender MCP) is used only to block out scenes and camera moves for consistency, then the render is fed as a reference into paid AI video generators (Seedance, Higgsfield) that repaint it "realistic and cinematic". Not for us: paid, and AI-repainted video is the kind the Nov 2026 demonetization wave targeted. Takeaway we can use: render a clean blocking pass first, check it, then spend on the final look.
 - "How to Make Viral Roblox 'In This Town' 3D Animations in One Prompt (FREE PRESET)" (301K, IJT0jXZidkY): no transcript available; skipped.
+
+## Round 9 (Dec 21, 2026): why ours feels "JV" next to the hits
+Person (Dec 20, 11:37 PM Pacific): ours feels like 720p vs 4K, "a kid made it". Findings:
+- **Voice speed.** Tutorial "How to Make Huss Huss Huss Roblox Shorts Using Claude (Full Workflow)" (zsr5I4TqynY) measured a top channel: narration **164 words/min**, one music track ~11 dB under the voice, almost no sound effects, a hard cut about every 2 s on sentence starts, camera always slowly pushing in, one yellow caption word at a fixed height (Poppins Bold ~90 px), cover frame = the giant thing at its biggest. Voice: ElevenLabs "Scruffy Duck" (high-energy take); music: a looping Roblox-style track; they also export a no-music version for adding TikTok sounds. Their kit's light was a third too dark until fixed; "hair looked like popcorn" until rebuilt; faces blink and talk.
+- Ours: beach 260, ice cream 270, snowman 238 words/min (tape 1.35x). About 1.6x too fast and pitched up. Biggest amateur signal.
+- "Huss, huss, huss" should be three separate beats timed to the squats (~0.5 s apart), not one fast TTS phrase.
+- **Image.** The 3.5M "You Respawn" Short streams at 720p, so it's not resolution: real Roblox is crisp (sharp part edges, almost no blur/glow). Our style lock adds strong DOF blur, glow halos and big rounded bevels, which read as soft/toy-like. Crisp test (DOF .35, glow .12, grain 0, vignette .12, block bevels x0.4): project style-tuning/dec20-current-vs-crisp.jpg.
+- **Camera.** Many beach shots show the back of a head or cut faces off; hits keep a face visible from the front or 3/4 almost always.
+- **Motion.** Our characters stand still between beats; hits always have small movement.
+- Audio from other videos (the original huss clip, real songs): don't rip and repost (copyright claims, demonetization; the cloud can't reach YouTube/TikTok downloads anyway). Export a no-music version and add licensed sounds inside TikTok/YouTube.
+- Voice samples (Kokoro, ~145-170 wpm, new huss timing): project voice-samples/dec20/.

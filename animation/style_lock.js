@@ -1,16 +1,17 @@
 // ##################################################################################################
-// #  STYLE LOCK  (tuned once on Dec 19 2026 against the top "In This Town" Shorts, 5M-17M views).    #
+// #  STYLE LOCK  (tuned Dec 19 2026; made CRISP Dec 21 2026 at the person's request: no blur/glow,  #
+// #  sharp Roblox-like part edges, crisp shadows, light sharpen, camera never closer than minDist).   #
 // #  Every episode uses these values. Do not change them per episode: change the story instead.      #
 // #  What it adds on top of the kit: a longer lens, depth-of-field blur, a back/rim light, a filmic  #
 // #  colour grade, light film grain and surface texture on big flat-coloured blocks.                 #
 // ##################################################################################################
 const STYLE = {
   fov: 50,                 // kit default is 58. Camera dollies back so the subject keeps the same size.
-  dof: { aperture: 1.0, start: .06, full: .6, front: .35 },   // background blur, focused on whatever the camera looks at
+  dof: { aperture: 0, start: .3, full: .9, front: 0 },   // background blur, focused on whatever the camera looks at
   rim: { color: '#ffe2c0', intensity: 1.4 },       // light from behind the subject, separates kids from the set
-  exposure: 1.1, contrast: 1.13, saturation: 1.2, // filmic tone curve, then these
+  exposure: 1.12, contrast: 1.18, saturation: 1.25, // filmic tone curve, then these
   shadowTint: [.93, .97, 1.08], highTint: [1.06, 1.0, .92], // cool shadows, warm highlights
-  vignette: .38, grain: .022, glow: .65,
+  vignette: .06, grain: 0, glow: 0, sharpen: .45, minDist: 11, bevel: .15,
   detail: .28,             // strength of the surface texture on big untextured blocks (ground, walls, roofs)
 };
 // Daytime look for normal (non-scary) scenes; pass to setLook(). Night scenes keep the horror presets.
@@ -18,12 +19,12 @@ const DAY_LOOK = { sky: '#6fbcff', sun: 1.5, hemi: .7, sunColor: '#ffe9c8', grou
 
 function lockStyle(stage) {
   const { renderer, scene, camera } = stage, W = 1080, H = 1920;
-  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.shadowMap.type = THREE.PCFShadowMap;
   // ---- lens: narrower field of view, camera pulled back along its view line to keep framing
   const k = Math.tan(29 * D) / Math.tan(STYLE.fov / 2 * D), focusAt = new THREE.Vector3();
   camera.fov = STYLE.fov; camera.updateProjectionMatrix();
   const look = camera.lookAt.bind(camera);
-  camera.lookAt = (x, y, z) => { focusAt.set(x, y, z); camera.position.sub(focusAt).multiplyScalar(k).add(focusAt); look(x, y, z); };
+  camera.lookAt = (x, y, z) => { focusAt.set(x, y, z); camera.position.sub(focusAt).multiplyScalar(k); const dd = camera.position.length(); if (dd < STYLE.minDist && !camera.userData.close) camera.position.multiplyScalar(STYLE.minDist / Math.max(dd, .01)); camera.position.add(focusAt); look(x, y, z); };   // never closer than minDist (person: shots felt too zoomed in); set camera.userData.close = true for a deliberate close-up
   // ---- rim light, placed behind the subject every frame
   const rim = new THREE.DirectionalLight(STYLE.rim.color, STYLE.rim.intensity); scene.add(rim, rim.target);
   // ---- surface texture: soft noise + faint speckles, multiplied over big plain blocks
@@ -62,6 +63,7 @@ function lockStyle(stage) {
       vec3 x = texture2D(a, v).rgb;
       x = mix(x, texture2D(e, v).rgb, smoothstep(${STYLE.dof.start.toFixed(2)}, ${STYLE.dof.full.toFixed(2)}, coc));
       x = mix(x, texture2D(f, v).rgb, smoothstep(${STYLE.dof.full.toFixed(2)}, 1., coc));
+      x += (x - texture2D(e, v).rgb) * ${STYLE.sharpen.toFixed(2)};
       x += (texture2D(b, v).rgb * .5 + texture2D(c, v).rgb * .75) * ${STYLE.glow.toFixed(2)};
       x = aces(x * ${STYLE.exposure.toFixed(2)});
       float l = dot(x, vec3(.2126, .7152, .0722));
@@ -90,3 +92,6 @@ function lockStyle(stage) {
     run(final, null, rt.texture);
   };
 }
+
+// CRISP: sharp part edges like real Roblox
+const __block = block; block = function (w, h, d, o = {}) { return __block(w, h, d, { ...o, r: (o.r ?? .13) * STYLE.bevel }); };
