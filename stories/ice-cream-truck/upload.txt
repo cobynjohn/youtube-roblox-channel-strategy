@@ -4,7 +4,7 @@ one night it comes at 3 AM playing its song backwards, neighbor Mia goes out, ne
 tonight the smiling driver waves outside my window holding a strawberry cone with MY name (MAX) on it.
 Scene: animation/ice1_scene.js (words animation/ice1_words.json). Voice: stories/ice-cream-truck/lines.json (Mia uses the girl voice).
 Audio: animation/tools/ice_audio.py (default bed + soft claps, original music-box jingle, the same jingle reversed, low hits, a ding).
-NOT POSTED (person, Dec 20: make it but don't post).
+YouTube SCHEDULED Mon Dec 21 2026, 4:00 PM Pacific (person, Dec 20 11:41 PM: schedule everything unposted): youtube.com/shorts/ZDuxOPOpwOQ
 
 Title: In This Town, The Ice Cream Truck Comes At 3 #shorts
 Description: Every day at 3 it's free ice cream. Last night it came at 3 AM, and now it knows my name... Part 2 is coming. Follow so you don't miss it.
