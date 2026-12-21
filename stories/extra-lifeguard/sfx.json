@@ -1,0 +1,5 @@
+{"opener_claps": true, "huss_after": "hired", "almost_after": null,
+ "events": [["pool", 1, -0.3, "splash", 2, 0.15, 3], ["whistle", 1, 0.0, "whistle", 2, 0.5, 0], ["flexed", 1, 0, "crowd_cheer", 1, 0.25, 2],
+  ["cannonball", 1, 0.3, "splash", 1, 0.6, 0], ["flat", 1, 0.1, "horror_hit", 2, 0.4, 0], ["minutes", 1, 0, "clock_tick", 1, 0.25, 3],
+  ["blink", 1, 0, "heartbeat", 1, 0.35, 3], ["whistle", 2, 0.05, "whistle", 1, 0.7, 2.5], ["froze", 1, 0, "record_scratch", 1, 0.4, 0],
+  ["you", 4, 0.1, "horror_hit", 1, 0.9, 0]]}
