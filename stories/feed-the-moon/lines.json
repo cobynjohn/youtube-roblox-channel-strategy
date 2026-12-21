@@ -1,0 +1,19 @@
+[
+ {"say": "In this town, somebody has to feed the moon.", "pause": 0.1},
+ {"say": "Every night at nine, one kid carries a sandwich up the hill. And the moon leans down, and takes it.", "pause": 1.35},
+ {"say": "Tess gave it peanut butter. It smiled for a week. Marcus gave it tuna. We had no moon for three days.", "pause": 0.25},
+ {"say": "Nobody knows why we do it. The sign just says, one sandwich, every night, don't ask.", "pause": 0.25},
+ {"say": "Last week, it was my turn. It was ham and cheese. That's my favorite. And it's a really long hill.", "pause": 0.3},
+ {"say": "So I ate it.", "pause": 0.35},
+ {"say": "I figured, it's the moon. What's it going to do?", "pause": 0.3},
+ {"say": "The next night, it was bigger.", "pause": 0.45},
+ {"say": "The night after that, it was touching the trees.", "pause": 0.35},
+ {"say": "The whole town made sandwiches. Four hundred of them. The moon didn't even look. It was staring at me.", "pause": 0.35},
+ {"say": "So I climbed up there, and I yelled, I'm sorry! I was hungry!", "pause": 0.35},
+ {"say": "And the moon leaned all the way down, until I could see myself in its eye. And it whispered,", "pause": 0.4},
+ {"say": "I never wanted the sandwich.", "pause": 0.5, "voice": "bm_lewis", "speed": 0.72},
+ {"say": "I come down every night to hide. The sandwich is how I know it's safe.", "pause": 0.4, "voice": "bm_lewis", "speed": 0.72},
+ {"say": "I said, hide from what?", "pause": 0.4},
+ {"say": "And the moon looked over its shoulder.", "pause": 0.45},
+ {"say": "And behind it, one by one, the stars went out.", "pause": 0.6, "tail": 5.2}
+]

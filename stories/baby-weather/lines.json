@@ -1,0 +1,17 @@
+[
+ {"say": "In this town, the weather is whatever my baby sister feels.", "pause": 0.1},
+ {"say": "When she laughs, it's sunny. When she cries, it pours. And when she gets the hiccups, everybody goes inside.", "pause": 1.35},
+ {"say": "So the whole town is really, really nice to her. The mayor does a puppet show every morning. He's terrible. She loves it.", "pause": 0.25},
+ {"say": "Last week, her balloon popped, and it snowed. In June. That's how we found out that scared means snow.", "pause": 0.3},
+ {"say": "And I had a math test on Friday.", "pause": 0.35},
+ {"say": "So on Thursday night, I told her a scary story. Just a little one.", "pause": 0.3},
+ {"say": "I said, there's a man in the clouds called the Long Man. He's as tall as the sky, and he looks in windows for babies who are still awake.", "pause": 0.35},
+ {"say": "And it worked. Snow up to the roof. No school. I was a hero.", "pause": 0.3},
+ {"say": "But it didn't stop. Saturday, it covered the cars. Sunday, it covered the stop signs.", "pause": 0.35},
+ {"say": "And the clouds started to have a shape.", "pause": 0.45},
+ {"say": "Mom said, just tell her he's not real! So I ran upstairs, and I said, Rosie, I made him up. There's no Long Man.", "pause": 0.35},
+ {"say": "She looked at me. Then she looked at the window.", "pause": 0.45},
+ {"say": "And she said her very first word.", "pause": 0.45},
+ {"say": "Hi.", "pause": 0.5, "voice": "af_nicole", "speed": 0.8},
+ {"say": "She wasn't talking to me.", "pause": 0.7, "tail": 5.2}
+]

@@ -1,0 +1,21 @@
+[
+ {"say": "In this town, you can return anything. I returned my brother.", "pause": 0.1},
+ {"say": "There's a desk at the back of the store. If it fits in the cart, they take it.", "pause": 1.35},
+ {"say": "Mrs. Dale returned a haircut. My dad returned a Monday. My friend Tess returned a sneeze, right in the middle of it.", "pause": 0.25},
+ {"say": "You get store credit. And by dinner, nobody remembers it ever existed. Except you.", "pause": 0.25},
+ {"say": "My brother Ollie is seven. He sings in the bathroom, he eats my cereal, and he's always broke. He won't tell anybody why.", "pause": 0.3},
+ {"say": "On Friday, he fed my homework to the dog. So I put him in the cart.", "pause": 0.3},
+ {"say": "He thought it was a ride. He said, go faster!", "pause": 0.25},
+ {"say": "Beep. Twelve dollars.", "pause": 0.5},
+ {"say": "That night, Mom set an extra plate. She stared at it for a long time. Then she put it back.", "pause": 0.5},
+ {"say": "The bathroom was so quiet.", "pause": 0.45},
+ {"say": "So I ran back with the twelve dollars. I said, I want my brother.", "pause": 0.35},
+ {"say": "Sorry, hon. He already sold.", "pause": 0.3, "voice": "girl"},
+ {"say": "Then she typed in my name, and she stopped smiling.", "pause": 0.35},
+ {"say": "You've been here before.", "pause": 0.4, "voice": "girl"},
+ {"say": "She turned the screen around. Two years ago, somebody returned me.", "pause": 0.4},
+ {"say": "Returned by, Ollie. And the next morning, bought back. Also by Ollie.", "pause": 0.35},
+ {"say": "He was five. He's been paying for me every week since. That's why he's always broke.", "pause": 0.35},
+ {"say": "I said, who bought him? She printed the receipt. Same person who bought the last nineteen kids.", "pause": 0.45},
+ {"say": "And the address was my house.", "pause": 0.6, "tail": 4.2}
+]

@@ -1,0 +1,10 @@
+STORY: The Phone Rings And It's You (Dec 21 2026), flat 2D cartoon, 59.3 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/call-yourself_scene.js (words call-yourself_words.json). Audio: animation/tools/toon_audio.py with stories/call-yourself/sfx.json.
+
+Title: In This Town, The Phone Rings And It's You #shorts
+Description: When you turn twelve, you call yourself from the future with one tip. Everybody got a call except me. Follow so you don't miss Part 2.
+#inthistown #animation #storytime
+Pinned comment: Would you pick up? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "In this town, never answer the phone when you turn twelve. I did, and now it has my voice."

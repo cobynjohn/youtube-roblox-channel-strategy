@@ -1,0 +1,20 @@
+[
+ {"say": "In this town, your shoes decide where you go.", "pause": 0.1},
+ {"say": "You put them on in the morning, and they walk. You just kind of ride along.", "pause": 1.35},
+ {"say": "Dad's shoes go to work. Mom's shoes go to the gym. She hates it. Mr. Bell's shoes go to the donut shop. Every day. He's not even mad.", "pause": 0.25},
+ {"say": "My shoes go to school. But they always stop for one minute in front of Lily's house. I don't know how they know.", "pause": 0.3},
+ {"say": "Nobody picks their own shoes. A box just shows up on your birthday.", "pause": 0.3},
+ {"say": "Last spring, my grandpa's shoes took him up the hill. And on Sunday, his shoes came back. By themselves.", "pause": 0.35},
+ {"say": "They just stood on our porch, with the laces tied.", "pause": 0.4},
+ {"say": "Everybody said, don't touch them. So I waited until they were asleep. And I put them on.", "pause": 0.35},
+ {"say": "They didn't walk. They ran.", "pause": 0.4},
+ {"say": "Past the school. Past the sign. Up to a house I'd never seen, with one light on.", "pause": 0.3},
+ {"say": "And in the front yard, there were shoes. Hundreds of them, in neat little rows. All empty.", "pause": 0.4},
+ {"say": "The door opened. It was Grandpa. He was barefoot. He said,", "pause": 0.4},
+ {"say": "Take them off. Right now.", "pause": 0.3, "voice": "bm_george", "speed": 0.86},
+ {"say": "Those shoes don't take you places, kid. They're practicing. One day, they bring you here.", "pause": 0.35, "voice": "bm_george", "speed": 0.86},
+ {"say": "I said, bring me to who?", "pause": 0.35},
+ {"say": "And behind him, in the dark, something wiggled its toes. All forty of them.", "pause": 0.45},
+ {"say": "Then I heard little footsteps coming up the hill. Pink laces.", "pause": 0.5},
+ {"say": "It was Lily.", "pause": 0.5, "tail": 4.6}
+]

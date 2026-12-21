@@ -1,6 +1,6 @@
 // node frames.js <workdir> <outdir> <t0> <t1> [fps]   renders a flat (2D canvas) episode: steps window.draw(t), saves canvas JPEGs.
 // Also: node frames.js <workdir> <outdir> snaps 1,4.5,9   for test stills.
-const { chromium } = require('/tmp/anim/cas/kit/node_modules/playwright');
+const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const [work, out, a, b, fps = 30] = process.argv.slice(2);
 (async () => {
@@ -8,7 +8,7 @@ const [work, out, a, b, fps = 30] = process.argv.slice(2);
   const br = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
   const p = await br.newPage({ viewport: { width: 1080, height: 1920 } });
   p.on('pageerror', (e) => console.error('PAGEERR', e.message));
-  await p.goto('file://' + path.resolve(work, 'index.html')); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
+  await p.goto('file://' + path.resolve(work, 'index.html')); await p.evaluate(() => Promise.all([...document.fonts].map((f) => f.load().catch(() => 0)))); await p.waitForTimeout(300);
   const times = a === 'snaps' ? b.split(',').map(Number) : [];
   if (a !== 'snaps') for (let i = Math.round(+a * fps); i < Math.round(+b * fps); i++) times.push(i / fps);
   const st = Date.now();

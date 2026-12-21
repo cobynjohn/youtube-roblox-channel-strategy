@@ -1,0 +1,10 @@
+STORY: I Returned My Brother (Dec 21 2026), flat 2D cartoon, 58.3 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/returned-brother_scene.js (words returned-brother_words.json). Audio: animation/tools/toon_audio.py with stories/returned-brother/sfx.json.
+
+Title: In This Town, I Returned My Brother #shorts
+Description: In this town you can return anything, so I put my brother in the cart. I got twelve dollars. Then the lady typed in my name. Follow so you don't miss Part 2.
+#inthistown #animation #storytime
+Pinned comment: Would you have taken the twelve dollars? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "In this town, you can return anything, and somebody in my house has bought nineteen kids."

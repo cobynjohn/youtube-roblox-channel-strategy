@@ -1,0 +1,20 @@
+[
+ {"say": "My imaginary friend just quit. He left a note and everything.", "pause": 0.1},
+ {"say": "His name is Gary. He's seven feet tall, he's purple, and he's scared of soup.", "pause": 0.3},
+ {"say": "I've had him since I was four. He came to school. He came to the dentist. He bit the dentist.", "pause": 0.25},
+ {"say": "But I'm eleven now. So yesterday, in front of my friends, I said, I don't need you anymore, Gary.", "pause": 0.3},
+ {"say": "He didn't get mad. He just folded his little blanket. He always slept right in front of my closet. I thought that was weird.", "pause": 0.3},
+ {"say": "The note said, two thousand, five hundred and fifty five nights. Zero incidents. Good luck.", "pause": 0.35},
+ {"say": "I thought, what incidents?", "pause": 0.35},
+ {"say": "That night, my closet door opened. Just a little.", "pause": 0.45},
+ {"say": "So I ran to find him. And Gary was downtown, in a tie, in an office full of imaginary friends.", "pause": 0.35},
+ {"say": "There was a giant map of the town, with a light on every kid's house. All of them were green.", "pause": 0.3},
+ {"say": "Mine was red.", "pause": 0.4},
+ {"say": "You see, they were never there to play with us. They were there to stand in the way.", "pause": 0.4},
+ {"say": "I said, Gary, please come back. He said, I can't. The job's been filled.", "pause": 0.35},
+ {"say": "I said, filled by who?", "pause": 0.35},
+ {"say": "He got really quiet. He said, did anybody ask to be your friend tonight?", "pause": 0.4},
+ {"say": "And I remembered. Right before I ran out, a voice in my closet said,", "pause": 0.4},
+ {"say": "Hi. Do you want to be friends?", "pause": 0.35, "voice": "am_onyx", "speed": 0.72},
+ {"say": "And I thought it was Gary. So I said yes.", "pause": 0.5, "tail": 4.8}
+]
