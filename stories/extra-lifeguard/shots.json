@@ -1,6 +1,6 @@
 {
  "fps": 24,
- "duration": 56.2,
+ "duration": 61.17,
  "size": [
   1080,
   1920
@@ -8,7 +8,7 @@
  "look": "Bright sunny afternoon at a decorated town pool (ClockTime 14): blue water, white lounge chairs, colorful umbrellas, pool noodles, flags strung overhead, snack stand, palm trees, fence. Crisp, saturated, no bloom/blur. The LIFEGUARD: an extra-tall Roblox figure (scale ~1.6x) in red shorts and white tank, sunglasses, whistle on a cord, totally still, sitting in a tall white lifeguard chair. From 'whistle blew' on, the sky dims slightly (cloud), water darker.",
  "cast": {
   "Jaden": "boy, swim trunks with flames, spiky hair, show-off",
-  "Bella": "girl cousin, sunhat, pink swimsuit cover-up",
+  "Bella": "girl the narrator has a crush on: sunhat, pink swimsuit cover-up, long hair",
   "Manager": "woman in a staff polo",
   "kids": "4-6 swimmers in different swimwear",
   "narrator": "first person, never shown"
@@ -164,91 +164,98 @@
   {
    "t": [
     35.62,
-    38.42
+    37.47
    ],
-   "desc": "Bella sitting on the bleachers watching the lifeguard"
+   "desc": "Bella sitting on the bleachers, turns and walks up to the camera (the narrator), shy moment"
   },
   {
    "t": [
-    38.42,
-    40.1
+    37.47,
+    39.33
    ],
-   "desc": "Bella whispering, leaning toward camera"
+   "desc": "Narrator POV: Bella standing close, looking at him"
   },
   {
    "t": [
-    40.1,
-    41.78
+    39.33,
+    41.05
+   ],
+   "desc": "Close-up: Bella grabs the narrator's hand (hand into frame)"
+  },
+  {
+   "t": [
+    41.05,
+    42.77
    ],
    "desc": "Close-up of the lifeguard's sunglasses, a slow blink"
   },
   {
    "t": [
-    41.78,
-    43.1
+    42.77,
+    44.48
    ],
-   "desc": "Narrator POV swimming toward the deep-end rope"
+   "desc": "Bella watching from the edge, hands together; narrator POV swimming toward the deep-end rope"
   },
   {
    "t": [
-    43.1,
-    44.43
+    44.48,
+    46.19
    ],
    "desc": "Rope right in front of camera"
   },
   {
    "t": [
-    44.43,
-    45.98
+    46.19,
+    50.91
    ],
    "desc": "Lifeguard blowing the whistle hard"
   },
   {
    "t": [
-    45.98,
-    49.0
+    50.91,
+    53.94
    ],
    "desc": "Everyone frozen mid-motion in the pool and on deck"
   },
   {
    "t": [
-    49.0,
-    49.92
+    53.94,
+    54.86
    ],
    "desc": "Lifeguard slowly standing up, much taller than the chair"
   },
   {
    "t": [
-    49.92,
-    50.85
+    54.86,
+    55.78
    ],
    "desc": "Low angle: he towers over the fence"
   },
   {
    "t": [
-    50.85,
-    52.11
+    55.78,
+    57.05
    ],
    "desc": "Kids in pool looking around confused"
   },
   {
    "t": [
-    52.11,
-    53.38
+    57.05,
+    58.31
    ],
    "desc": "Lifeguard head turning slowly"
   },
   {
    "t": [
-    53.38,
-    54.51
+    58.31,
+    59.44
    ],
    "desc": "Lifeguard staring straight into the camera (the viewer), push-in"
   },
   {
    "t": [
-    54.51,
-    56.2
+    59.44,
+    61.17
    ],
    "desc": "Hold on the lifeguard staring at the camera, gentle drift, sky dim. (Follow for Part 2 text added in post.)"
   }

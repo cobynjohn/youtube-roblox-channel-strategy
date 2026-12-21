@@ -41,16 +41,17 @@
   "voice": "girl"
  },
  {
-  "say": "That's my cousin Bella. She's been coming every day, just to watch him."
+  "say": "That's Bella. I've had a crush on her since third grade. She's never talked to me. Until today."
  },
  {
-  "say": "She says when he blinks, the water gets colder. She says she saw him blink yesterday."
+  "say": "She grabbed my hand. Her hand was freezing. She said when he blinks, someone goes under."
  },
  {
-  "say": "Today I almost made it to the deep end. I was right at the rope."
+  "say": "I wanted to impress her so bad. I swam out. I almost made it to the deep end."
  },
  {
-  "say": "Then the whistle blew. Long and loud."
+  "say": "Then the whistle blew. Long and loud.",
+  "pause": 4.4
  },
  {
   "say": "Slowly, he stood up. He was way taller than the chair. Taller than the fence."
