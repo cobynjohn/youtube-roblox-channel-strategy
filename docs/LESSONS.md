@@ -158,3 +158,8 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Creature: a giant eye in the seabed (sclera dome, glowing iris, black slit pupil that narrows and snaps toward the ringing phone). Keep the pupil OUTSIDE the iris sphere or it disappears.
 - Gotchas: the eye aimed at a person at ground level put the iris under the sand; aim it up and forward. Umbrellas and palms blocked several cameras; check each shot's line of sight. A character's day pose after the opener must keep the same yaw, or the huss shot shows their back.
 - 25.9 s voice, ~795 frames, ~12 min render with 3 workers.
+
+### Crisp look + framing + sound set (Dec 21 2026)
+- Person: ours felt "JV" next to the hits. Made the style lock crisp (no DOF/glow/grain, bevels x0.15, PCF shadows, sharpen .45) and added a minimum camera distance (11) after "too zoomed in". Same render cost (~1 s/frame).
+- Measured: our narration runs 240-270 wpm vs ~164 on a top channel; person still picked the current fast Adam voice (sample A).
+- Person's two sounds saved as the standard set (project music/): huss-huss-huss.mp3 and almost-almost.mp3, plus the mystery bed.
