@@ -146,3 +146,9 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Gotchas: my cam values were pre-divided by the lens factor, which put cameras too close; dropped that so style_lock's dolly-back applies. A day-time sky sphere with colour 0 shows black, so hide it in day shots. Window frost: punched-out letters vanish against white snow; dark letters with a white edge read. Cute grins aren't scary: red eyes + angry brows on the smile.
 - Ending: cut outside to the grinning crowd so the faces fill the frame under the badge.
 - 29.6 s voice, 905 frames, ~14 min render with 3 workers.
+
+### The Ice Cream Truck, Part 1 (Dec 20 2026), summer town, built from the Snowman template, not posted
+- Same template, new setting (person: the Snowman episode is the template for styling, not the theme): green lawns, flower boxes, party bulbs, bunting over the street, a hollow pink ice cream truck with a striped awning, FREE menu, cone on the roof and a driver standing in the hatch.
+- Object close-ups: the 3:00 alarm clock and the MAX name cone (roadmap prop kit).
+- Gotchas: WT('word') finds the FIRST match, so a word said twice ("outside") pulled a later shot to the wrong time and froze 8 s of the video on one camera; use WT(word, 2). A spread like {...POSES.run(), armL: undefined} crashes pose(); use a conditional spread. Trees placed on house lawns kept blocking street cameras. A prop held in a raised hand hid inside the truck wall; placing it in world space in front of the character was simpler.
+- 26.7 s voice, 820 frames, ~13 min render with 3 workers.
