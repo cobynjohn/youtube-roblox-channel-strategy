@@ -1,0 +1,10 @@
+STORY: The Machine That Sells Tomorrow (Dec 21 2026), flat 2D cartoon, 50.8 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/tomorrow-machine_scene.js (words tomorrow-machine_words.json). Audio: animation/tools/toon_audio.py with stories/tomorrow-machine/sfx.json.
+
+Title: This Vending Machine Sells Tomorrow #shorts
+Description: Put in a dollar and you get one thing you'll need the next day. I used it every day, and I never asked about the number on the front. Follow so you don't miss Part 2.
+#animation #storytime #scarystory
+Pinned comment: Would you put in a dollar? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "There's a vending machine that sells tomorrow. I'm out of them, and Lily just bought her last one."

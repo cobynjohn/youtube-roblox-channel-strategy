@@ -1,4 +1,4 @@
-STORY: I Knocked Back (Dec 21 2026), flat 2D cartoon, 28.6 s. Script 1 from for-Tedwardo6/STORIES.md, cut down. NOT POSTED: made as a speed test.
+STORY: I Knocked Back (Dec 21 2026), flat 2D cartoon, 28.6 s. Script 1 from for-Tedwardo6/STORIES.md, cut down. POSTED Dec 21 2026 on YouTube (youtube.com/shorts/lSNmrCE_2b0) and TikTok.
 Scene: animation/flat/knock1_scene.js (words knock1_words.json). Audio: animation/tools/knock_audio.py.
 
 Title: In This Town, You Knock Before You Go Home #shorts

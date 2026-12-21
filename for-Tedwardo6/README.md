@@ -18,3 +18,5 @@ No new videos are being made until the quality and story changes are ready.
 - Make changes on your own branch or fork and open a pull request.
 - Leave notes, ideas or questions in [NOTES.md](NOTES.md). The channel's Claude sessions read this folder before they work on a video.
 - This repo is public, so keep passwords, keys and personal details out of it.
+
+- Dec 21 2026: ten flat 2D cartoon stories (50-60 s) are finished and waiting for an OK to post. Scripts are in `stories/*/lines.json`; what we learned is at the end of `docs/LESSONS.md`.

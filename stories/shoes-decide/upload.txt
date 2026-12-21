@@ -1,0 +1,10 @@
+STORY: Your Shoes Decide Where You Go (Dec 21 2026), flat 2D cartoon, 58.8 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/shoes-decide_scene.js (words shoes-decide_words.json). Audio: animation/tools/toon_audio.py with stories/shoes-decide/sfx.json.
+
+Title: In This Town, Your Shoes Decide Where You Go #shorts
+Description: My grandpa's shoes came home without him, so I put them on. They didn't walk. They ran. Follow so you don't miss Part 2.
+#inthistown #animation #storytime
+Pinned comment: Would you put them on? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "In this town, your shoes decide where you go. And Lily's just brought her to the wrong house."

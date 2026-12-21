@@ -1,0 +1,19 @@
+[
+ {"say": "In this town, the crossing guard can stop anything.", "pause": 0.1},
+ {"say": "He holds up his sign, and it stops. Cars. Dogs. One time, a tornado. It said sorry.", "pause": 1.35},
+ {"say": "His name is Walt. He's been on the same corner for forty years. He never takes a day off, and he never, ever puts that sign down.", "pause": 0.25},
+ {"say": "Oh, and there's a giant stone foot floating over our town. We're pretty sure it's art.", "pause": 0.3},
+ {"say": "Yesterday, Walt had to sneeze. So he said, hold this, just for one second.", "pause": 0.3},
+ {"say": "And I ran.", "pause": 0.35},
+ {"say": "I stopped my homework. I stopped my brother, in the middle of a burp. I stopped the ice cream truck, and I had lunch.", "pause": 0.25},
+ {"say": "Then Lily said,", "pause": 0.25},
+ {"say": "Well, I should probably go home.", "pause": 0.15, "voice": "girl"},
+ {"say": "And I stopped the sun. That sunset lasted four hours.", "pause": 0.3},
+ {"say": "I was going to give it back. I swear.", "pause": 0.35},
+ {"say": "But then I saw Walt. He was running. I didn't know he could run.", "pause": 0.35},
+ {"say": "He yelled, who's holding the sign? Who is holding the sign?", "pause": 0.3},
+ {"say": "So I turned it over. And on the back, somebody wrote, do not lower. It's in the middle of a step.", "pause": 0.4},
+ {"say": "Then everything got dark. Like somebody turned off the sky.", "pause": 0.45},
+ {"say": "So I looked up.", "pause": 0.5},
+ {"say": "The art moved.", "pause": 0.6, "tail": 6.8}
+]

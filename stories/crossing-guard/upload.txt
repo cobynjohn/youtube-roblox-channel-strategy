@@ -1,0 +1,10 @@
+STORY: The Crossing Guard Can Stop Anything (Dec 21 2026), flat 2D cartoon, 50.6 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/crossing-guard_scene.js (words crossing-guard_words.json). Audio: animation/tools/toon_audio.py with stories/crossing-guard/sfx.json.
+
+Title: In This Town, The Crossing Guard Can Stop Anything #shorts
+Description: Walt never puts the sign down. Then he had to sneeze, and he handed it to me. Follow so you don't miss Part 2.
+#inthistown #animation #storytime
+Pinned comment: What would you stop first? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "In this town, one sign can stop anything. I put it down, and the giant finished its step."

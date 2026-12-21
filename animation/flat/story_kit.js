@@ -1,0 +1,32 @@
+// ##################################################################################################
+// #  STORY KIT (Dec 21 2026): short helpers so a whole 2D episode is a list of scenes.              #
+// #  Use with  // KIT: toon,town,props,story .  sc() = one scene (when, how the camera arrives,      #
+// #  camera path, light, drawing). episode() wires scenes, captions, shakes and the badge together.  #
+// ##################################################################################################
+const QUAKE = [], FX = [];   // QUAKE: times the camera shakes.  FX: comic words [text, x, y, rot, start, len, size, colour]
+const sc = (at, how, light, cams, draw) => [at, (t) => { setLight(light); applyCam(glide(t, cams.map((c, i) => i ? c : [at, ...c])), 26 * hit(t, QUAKE, .4), t); draw(t, t - at); setLight('day'); }, how];
+const huss = () => { const e = LE(0); WORDS.push(['Huss', e + .1], ['huss', e + .3], ['huss', e + .5]); WORDS.sort((a, b) => a[1] - b[1]); };
+let EP = null; const episode = (SC, badgeAt, y = 330) => { EP = { SC, badgeAt, y }; };
+window.draw = (t) => { T = t; ctx.setTransform(1, 0, 0, 1, 0, 0); runScenes(EP.SC, t); FX.forEach((f) => { if (t >= f[4] && t <= f[4] + (f[5] || .6)) { full(); pow(f[0], f[1], f[2], f[3], t, f[4], f[5] || .6, f[6] || 130, f[7]); } }); ctx.setTransform(1, 0, 0, 1, 0, 0); caps(t); if (EP.badgeAt) badge('FOLLOW FOR PART 2', EP.badgeAt, t, EP.y); };
+const at = (t, ...ts) => { let n = 0; for (const x of ts) if (t >= x) n++; return n; };                 // which beat are we in: 0, 1, 2...
+const pop = (t, t0, d = .22) => { const a = (t - t0) / d; return a <= 0 ? 0 : a >= 1 ? 1 : Math.max(.01, back(a)); };   // 0 -> 1 with a bounce
+const popIn = (t, t0, x, y, f, d) => { const k = pop(t, t0, d); if (!k) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k); f(); ctx.restore(); };
+const dress = (o, shirt, pants, print, printC, more) => ({ ...o, shirt, pants, print, printC, ...more });
+const tk = (t, i) => talking(t, i) ? 'talk' : 'smile', say = (t, a, b, rest = 'smile') => t > a && t < b && Math.floor(t * 10) % 2 === 0 ? 'talk' : rest;
+// arm poses
+const UP = [[150, 10], [150, 10]], HOLD = [[22, -92], [22, -92]], HIPS = [[48, -80], [48, -80]], CHEEKS = [[40, -165], [40, -165]], POINT = [[10, 5], [92, 4]], WAVE = (t) => [[12, 6], [140, 25 * Math.sin(t * 14)]], PUSH = [[14, 8], [70, 12]], SHRUG = [[40, 60], [40, 60]];
+const RUN = (t, sp = 13) => ({ run: t * sp, arms: [[50 * Math.sin(t * sp), 70], [-50 * Math.sin(t * sp), 70]] });
+const squats = (x, y, s, o, t, p = {}) => { const k = squatK(t); person(x, y, s, o, { squat: k, arms: [[lerp(20, 95, k), 10], [lerp(20, 95, k), 10]], eyes: k > .5 ? 'happy' : 'open', mouth: k > .5 ? 'o' : 'laugh', ...p }); };
+// a face that fills the frame. s 3 = head about 670 px wide, hy = height of the head's middle
+const bigFace = (o, p = {}, s = 3, hy = 800, x = 540) => person(x, hy + (o.adult ? 452 : 345) * s, s, o, { noShadow: 1, noLegs: 1, ...p });
+function rays(c1, c2, n = 18, sp = .15) { full(); ctx.fillStyle = c1; ctx.fillRect(0, 0, W, H); ctx.fillStyle = c2; for (let i = 0; i < n; i++) { const a = i / n * TAU + T * sp; ctx.beginPath(); ctx.moveTo(540, 860); ctx.lineTo(540 + 1700 * Math.cos(a), 860 + 1700 * Math.sin(a)); ctx.lineTo(540 + 1700 * Math.cos(a + Math.PI / n), 860 + 1700 * Math.sin(a + Math.PI / n)); ctx.fill(); } layer(1); }
+function rain(k = 1, n = 90) { full(); ctx.strokeStyle = 'rgba(190,225,255,.75)'; ctx.lineWidth = 6; ctx.lineCap = 'round'; for (let i = 0; i < n * k; i++) { const y = ((hash(i) + T * (1.6 + hash(i + 9))) % 1) * 2100 - 100, x = 1200 * hash(i + 77) - y * .08; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 10, y + 60); ctx.stroke(); } layer(1); }
+function snow(k = 1, n = 110) { full(); ctx.fillStyle = '#fff'; for (let i = 0; i < n * k; i++) { const y = ((hash(i) + T * (.16 + .2 * hash(i + 9))) % 1) * 2000 - 40, x = 1120 * hash(i + 77) + 40 * Math.sin(T * 1.6 + i); ctx.beginPath(); ctx.arc(x, y, 5 + 9 * hash(i + 5), 0, TAU); ctx.fill(); } layer(1); }
+// an empty pair of shoes. p.step = walking phase, p.wig = wiggle
+function shoes(x, y, s, c = '#8a5a3a', lace = '#fff', p = {}) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); shadow(0, 4, 100); for (const d of [-1, 1]) { const a = p.step === undefined ? 0 : Math.sin(p.step + (d > 0 ? Math.PI : 0)); ctx.save(); ctx.translate(d * 52 + 26 * a, -46 * Math.max(0, a)); ctx.rotate(-.2 * Math.max(0, a)); ctx.beginPath(); ctx.moveTo(-40, -78); ctx.lineTo(14, -78); ctx.quadraticCurveTo(20, -48, 52, -40); ctx.quadraticCurveTo(76, -30, 70, -6); ctx.lineTo(-40, -6); ctx.closePath(); fillStroke(TT(c)); rr(-44, -14, 118, 18, 8, TT('#fff'), 7); ell(-13, -78, 27, 9, '#1c1428', 7); ow(8); ctx.strokeStyle = TT(lace); for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(4 + i * 13, -66 + i * 9); ctx.lineTo(24 + i * 13, -72 + i * 11); ctx.stroke(); } ctx.beginPath(); ctx.arc(8, -84, 13, 0, TAU); ctx.moveTo(38, -84); ctx.arc(28, -84, 11, 0, TAU); ctx.stroke(); ctx.restore(); } ctx.restore(); }
+function notes(x, y, t, c = '#ffd23f') { for (let i = 0; i < 4; i++) { const k = (t * .7 + i / 4) % 1; ctx.save(); ctx.globalAlpha = 1 - k; ctx.translate(x + 60 * Math.sin(k * 7 + i * 2) + i * 24, y - 260 * k); ell(0, 0, 20, 15, c, 6, -.3); ow(9); ctx.beginPath(); ctx.moveTo(18, -4); ctx.lineTo(18, -70); ctx.lineTo(42, -56); ctx.stroke(); ctx.restore(); } }
+// blinking eyes in the dark
+function eyesDark(list, k = 1) { for (const [x, y, r, sq = 1] of list) { if (Math.sin(T * .9 + x) > .97) continue; ctx.fillStyle = `rgba(255,240,150,${k})`; for (const d of [-1, 1]) { ctx.beginPath(); ctx.ellipse(x + d * r * 1.4, y, r, r * sq, 0, 0, TAU); ctx.fill(); } ctx.fillStyle = `rgba(20,0,20,${k})`; for (const d of [-1, 1]) { ctx.beginPath(); ctx.arc(x + d * r * 1.4, y + r * .1, r * .42, 0, TAU); ctx.fill(); } } }
+function fade(k, c = '10,6,28') { full(); ctx.fillStyle = `rgba(${c},${k})`; ctx.fillRect(0, 0, W, H); layer(1); }
+// dark blurry thing close to the lens, frames the shot: 'l' | 'r' | 'b'
+function near(side, c = '#2a1c48') { layer(1.35); ctx.fillStyle = TT(c); ctx.beginPath(); if (side === 'b') { for (let i = -6; i < 20; i++) { ctx.moveTo(i * 120 + 110, 2020); ctx.arc(i * 120, 2020, 110 + 40 * hash(i), 0, TAU); } } else { const x = side === 'l' ? -190 : 1270; for (let i = 0; i < 7; i++) { ctx.moveTo(x + 150, i * 260 - 100); ctx.arc(x + 50 * hash(i), i * 260 - 100, 170, 0, TAU); } } ctx.fill(); layer(1); }

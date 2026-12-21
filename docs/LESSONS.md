@@ -171,3 +171,20 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Fixes from contact sheets: captions sit at y 1560 so they don't cover legs; words near the edge clip once the camera zooms past 1.4; the font must be loaded before frame 1 (now in `frames.js`).
 - `build.py` and `frames.js` no longer need `/tmp/anim`: the font is in `animation/flat/fonts/` and Playwright comes from NODE_PATH.
 - Results: not posted.
+
+### Ten 2D stories, 50-60 s each (Dec 21 2026), not posted yet
+- Seven town stories (returned-brother, school-leaves, feed-the-moon, shoes-decide, crossing-guard, call-yourself, baby-weather) and three that aren't (friend-quit, tomorrow-machine, five-forever). Each has a rule in the first line, the kid breaking it, a clue planted early that pays off, and an ending that opens a bigger problem.
+- New shared files: `animation/flat/town_kit.js` and `props_kit.js` (places, lights, props), `story_kit.js` (shots, camera moves, poses, close-up faces, weather; scenes start with `// KIT: toon,town,props,story`), and `animation/tools/toon_audio.py` (reads `stories/<k>/sfx.json`, so a new story needs no new sound script).
+- Render: about 1 to 1.5 minutes a video with 4 workers. Writing the scene is the slow part.
+- Bugs to watch for: check every word a scene or sfx.json points at really exists in the words file; a negative array index during a slide-in silently drops frames, so compare the frame count with length x 30; turning a character around mirrors text on signs; furniture needs its own floor height.
+- Not checked: nobody has listened to the mixes yet, only the levels were measured (about -14.5 LUFS).
+
+### Mr omi's tutorial, second and closer look (Dec 21 2026), youtu.be/OtbLL6OBNE4
+Whole video covered at every 8th frame, plus every single frame for about 3 minutes of it, mostly the short clips. Already used in the ten stories: strange first sentence, "You see" turn, slow push-ins, light that follows the story, big close-up faces.
+Seen in the closer look and NOT used yet, so try these next:
+- Travel through something instead of cutting: zoom into a character's eye until the pupil becomes the next scene; push through an oven window or gate; let a pole passing the camera hide the cut; let a dust cloud fill the frame and clear on a new place; a quick white flash.
+- One camera move joins two sizes: start tight on one person, crane up and back until a whole crowd shows. Or start on marching soldiers and sink to ankle height so they tower over you.
+- Look straight down into a hole or at people lying on the ground, then tilt back up. Our 2D shots are nearly all straight-on.
+- Things close to the lens (barrel, rope, railing) in front of the characters, which gives flat drawings depth.
+- Dissolves of about 5 frames between calm shots, hard cuts for jokes.
+- Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.

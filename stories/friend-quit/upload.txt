@@ -1,0 +1,10 @@
+STORY: My Imaginary Friend Quit (Dec 21 2026), flat 2D cartoon, 57.5 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/friend-quit_scene.js (words friend-quit_words.json). Audio: animation/tools/toon_audio.py with stories/friend-quit/sfx.json.
+
+Title: My Imaginary Friend Quit And Left A Note #shorts
+Description: 2,555 nights. Zero incidents. Good luck. I thought, what incidents? Follow so you don't miss Part 2.
+#animation #storytime #scarystory
+Pinned comment: Did you have an imaginary friend? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "My imaginary friend quit, and I said yes to the wrong one."

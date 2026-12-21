@@ -1,0 +1,18 @@
+[
+ {"say": "There's a vending machine behind my school, and it sells tomorrow.", "pause": 0.1},
+ {"say": "You put in a dollar, and you get one thing you're going to need the next day.", "pause": 0.3},
+ {"say": "First, I got a band aid. And the next day, I fell off my skateboard.", "pause": 0.25},
+ {"say": "Then I got an umbrella, and it rained. I got a spoon, and it was pudding day. I was basically a genius.", "pause": 0.25},
+ {"say": "There's a little number on the front. It said thirty. I figured that was the price of something.", "pause": 0.3},
+ {"say": "Then I got two movie tickets. And Lily sat down next to me and said,", "pause": 0.3},
+ {"say": "I have nothing to do tomorrow.", "pause": 0.2, "voice": "girl"},
+ {"say": "So I went back every single day. I got gum. I got an answer key. I got one sock. I still don't know about the sock.", "pause": 0.3},
+ {"say": "Then I got a tissue. Just one. That was the day we said goodbye to my hamster.", "pause": 0.35},
+ {"say": "And yesterday, I put in my dollar, and nothing came out. Just a receipt.", "pause": 0.4},
+ {"say": "It said, thank you for buying thirty tomorrows.", "pause": 0.4},
+ {"say": "You see, it was never selling me stuff. It was selling me my own days. And I'd been spending them.", "pause": 0.4},
+ {"say": "The number on the front said zero.", "pause": 0.5},
+ {"say": "Then Lily walked up behind me, holding a dollar. And the number changed.", "pause": 0.45},
+ {"say": "For her, it said one.", "pause": 0.5},
+ {"say": "I yelled, wait! But she just smiled, and she put it in.", "pause": 0.45, "tail": 4.8}
+]
