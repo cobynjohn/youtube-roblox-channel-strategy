@@ -72,3 +72,10 @@ Pattern: the winning hook is ONE visible, strange rule you can see in the first 
 - Original town characters with internet-personality energy: the hype streamer who yells at everything, the kid who aura-farms in slow motion, the guy everyone roasts in the comments, the tall athlete who keeps getting dunked on. Original names and looks only.
 - Episode seeds: "In this town, your aura points float above your head" / "In this town, if you get mogged you shrink an inch" / "In this town, the NPCs started larping as us".
 - Keep it light and not cringy: one or two slang words per video, said by a character, not the narrator stacking them.
+
+## Person's episode ideas (Dec 21 2026, ~2:20 AM Pacific; Studio episodes, ~1 min, mystery + big cliffhanger)
+Person wants a boy-has-a-crush-on-a-girl storyline in some episodes, real mystery, high cliffhangers. "It doesn't have to be exactly, but stuff like that."
+- "In this town, I almost get the girl." (perfect for the almost sound)
+- "In this town, everyone's born with a number above their head."
+- "In this town, when someone dies, they get one more day."
+- "In this town, you have to ask out your crush in front of the whole school."
