@@ -1,0 +1,15 @@
+SERIES: The Beach Closes At Sunset (new series, Dec 20 2026, beach town). Part 1 only; Part 2 only if views are good. No "Part 1" anywhere.
+Story: Claude's pick, Snowman template styling. The lifeguard closes the beach every sunset and nobody asks why. I sneak back at night
+for my phone: the ocean is gone and a giant eye in the seabed is looking at me. The lifeguard grabs my arm: "It only sees you when you
+move." Then my phone, inside my sandcastle, starts ringing.
+Scene: animation/beach1_scene.js (words animation/beach1_words.json). Voice: stories/beach-eye/lines.json (lifeguard uses the girl voice).
+Audio: animation/tools/beach_audio.py (default bed + soft claps, waves, whistle, phone ring, low hit).
+
+Title: In This Town, The Beach Closes At Sunset #shorts
+Description: Nobody ever asks why. Last night I went back for my phone, and the ocean was gone... Part 2 is coming. Follow so you don't miss it.
+#inthistown #animation #storytime #beach
+Pinned comment: Would you answer the phone? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 idea (only if Part 1 does well): frozen, he lets it ring; the lifeguard explains she's been standing still on that tower for years;
+the caller ID on the phone says "Mom"; the eye starts to rise out of the sand.

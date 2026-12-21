@@ -152,3 +152,9 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Object close-ups: the 3:00 alarm clock and the MAX name cone (roadmap prop kit).
 - Gotchas: WT('word') finds the FIRST match, so a word said twice ("outside") pulled a later shot to the wrong time and froze 8 s of the video on one camera; use WT(word, 2). A spread like {...POSES.run(), armL: undefined} crashes pose(); use a conditional spread. Trees placed on house lawns kept blocking street cameras. A prop held in a raised hand hid inside the truck wall; placing it in world space in front of the character was simpler.
 - 26.7 s voice, 820 frames, ~13 min render with 3 workers.
+
+### The Beach Closes At Sunset, Part 1 (Dec 20 2026), beach town, Snowman template styling
+- New setting kit: striped umbrellas, towels, palms, beach shacks with bulbs, boardwalk with string lights, lifeguard tower, snow cone stand, sandcastle, surfer, buoys; three looks in one video (day, sunset with a sun disc and a gradient sky, night).
+- Creature: a giant eye in the seabed (sclera dome, glowing iris, black slit pupil that narrows and snaps toward the ringing phone). Keep the pupil OUTSIDE the iris sphere or it disappears.
+- Gotchas: the eye aimed at a person at ground level put the iris under the sand; aim it up and forward. Umbrellas and palms blocked several cameras; check each shot's line of sight. A character's day pose after the opener must keep the same yaw, or the huss shot shows their back.
+- 25.9 s voice, ~795 frames, ~12 min render with 3 workers.
