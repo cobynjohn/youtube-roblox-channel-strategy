@@ -1,0 +1,20 @@
+# For Tedwardo6: start here
+
+Welcome! This folder has what you need to help with the Been Here Before? channel (@BeenHereBeforeYT). You have video quality; hooks and storylines are being worked on separately.
+
+| Open this | What it is |
+| --- | --- |
+| [QUALITY.md](QUALITY.md) | Your part: the current look, what's still weak, and which files control it |
+| [STORIES.md](STORIES.md) | Three new story scripts, not picked or made yet |
+| [Story playbook](../docs/STORY-PLAYBOOK.md) | What hit Shorts do, how they set up a Part 2, and our numbers |
+| [CLAUDE.md](../CLAUDE.md) | The channel's standing rules (style, voice, sound, framing) |
+| [LESSONS.md](../docs/LESSONS.md) | What each past video taught us |
+
+No new videos are being made until the quality and story changes are ready.
+
+## Working on it
+
+- The code stays in its usual folders because the build depends on those paths. This folder links to it.
+- Make changes on your own branch or fork and open a pull request.
+- Leave notes, ideas or questions in [NOTES.md](NOTES.md). The channel's Claude sessions read this folder before they work on a video.
+- This repo is public, so keep passwords, keys and personal details out of it.
