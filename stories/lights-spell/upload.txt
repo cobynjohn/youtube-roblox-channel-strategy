@@ -1,0 +1,13 @@
+SERIES: The Lights Spell A Name (Dec 21 2026). FIRST ROBLOX STUDIO EPISODE (real avatars, built and rendered in Studio on the Chromebook).
+Part 1 only; Part 2 only if views are good. No "Part 1" anywhere. 26.5 s.
+Story: every night the Christmas lights over the street spell a name, and that kid is gone by morning. Leo laughs it off, then only his
+red cap is left. The lights blink M... I... (Mia) but it's not her name: they spell YOU.
+Files: shots.json, lines.json; sound animation/tools/lights_audio.py; captions lib/caption_mux.py. Render: Studio, 636 frames ~18 min.
+
+Title: In This Town, The Christmas Lights Spell A Name #shorts
+Description: Whoever's name lights up is gone by morning. Last night it was Leo... Part 2 is coming. Follow so you don't miss it.
+#inthistown #roblox #storytime #christmas
+Pinned comment: Whose name would you want it to spell? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+TikTok caption: In this town, the Christmas lights spell out a name... and whoever it spells is gone by morning 😳 #inthistown #roblox #storytime #christmas
+Part 2 idea: the narrator runs; every house he passes spells YOU; Mia follows him; Leo's cap leads to the light board's power box.
