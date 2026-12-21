@@ -1,0 +1,12 @@
+[
+ {"say": "In this town, you knock three times before you go in your own house.", "pause": 0.1},
+ {"say": "If nothing knocks back, you go in. If something knocks back, you run.", "pause": 1.35},
+ {"say": "The Millers ran. Mom, Dad, and three kids. Now they live in their car.", "pause": 0.25},
+ {"say": "Yesterday, I was home sick, and I heard my mom on the porch.", "pause": 0.3},
+ {"say": "So, as a joke, I knocked back.", "pause": 1.7},
+ {"say": "She ran. I yelled, Mom! It's me!", "pause": 1.9},
+ {"say": "Don't listen, baby. It just sounds like him.", "voice": "girl", "pause": 0.3},
+ {"say": "By dinner, the whole town was boarding up my house.", "pause": 0.3},
+ {"say": "And in the dark, I remembered something.", "pause": 0.9},
+ {"say": "The Millers had four kids.", "pause": 0.35, "tail": 5.0}
+]

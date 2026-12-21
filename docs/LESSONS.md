@@ -163,3 +163,11 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - Person: ours felt "JV" next to the hits. Made the style lock crisp (no DOF/glow/grain, bevels x0.15, PCF shadows, sharpen .45) and added a minimum camera distance (11) after "too zoomed in". Same render cost (~1 s/frame).
 - Measured: our narration runs 240-270 wpm vs ~164 on a top channel; person still picked the current fast Adam voice (sample A).
 - Person's two sounds saved as the standard set (project music/): huss-huss-huss.mp3 and almost-almost.mp3, plus the mystery bed.
+
+### I Knocked Back, flat 2D cartoon speed test (Dec 21 2026)
+- Person: "Make me a 2D cartoon style video, see how fast we can make it." 28.6 s, 16 shots, about 6.5 minutes from request to finished mp4 (setup, script, voice, drawing, sound, render). Rendering was about 15 s: 0.045 s a frame, 3 workers.
+- Upgrade over the Dec 20 flat videos: `person()` in `animation/flat/knock1_scene.js` (any outfit, hair, adult or kid, running, worried brows, props in hand), plus `house()` with boards, `street()` day/dusk, `livingRoom()` with a dark mode, `pow()` comic words. Copy that file for the next 2D story.
+- Planted clue: the Millers' mailbox shows six people, but only five get in the car.
+- Fixes from contact sheets: captions sit at y 1560 so they don't cover legs; words near the edge clip once the camera zooms past 1.4; the font must be loaded before frame 1 (now in `frames.js`).
+- `build.py` and `frames.js` no longer need `/tmp/anim`: the font is in `animation/flat/fonts/` and Playwright comes from NODE_PATH.
+- Results: not posted.

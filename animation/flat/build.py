@@ -3,7 +3,7 @@
 import sys, json, shutil; from pathlib import Path
 here = Path(__file__).parent; scene, words, work, extra = sys.argv[1], sys.argv[2], Path(sys.argv[3]), float(sys.argv[4])
 spec = json.load(open(words)); spec['total'] = spec['dur'] + extra; work.mkdir(parents=True, exist_ok=True)
-fonts = Path('/tmp/anim/cas/kit/fonts')
+fonts = here / 'fonts'
 if fonts.exists(): shutil.copytree(fonts, work / 'fonts', dirs_exist_ok=True)
 head = """<!doctype html><html><head><meta charset=utf-8><style>
 @font-face{font-family:'Montserrat';font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2) format('woff2')}

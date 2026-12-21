@@ -1,0 +1,10 @@
+STORY: I Knocked Back (Dec 21 2026), flat 2D cartoon, 28.6 s. Script 1 from for-Tedwardo6/STORIES.md, cut down. NOT POSTED: made as a speed test.
+Scene: animation/flat/knock1_scene.js (words knock1_words.json). Audio: animation/tools/knock_audio.py.
+
+Title: In This Town, You Knock Before You Go Home #shorts
+Description: If something knocks back, you run. I was home sick and thought it would be funny... Follow so you don't miss Part 2.
+#inthistown #animation #storytime
+Pinned comment: Would you have opened the door? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "In this town, if something knocks from inside a house, they board it up. I'm what knocked."
