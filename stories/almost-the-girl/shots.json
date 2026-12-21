@@ -1,0 +1,257 @@
+{
+ "fps": 30,
+ "duration": 56.6,
+ "size": [
+  1080,
+  1920
+ ],
+ "look": "Cozy rainy winter-morning town, warm and decorated: wet streets with reflections, yellow school bus, string lights and paper snowflakes in the school hallway, red lockers, a cafeteria with a 'WINTER DANCE' banner and balloons. Warm interior light vs blue rain outside. Crisp, saturated, no bloom/blur. From 'grabbed my wrist' on, the cafeteria lights flicker and the room dims cooler.",
+ "cast": {
+  "Maya": "girl the narrator likes: purple puffer jacket, long dark hair with a star clip, little moons drawn on her hand",
+  "Narrator": "boy: orange hoodie, blue jeans, white sneakers, messy brown hair (shown from behind/over-shoulder and in bed)",
+  "NewKid": "boy at first in a plain gray hoodie with the hood up, face in shadow; at the end he wears the narrator's orange hoodie, jeans, sneakers and the same face",
+  "Mom": "woman in a robe at the stove",
+  "Dog": "small brown dog",
+  "kids": "6-10 students in different winter outfits"
+ },
+ "shots": [
+  {
+   "t": [
+    0.0,
+    1.53
+   ],
+   "desc": "OPENER (0-1.8 s): narrator doing frantic fast squats in the middle of a rainy decorated street, whole town behind"
+  },
+  {
+   "t": [
+    1.53,
+    3.06
+   ],
+   "desc": "Maya at her locker under string lights, turning with a smile"
+  },
+  {
+   "t": [
+    3.06,
+    4.27
+   ],
+   "desc": "Alarm clock 7:00 AM next to the narrator in bed, he sits up fast (huss plays)"
+  },
+  {
+   "t": [
+    4.27,
+    5.47
+   ],
+   "desc": "Rain on the bedroom window"
+  },
+  {
+   "t": [
+    5.47,
+    6.68
+   ],
+   "desc": "School bus pulling up in the rain"
+  },
+  {
+   "t": [
+    6.68,
+    8.71
+   ],
+   "desc": "Math class: Maya two seats ahead, doodling"
+  },
+  {
+   "t": [
+    8.71,
+    10.75
+   ],
+   "desc": "Close-up: little moons drawn on her hand"
+  },
+  {
+   "t": [
+    10.75,
+    12.68
+   ],
+   "desc": "Narrator waving 'hi' to Maya in the hallway"
+  },
+  {
+   "t": [
+    12.68,
+    14.6
+   ],
+   "desc": "Snap to narrator waking up in bed again, clock 7:00"
+  },
+  {
+   "t": [
+    14.6,
+    15.9
+   ],
+   "desc": "Narrator mouthing along with Maya as she talks, bored-confident"
+  },
+  {
+   "t": [
+    15.9,
+    17.2
+   ],
+   "desc": "Wall calendar with dozens of crossed-out days, all the same date"
+  },
+  {
+   "t": [
+    17.2,
+    18.46
+   ],
+   "desc": "Maya laughing at the lunch table"
+  },
+  {
+   "t": [
+    18.46,
+    19.72
+   ],
+   "desc": "Bed again, clock 7:00, narrator groaning into pillow"
+  },
+  {
+   "t": [
+    19.72,
+    21.76
+   ],
+   "desc": "Mom at the stove, smoke from burnt pancakes"
+  },
+  {
+   "t": [
+    21.76,
+    23.79
+   ],
+   "desc": "Dog tripping on the stairs"
+  },
+  {
+   "t": [
+    23.79,
+    26.13
+   ],
+   "desc": "Hallway wide, string lights"
+  },
+  {
+   "t": [
+    26.13,
+    28.47
+   ],
+   "desc": "The new kid in the gray hood standing still at the end of the hallway, staring, face in shadow"
+  },
+  {
+   "t": [
+    28.47,
+    29.9
+   ],
+   "desc": "Cafeteria wide, WINTER DANCE banner"
+  },
+  {
+   "t": [
+    29.9,
+    31.34
+   ],
+   "desc": "Narrator walking up to Maya's table, everyone watching"
+  },
+  {
+   "t": [
+    31.34,
+    32.77
+   ],
+   "desc": "Narrator holding out a paper snowflake, asking"
+  },
+  {
+   "t": [
+    32.77,
+    33.94
+   ],
+   "desc": "Maya smiling, opening her mouth to answer"
+  },
+  {
+   "t": [
+    33.94,
+    35.1
+   ],
+   "desc": "Freeze on her almost-yes (almost sound plays)"
+  },
+  {
+   "t": [
+    35.1,
+    37.43
+   ],
+   "desc": "Maya's hand grabbing the narrator's wrist hard, lights flicker"
+  },
+  {
+   "t": [
+    37.43,
+    39.76
+   ],
+   "desc": "Maya's face going serious"
+  },
+  {
+   "t": [
+    39.76,
+    41.55
+   ],
+   "desc": "Maya close-up, whispering"
+  },
+  {
+   "t": [
+    41.55,
+    43.51
+   ],
+   "desc": "Narrator shocked, stepping back"
+  },
+  {
+   "t": [
+    43.51,
+    45.04
+   ],
+   "desc": "Maya leaning in, scared"
+  },
+  {
+   "t": [
+    45.04,
+    46.56
+   ],
+   "desc": "Over Maya's shoulder: the new kid now much closer"
+  },
+  {
+   "t": [
+    46.56,
+    47.74
+   ],
+   "desc": "Narrator asking, confused"
+  },
+  {
+   "t": [
+    47.74,
+    48.92
+   ],
+   "desc": "Maya's eyes looking past the camera, over his shoulder"
+  },
+  {
+   "t": [
+    48.92,
+    50.43
+   ],
+   "desc": "The new kid steps into the light: he's wearing the orange hoodie"
+  },
+  {
+   "t": [
+    50.43,
+    51.93
+   ],
+   "desc": "Push-in: he has the narrator's exact face, smiling"
+  },
+  {
+   "t": [
+    51.93,
+    52.74
+   ],
+   "desc": "Maya, terrified, close-up"
+  },
+  {
+   "t": [
+    52.74,
+    56.6
+   ],
+   "desc": "Hold on the narrator's double standing right behind the narrator, smiling, lights dim, slow push-in. (Follow for Part 2 text added in post.)"
+  }
+ ]
+}

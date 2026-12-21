@@ -1,0 +1,19 @@
+[
+ {"say": "In this town, you have to ask out your crush in front of the whole school."},
+ {"say": "Once a year. On a microphone. In the gym.", "pause": 1.9},
+ {"say": "Nobody knows who made the rule. It's just painted on the gym wall, above the clock."},
+ {"say": "Last year, Marcus refused. He said it was dumb."},
+ {"say": "The next morning, his house didn't have any doors. Or windows. Just walls."},
+ {"say": "This year, my name got called first."},
+ {"say": "My crush is Zoe. She plays drums in the band, and she laughs like a car alarm."},
+ {"say": "I almost ran. I almost made it to the exit. Almost."},
+ {"say": "But the doors were already chained.", "pause": 4.4},
+ {"say": "So I took the mic, and in front of eight hundred kids, I asked her."},
+ {"say": "The whole gym went silent."},
+ {"say": "Yes.", "voice": "girl"},
+ {"say": "Then everybody stood up. All at once. And clapped. Exactly together. Nobody was smiling."},
+ {"say": "Zoe walked up and held my hand. It was ice cold."},
+ {"say": "Thank you. Now I get to leave.", "voice": "girl"},
+ {"say": "She walked out. The chains fell off the doors by themselves."},
+ {"say": "And when I looked up at the wall, the rule had my name on it.", "tail": 2.4}
+]

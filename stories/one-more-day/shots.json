@@ -1,0 +1,229 @@
+{
+ "fps": 30,
+ "duration": 47.8,
+ "size": [
+  1080,
+  1920
+ ],
+ "look": "Warm, golden small town in autumn (ClockTime 17 for the day scenes): orange and red trees, leaf piles, pumpkins on porches, a lake with a wooden dock, a diner with a neon sign, a cozy kitchen with yellow light. Crisp, saturated, no bloom/blur. Night scenes (from 'eleven fifty nine') are warm lamp-lit interiors with blue moonlight outside. People on their one more day have a faint soft glow outline.",
+ "cast": {
+  "Grandpa": "old man: flannel shirt, suspenders, fishing hat with lures, white mustache, faint glow outline",
+  "Narrator": "boy: red hoodie, jeans, sneakers, short black hair; at the end HE gets the faint glow and his hands turn see-through",
+  "Mom": "woman: green sweater, hair in a bun, red eyes",
+  "Family": "dad in a plaid shirt, little sister in pajamas",
+  "Mrs. Patel": "old woman in a sun hat with a watering can, faint glow",
+  "Mr. Reed": "old man in a cardigan at a checkers table in the park, faint glow"
+ },
+ "shots": [
+  {
+   "t": [
+    0.0,
+    1.16
+   ],
+   "desc": "OPENER (0-1.8 s): narrator doing windmill arms super fast in a pile of autumn leaves, decorated town behind"
+  },
+  {
+   "t": [
+    1.16,
+    2.32
+   ],
+   "desc": "Wide golden town street, leaves falling"
+  },
+  {
+   "t": [
+    2.32,
+    4.11
+   ],
+   "desc": "Town clock tower at midnight, push-in (huss plays)"
+  },
+  {
+   "t": [
+    4.11,
+    5.91
+   ],
+   "desc": "A glowing old man waving goodbye as he fades"
+  },
+  {
+   "t": [
+    5.91,
+    8.27
+   ],
+   "desc": "Mrs. Patel planting flowers, faint glow"
+  },
+  {
+   "t": [
+    8.27,
+    10.63
+   ],
+   "desc": "Mr. Reed slamming down a checkers piece, cheering"
+  },
+  {
+   "t": [
+    10.63,
+    11.5
+   ],
+   "desc": "Family calendar, Sunday circled"
+  },
+  {
+   "t": [
+    11.5,
+    12.37
+   ],
+   "desc": "Empty armchair with Grandpa's fishing hat"
+  },
+  {
+   "t": [
+    12.37,
+    14.32
+   ],
+   "desc": "Kitchen at 7 AM: Grandpa at the table eating cereal, grinning"
+  },
+  {
+   "t": [
+    14.32,
+    16.27
+   ],
+   "desc": "Narrator in the doorway, shocked then smiling"
+  },
+  {
+   "t": [
+    16.27,
+    17.66
+   ],
+   "desc": "Grandpa and narrator fishing on the dock"
+  },
+  {
+   "t": [
+    17.66,
+    19.05
+   ],
+   "desc": "Root beer floats at the diner"
+  },
+  {
+   "t": [
+    19.05,
+    20.45
+   ],
+   "desc": "Narrator behind the wheel of the old truck, Grandpa laughing, hand on the brake"
+  },
+  {
+   "t": [
+    20.45,
+    23.02
+   ],
+   "desc": "Living room clock 11:59"
+  },
+  {
+   "t": [
+    23.02,
+    25.59
+   ],
+   "desc": "Grandpa hugging the narrator tight"
+  },
+  {
+   "t": [
+    25.59,
+    27.11
+   ],
+   "desc": "Grandpa close-up, whispering, serious"
+  },
+  {
+   "t": [
+    27.11,
+    28.1
+   ],
+   "desc": "Clock hand hitting 12"
+  },
+  {
+   "t": [
+    28.1,
+    29.09
+   ],
+   "desc": "Narrator closing his eyes"
+  },
+  {
+   "t": [
+    29.09,
+    29.91
+   ],
+   "desc": "Narrator opening his eyes"
+  },
+  {
+   "t": [
+    29.91,
+    30.73
+   ],
+   "desc": "Grandpa still sitting there, glow gone, solid"
+  },
+  {
+   "t": [
+    30.73,
+    32.11
+   ],
+   "desc": "Family around the room, all staring at the narrator"
+  },
+  {
+   "t": [
+    32.11,
+    33.5
+   ],
+   "desc": "Little sister hiding behind Dad"
+  },
+  {
+   "t": [
+    33.5,
+    34.97
+   ],
+   "desc": "Mom's red eyes, tissues on the table"
+  },
+  {
+   "t": [
+    34.97,
+    36.45
+   ],
+   "desc": "Flashback flashes of Mom crying behind him during the day"
+  },
+  {
+   "t": [
+    36.45,
+    38.02
+   ],
+   "desc": "Mom kneeling in front of the narrator, close-up"
+  },
+  {
+   "t": [
+    38.02,
+    39.57
+   ],
+   "desc": "Mom close-up, tears"
+  },
+  {
+   "t": [
+    39.57,
+    40.56
+   ],
+   "desc": "Narrator looking down at his hands"
+  },
+  {
+   "t": [
+    40.56,
+    41.55
+   ],
+   "desc": "His hands turning see-through, faint glow on him now"
+  },
+  {
+   "t": [
+    41.55,
+    43.68
+   ],
+   "desc": "Grandpa smiling, leaning back in the armchair"
+  },
+  {
+   "t": [
+    43.68,
+    47.8
+   ],
+   "desc": "Hold on Grandpa in the armchair smiling while the narrator's glowing outline fades in the foreground, slow push-in. (Follow for Part 2 text added in post.)"
+  }
+ ]
+}

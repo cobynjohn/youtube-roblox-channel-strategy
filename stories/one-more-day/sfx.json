@@ -1,0 +1,5 @@
+{"opener_claps": true, "huss_after": "day", "almost_after": ["almost", 2],
+ "events": [["midnight", 1, 0, "church_bell", 1, 0.25, 2.5], ["garden", 1, 0, "birds", 1, 0.2, 2], ["checkers", 1, 0, "click", 1, 0.4, 0],
+  ["cereal", 1, 0, "crunch", 1, 0.4, 1], ["fishing", 1, 0, "splash", 2, 0.25, 1.5], ["tight", 1, 0, "heartbeat", 1, 0.3, 3],
+  ["yours", 1, 0, "sting", 1, 0.35, 0], ["midnight", 2, 0, "clock_tick", 1, 0.35, 2], ["there", 1, 0, "horror_hit", 2, 0.4, 0],
+  ["me", 3, 0, "riser", 1, 0.2, 0], ["did", 1, 0.05, "horror_hit", 1, 0.8, 0], ["fade", 1, 0, "magic", 1, 0.35, 0], ["stay", 1, 0.1, "vine_boom", 1, 0.45, 0]]}

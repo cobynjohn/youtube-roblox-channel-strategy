@@ -1,0 +1,22 @@
+{"fps": 24, "duration": 26.5, "size": [1080, 1920],
+ "look": "NIGHT town (ClockTime ~20.5), every house and the street strung with glowing colored Christmas lights, crisp (no bloom/blur/DOF), saturated warm lights vs deep blue night. Across the street hangs a NAME BOARD: a wide wire grid of bulbs that lights up letters. Shots 9-10 are early morning (ClockTime ~6.5, cold blue, lights off). Everyone moves smoothly (eased motion, idle sway, breathing, blinking if possible).",
+ "cast": {"Leo": "blue hair, black hoodie, red baseball cap (cap is the clue)", "Mia": "pink updo (girl)", "Ava": "pink hair, pizza sweater", "Zoe": "kitty ears", "narrator": "never shown (first person)"},
+ "shots": [
+  {"t": [0.0, 1.8],  "desc": "OPENER: Leo doing frantic fast squats (3.6/s, arms swinging) in the middle of the decorated night street, the whole lit street behind him, slight push-in. Weird and random."},
+  {"t": [1.8, 3.7],  "desc": "Low-ish angle up at the NAME BOARD across the street, bulbs dark with a faint glow, slow push-in. (huss sound plays)"},
+  {"t": [3.7, 5.4],  "desc": "Player camera from above: the 4 kids on the sidewalk looking up at the board, houses lit behind."},
+  {"t": [5.4, 6.9],  "desc": "The board: bulbs pop on one by one at 6.38 s spelling L-E-O in bright white-yellow bulbs."},
+  {"t": [6.9, 8.2],  "desc": "Leo laughing, pointing up at the board, other kids nervous behind him. Face visible."},
+  {"t": [8.2, 10.3], "desc": "Leo doing squats on the sidewalk to show he's not scared (slower, cocky), player camera 3/4 front."},
+  {"t": [10.3, 11.7],"desc": "MORNING: Leo's house, front door wide open, dark inside, lights off, cold blue light, slow push toward the door."},
+  {"t": [11.7, 13.0],"desc": "Close-up (camera.close allowed): Leo's red cap lying alone on the porch boards."},
+  {"t": [13.0, 14.3],"desc": "Mia (pink updo) facing camera, scared, arms out: 'Okay, who is doing this?' NIGHT again from here on."},
+  {"t": [14.3, 16.0],"desc": "The board flickering, random bulbs blinking on/off."},
+  {"t": [16.0, 17.6],"desc": "The board lights M (16.05 s) then I (16.16 s)."},
+  {"t": [17.6, 19.2],"desc": "Mia's face, hands on her cheeks, horrified, slow push-in. (the 'almost' sound plays)"},
+  {"t": [19.2, 20.2],"desc": "Back to the board: M I stays lit... then goes dark. Kids frozen looking up."},
+  {"t": [20.2, 21.3],"desc": "Mia confused/relieved, looking at the other kids."},
+  {"t": [21.3, 22.2],"desc": "The board, all dark, slow push-in, tension."},
+  {"t": [22.2, 24.0],"desc": "Bulbs slam on: Y (22.24) O (22.36) U (22.49), bright RED bulbs spelling YOU, fast push-in toward the camera."},
+  {"t": [24.0, 26.5],"desc": "Hold on YOU in red, kids slowly turning to look straight at the camera (the viewer). Gentle drift, no freeze. (I add 'Follow for Part 2' text in post.)"}
+ ]}

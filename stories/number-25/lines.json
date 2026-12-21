@@ -1,0 +1,13 @@
+[
+ {"say": "In this town, everyone has a number above their head."},
+ {"say": "It shows how many people are thinking about you. Right now.", "pause": 1.9},
+ {"say": "The mayor's is in the thousands. Ava's is always three hundred."},
+ {"say": "Mine has been zero my whole life."},
+ {"say": "Then today, Ava looked right at me. And my number changed."},
+ {"say": "One. Fifty. Four hundred."},
+ {"say": "Strangers started standing on our lawn. Just smiling."},
+ {"say": "And Ava's number dropped to zero."},
+ {"say": "It's not how many people think about you.", "voice": "girl"},
+ {"say": "It's how many are coming for you.", "voice": "girl"},
+ {"say": "Then someone knocked.", "tail": 2.2}
+]

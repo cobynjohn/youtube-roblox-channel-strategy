@@ -6,12 +6,12 @@
 // #  colour grade, light film grain and surface texture on big flat-coloured blocks.                 #
 // ##################################################################################################
 const STYLE = {
-  fov: 50,                 // kit default is 58. Camera dollies back so the subject keeps the same size.
+  fov: 65,                 // Dec 21: player-camera lens (Roblox uses 70; hits 55-70). Was 50.
   dof: { aperture: 0, start: .3, full: .9, front: 0 },   // background blur, focused on whatever the camera looks at
   rim: { color: '#ffe2c0', intensity: 1.4 },       // light from behind the subject, separates kids from the set
   exposure: 1.12, contrast: 1.18, saturation: 1.25, // filmic tone curve, then these
   shadowTint: [.93, .97, 1.08], highTint: [1.06, 1.0, .92], // cool shadows, warm highlights
-  vignette: .06, grain: 0, glow: 0, sharpen: .45, minDist: 11, bevel: .15,
+  vignette: .06, grain: 0, glow: 0, sharpen: .45, minDist: 11, minElev: 14, elev: 18, idle: 1, bevel: .15,
   detail: .28,             // strength of the surface texture on big untextured blocks (ground, walls, roofs)
 };
 // Daytime look for normal (non-scary) scenes; pass to setLook(). Night scenes keep the horror presets.
@@ -24,7 +24,7 @@ function lockStyle(stage) {
   const k = Math.tan(29 * D) / Math.tan(STYLE.fov / 2 * D), focusAt = new THREE.Vector3();
   camera.fov = STYLE.fov; camera.updateProjectionMatrix();
   const look = camera.lookAt.bind(camera);
-  camera.lookAt = (x, y, z) => { focusAt.set(x, y, z); camera.position.sub(focusAt).multiplyScalar(k); const dd = camera.position.length(); if (dd < STYLE.minDist && !camera.userData.close) camera.position.multiplyScalar(STYLE.minDist / Math.max(dd, .01)); camera.position.add(focusAt); look(x, y, z); };   // never closer than minDist (person: shots felt too zoomed in); set camera.userData.close = true for a deliberate close-up
+  camera.lookAt = (x, y, z) => { focusAt.set(x, y, z); camera.position.sub(focusAt).multiplyScalar(k); const dd = camera.position.length(); if (dd < STYLE.minDist && !camera.userData.close) camera.position.multiplyScalar(STYLE.minDist / Math.max(dd, .01)); if (!camera.userData.low) { const o = camera.position, d = o.length(), el = Math.asin(Math.max(-1, Math.min(1, o.y / Math.max(d, .01)))) / D; if (el < STYLE.minElev) { const h = Math.hypot(o.x, o.z) || 1, e = STYLE.elev * D; o.set(o.x / h * Math.cos(e) * d, Math.sin(e) * d, o.z / h * Math.cos(e) * d); } } camera.position.add(focusAt); look(x, y, z); };   // never closer than minDist (person: shots felt too zoomed in); set camera.userData.close = true for a deliberate close-up; player camera stays a little above heads looking down (camera.userData.low for a deliberate low angle)
   // ---- rim light, placed behind the subject every frame
   const rim = new THREE.DirectionalLight(STYLE.rim.color, STYLE.rim.intensity); scene.add(rim, rim.target);
   // ---- surface texture: soft noise + faint speckles, multiplied over big plain blocks
@@ -95,3 +95,18 @@ function lockStyle(stage) {
 
 // CRISP: sharp part edges like real Roblox
 const __block = block; block = function (w, h, d, o = {}) { return __block(w, h, d, { ...o, r: (o.r ?? .13) * STYLE.bevel }); };
+
+// MOVING HOLD (Dec 21 2026): nobody freezes dead. Every pose gets a tiny breathing/sway layer with its own phase per character
+// (research: "a moving hold, tiny drift, never a dead freeze"; extras never in sync). Pass { still: true } to switch it off for a pose.
+let __T = 0; window.addEventListener('hf-seek', (e) => { __T = e.detail.time; });
+const __pose = pose; let __kidN = 0;
+pose = function (K, p = {}) {
+  if (p.still || !STYLE.idle) return __pose(K, p);
+  if (K.__ph === undefined) K.__ph = (++__kidN) * 2.399;
+  const t = __T + K.__ph, a = STYLE.idle, q = { ...REST, ...p }, s1 = Math.sin(t * 1.3), s2 = Math.sin(t * .7 + 1), s3 = Math.sin(t * 1.9 + 2);
+  q.head = [q.head[0] + 2.5 * a * s1, q.head[1] + 6 * a * s2, q.head[2] + 2 * a * s3];
+  q.armL = [q.armL[0] + 4 * a * Math.sin(t * 1.1), q.armL[1], q.armL[2] + 2 * a * s3];
+  q.armR = [q.armR[0] + 4 * a * Math.sin(t * 1.1 + 1.7), q.armR[1], q.armR[2] + 2 * a * s1];
+  q.sq = q.sq * (1 + .012 * a * Math.sin(t * 2.4)); q.lean = q.lean + 1.2 * a * s2;
+  return __pose(K, q);
+};

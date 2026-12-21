@@ -1,0 +1,19 @@
+[
+ {"say": "In this town, everyone's born with a number above their head."},
+ {"say": "It shows how many people are thinking about you. Right now.", "pause": 1.9},
+ {"say": "The mayor's is always in the thousands. The new baby on Elm Street is at two. Mom and Dad."},
+ {"say": "Ava Brooks is usually around three hundred. Half of them are boys at my school. One of them is me."},
+ {"say": "Mine has been zero. My whole life. Zero."},
+ {"say": "Even on my birthday. Even when I broke my arm."},
+ {"say": "Then on Tuesday, in the middle of science, it changed to one."},
+ {"say": "I looked around the room. Ava was looking right at me."},
+ {"say": "Hey. Do you want to walk home together?", "voice": "girl"},
+ {"say": "By the time we got to her street, my number was at fifty."},
+ {"say": "By dinner, it was four hundred. Strangers were standing on our lawn. Just smiling."},
+ {"say": "And Ava's number was dropping. Two hundred. Ten. Zero."},
+ {"say": "You weren't supposed to look back at me.", "voice": "girl"},
+ {"say": "It's not how many people think about you. It's how many are coming for you.", "voice": "girl"},
+ {"say": "I looked up. My number was the exact population of the town."},
+ {"say": "Then every light on our street went off. Except the one above my head."},
+ {"say": "And someone knocked.", "tail": 2.4}
+]

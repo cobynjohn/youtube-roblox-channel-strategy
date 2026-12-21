@@ -209,3 +209,23 @@ Person (Dec 20, 11:37 PM Pacific): ours feels like 720p vs 4K, "a kid made it". 
 - **Motion.** Our characters stand still between beats; hits always have small movement.
 - Audio from other videos (the original huss clip, real songs): don't rip and repost (copyright claims, demonetization; the cloud can't reach YouTube/TikTok downloads anyway). Export a no-music version and add licensed sounds inside TikTok/YouTube.
 - Voice samples (Kokoro, ~145-170 wpm, new huss timing): project voice-samples/dec20/.
+
+## Round 10 (Dec 21 2026): motion, acting, monster scenes
+
+Source: laSenu/roblox-in-this-town (free, open-source Claude skill built from measured hit Shorts; it drives Roblox Studio over MCP, so it needs a Windows/Mac PC and can't run on a Chromebook or in cloud sessions, but its rules apply to our three.js pipeline). Plus the "Grin" monster Short and the zsr5I4TqynY huss tutorial.
+
+- **Voice speed is fine.** Hit narrators measure 3.5-4.7 words/s (210-280 wpm), pitch 170-213 Hz. Our voice A sits in that range; the 164 wpm figure in Round 9 came from one tutorial only.
+- **Player camera.** Hits look like a Roblox player camera: lens 55-70 (Roblox 70), camera 2-6 studs above head height looking down 15-30 degrees, 9-16 studs away, two or more people in 25-60% of shots, close-ups only 7-15%. Done: `style_lock.js` fov 65 and an elevation floor (below 14 degrees the camera is lifted to 18; `camera.userData.low = true` for a deliberate low angle).
+- **Moving hold.** Never a dead freeze; extras move out of sync. Done: `style_lock.js` wraps `pose()` with a small sway/breath per character with its own phase (`{ still: true }` turns it off for one pose).
+- **Characters doing things.** Extras should be busy (eating, phone, surfing, playing), not standing. Next scene upgrade.
+- **Comic stickers.** Speed lines, ZZZ, ???, "1 HOUR LATER": one at a time, 0.5-2 s, never over a face. Next upgrade.
+- **Monster scenes (Grin).** The creature is huge and simple with one striking feature; the kid's held reaction face (wide glossy eyes, tears) carries the fear, shown in a slow push-in.
+- **Faces.** Simple readable faces, each character with a default attitude face.
+- **Toy-world look.** Pastel self-made blocks read as a toy; hits use real-looking Roblox kits and textures. Longer-term asset upgrade.
+- **Mix.** -14 to -16 LUFS, music 8-12 dB under the voice.
+- Before/after (8 s): project `style-tuning/dec21-player-camera-moving-hold-8s.mp4`.
+
+### Round 10b (Dec 21 2026): sound effects and the "varsity" gap
+- Our sound effects were all synthesized (sine waves + noise in `animation/tools/*_audio.py`, `lib/sfx.py`), which is why the whistle didn't sound like a whistle. Now: 139 real CC0 recordings from Freesound in project `sfx/` (`lib/fetch_sfx.py` builds it, `lib/sfxlib.py` loads it; `credits.tsv` lists sources).
+- The hits are built in real Roblox Studio (real avatars, clothing, lighting, materials); the "Using Claude" tutorial (qGhhl_mp5Pk) has Claude Code build the whole place through the Roblox Studio MCP and screen-records it. That's the biggest remaining gap vs our three.js imitation. Roblox's 3D avatar API is blocked from cloud sessions.
+- Roblox Studio has no ChromeOS app. Options: Linux on the Chromebook + Vinegar (free, unofficial, Intel/AMD Chromebook, 8 GB RAM recommended); Chrome Remote Desktop to a PC/Mac; or a cloud Windows PC (~20-50 EUR/month). Source: space-node.net/blog/roblox-studio-chromebook-2026 (a seller of cloud PCs).

@@ -1,0 +1,35 @@
+[
+ {
+  "say": "In this town, the school bus makes one extra stop."
+ },
+ {
+  "say": "Stop number nine. There's no house there. Just a door in the grass.",
+  "pause": 1.9
+ },
+ {
+  "say": "Every Friday, the driver calls one name. That kid gets off."
+ },
+ {
+  "say": "They never get back on."
+ },
+ {
+  "say": "Last week it was Tyler. He waved at us from the door. Smiling."
+ },
+ {
+  "say": "Don't look at the door. Look at your shoes.",
+  "voice": "girl"
+ },
+ {
+  "say": "Today the bus stopped at nine. The driver opened his book."
+ },
+ {
+  "say": "He almost said my name. I saw his mouth start the M."
+ },
+ {
+  "say": "Then he smiled and turned the book around."
+ },
+ {
+  "say": "It wasn't a name. It was a picture of the bus. Empty.",
+  "tail": 2.2
+ }
+]

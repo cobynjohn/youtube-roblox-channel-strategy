@@ -1,0 +1,35 @@
+[
+ {
+  "say": "In this town, the claw machine at the arcade never loses."
+ },
+ {
+  "say": "You put in one coin, and you always win.",
+  "pause": 1.9
+ },
+ {
+  "say": "But every Friday, it picks a kid instead of a prize."
+ },
+ {
+  "say": "My best friend Marcus didn't believe it. He played anyway."
+ },
+ {
+  "say": "The claw went right past the toys and grabbed his hoodie."
+ },
+ {
+  "say": "Somebody help him!",
+  "voice": "girl"
+ },
+ {
+  "say": "Now there's a new prize in the glass. A little plush Marcus."
+ },
+ {
+  "say": "It still waves at me."
+ },
+ {
+  "say": "Today my little brother played. The claw almost grabbed a teddy bear."
+ },
+ {
+  "say": "Then it stopped. And turned. And pointed straight at me.",
+  "tail": 2.2
+ }
+]

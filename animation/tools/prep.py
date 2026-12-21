@@ -3,6 +3,6 @@ import sys, json; from pathlib import Path
 sys.path.insert(0, '/tmp/anim/cas/kit'); import anim
 scene, words, work, extra = sys.argv[1], sys.argv[2], Path(sys.argv[3]), float(sys.argv[4])
 spec = json.load(open(words)); dur = spec['dur'] + extra
-html = open('/tmp/anim/kit_head.html').read() + '\n' + open('/tmp/anim/style_lock.js').read() + '\n' + open('/tmp/anim/horror_common.js').read() + '\n' + (open('/tmp/anim/shadow_common.js').read() if 'shadow' in scene else '') + '\n' + open(scene).read()
+html = open('/tmp/anim/kit_head.html').read() + '\n' + open('/tmp/anim/style_lock.js').read() + '\n' + (open('/tmp/anim/roblox_look.js').read() if Path('/tmp/anim/roblox_look.js').exists() else '') + '\n' + open('/tmp/anim/horror_common.js').read() + '\n' + (open('/tmp/anim/shadow_common.js').read() if 'shadow' in scene else '') + '\n' + open(scene).read()
 tpl = Path('/tmp/anim/.tpl_' + Path(scene).stem + '.html'); tpl.write_text(html)
 anim.prepare(tpl, spec, dur, work, three=True); print('ok', work, dur)

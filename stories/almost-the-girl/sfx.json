@@ -1,0 +1,5 @@
+{"opener_claps": true, "huss_after": "over", "almost_after": ["almost", 2],
+ "events": [["alarm", 1, 0, "phone_ring", 1, 0.3, 1.5], ["rain", 1, 0, "rain", 1, 0.2, 2.5], ["bed", 1, 0, "whoosh", 1, 0.35, 0],
+  ["laugh", 1, 0, "crowd_laugh", 1, 0.2, 2], ["stair", 1, 0, "thud", 1, 0.4, 0], ["staring", 1, 0, "sting", 1, 0.35, 0],
+  ["everybody", 1, 0, "crowd_gasp", 1, 0.25, 2], ["hard", 1, 0, "horror_hit", 2, 0.4, 0], ["seven", 3, 0, "riser", 1, 0.2, 0],
+  ["day", 2, 0, "heartbeat", 1, 0.35, 3], ["face", 1, 0.1, "horror_hit", 1, 0.8, 0], ["around", 1, 0.1, "vine_boom", 1, 0.5, 0]]}

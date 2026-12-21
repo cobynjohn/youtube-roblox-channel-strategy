@@ -1,0 +1,36 @@
+[
+ {
+  "say": "In this town, when someone dies, they get one more day."
+ },
+ {
+  "say": "Then at midnight, they're gone for good.",
+  "pause": 1.9
+ },
+ {
+  "say": "Last Sunday, it was my grandpa's turn."
+ },
+ {
+  "say": "We spent the whole day together. He almost let me drive his truck."
+ },
+ {
+  "say": "At midnight, he hugged me and whispered.",
+  "pause": 4.4
+ },
+ {
+  "say": "Don't let them give you yours."
+ },
+ {
+  "say": "But when the clock stopped, Grandpa was still there."
+ },
+ {
+  "say": "And my whole family was staring at me."
+ },
+ {
+  "say": "Honey. He came back for you.",
+  "voice": "girl"
+ },
+ {
+  "say": "I looked down. My hands were fading.",
+  "tail": 2.2
+ }
+]

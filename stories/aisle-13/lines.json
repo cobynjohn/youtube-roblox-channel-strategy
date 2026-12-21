@@ -1,0 +1,35 @@
+[
+ {
+  "say": "In this town, the grocery store has an extra aisle after midnight."
+ },
+ {
+  "say": "Aisle thirteen.",
+  "pause": 1.9
+ },
+ {
+  "say": "Everything in it is free. Candy, chips, every video game you want."
+ },
+ {
+  "say": "But the guy stocking the shelves has arms that are way too long."
+ },
+ {
+  "say": "My sister grabbed one soda. Just one."
+ },
+ {
+  "say": "Put it back. He's watching.",
+  "voice": "girl"
+ },
+ {
+  "say": "I almost laughed. Then every light in the store went out."
+ },
+ {
+  "say": "When they came back on, my sister was gone."
+ },
+ {
+  "say": "And on the shelf, between the cereal boxes, there was a new box."
+ },
+ {
+  "say": "It had my face on it.",
+  "tail": 2.2
+ }
+]

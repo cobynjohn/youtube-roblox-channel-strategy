@@ -1,0 +1,31 @@
+{
+ "look": "Cozy rainy winter-morning town, warm and decorated: wet streets with reflections, yellow school bus, string lights and paper snowflakes in the school hallway, red lockers, a cafeteria with a 'WINTER DANCE' banner and balloons. Warm interior light vs blue rain outside. Crisp, saturated, no bloom/blur. From 'grabbed my wrist' on, the cafeteria lights flicker and the room dims cooler.",
+ "cast": {
+  "Maya": "girl the narrator likes: purple puffer jacket, long dark hair with a star clip, little moons drawn on her hand",
+  "Narrator": "boy: orange hoodie, blue jeans, white sneakers, messy brown hair (shown from behind/over-shoulder and in bed)",
+  "NewKid": "boy at first in a plain gray hoodie with the hood up, face in shadow; at the end he wears the narrator's orange hoodie, jeans, sneakers and the same face",
+  "Mom": "woman in a robe at the stove",
+  "Dog": "small brown dog",
+  "kids": "6-10 students in different winter outfits"
+ },
+ "lines": [
+  ["OPENER (0-1.8 s): narrator doing frantic fast squats in the middle of a rainy decorated street, whole town behind", "Maya at her locker under string lights, turning with a smile"],
+  ["Alarm clock 7:00 AM next to the narrator in bed, he sits up fast (huss plays)", "Rain on the bedroom window", "School bus pulling up in the rain"],
+  ["Math class: Maya two seats ahead, doodling", "Close-up: little moons drawn on her hand"],
+  ["Narrator waving 'hi' to Maya in the hallway", "Snap to narrator waking up in bed again, clock 7:00"],
+  ["Narrator mouthing along with Maya as she talks, bored-confident", "Wall calendar with dozens of crossed-out days, all the same date"],
+  ["Maya laughing at the lunch table", "Bed again, clock 7:00, narrator groaning into pillow"],
+  ["Mom at the stove, smoke from burnt pancakes", "Dog tripping on the stairs"],
+  ["Hallway wide, string lights", "The new kid in the gray hood standing still at the end of the hallway, staring, face in shadow"],
+  ["Cafeteria wide, WINTER DANCE banner", "Narrator walking up to Maya's table, everyone watching", "Narrator holding out a paper snowflake, asking"],
+  ["Maya smiling, opening her mouth to answer", "Freeze on her almost-yes (almost sound plays)"],
+  ["Maya's hand grabbing the narrator's wrist hard, lights flicker", "Maya's face going serious"],
+  ["Maya close-up, whispering"],
+  ["Narrator shocked, stepping back"],
+  ["Maya leaning in, scared", "Over Maya's shoulder: the new kid now much closer"],
+  ["Narrator asking, confused", "Maya's eyes looking past the camera, over his shoulder"],
+  ["The new kid steps into the light: he's wearing the orange hoodie", "Push-in: he has the narrator's exact face, smiling"],
+  ["Maya, terrified, close-up"]
+ ],
+ "end": "Hold on the narrator's double standing right behind the narrator, smiling, lights dim, slow push-in. (Follow for Part 2 text added in post.)"
+}

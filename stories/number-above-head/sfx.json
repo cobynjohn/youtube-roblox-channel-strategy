@@ -1,0 +1,5 @@
+{"opener_claps": true, "huss_after": "head",
+ "events": [["thousands", 1, 0, "crowd_cheer", 1, 0.2, 2], ["baby", 1, 0, "kid_laugh", 1, 0.2, 1.5], ["zero", 2, 0, "sting", 1, 0.3, 0],
+  ["arm", 1, 0, "thud", 1, 0.35, 0], ["one", 2, 0, "ding", 1, 0.45, 0], ["me", 2, 0, "heartbeat", 1, 0.3, 2.5],
+  ["fifty", 1, 0, "steps_grass", 1, 0.25, 2], ["smiling", 1, 0, "horror_hit", 2, 0.35, 0], ["zero", 3, 0, "riser", 1, 0.25, 0],
+  ["town", 2, 0, "horror_hit", 1, 0.5, 0], ["off", 1, 0, "click", 1, 0.5, 0], ["knocked", 1, 0.05, "knock", 1, 0.9, 2]]}

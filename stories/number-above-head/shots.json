@@ -1,0 +1,250 @@
+{
+ "fps": 30,
+ "duration": 47.6,
+ "size": [
+  1080,
+  1920
+ ],
+ "look": "Bright, warm suburban town in late afternoon (ClockTime 16), richly decorated: colorful houses with porches, flower boxes, bunting, a school with a science lab (beakers, posters), a town square with a mayor's podium. Every character has a glowing white number floating above their head (BillboardGui, bold font, black outline). Crisp, saturated, no bloom/blur. From 'strangers on our lawn' on it turns to dusk, then night when the lights go off.",
+ "cast": {
+  "Ava": "girl the narrator likes: yellow cardigan, white sneakers, curly auburn hair with a headband; number ~300, later drops to 0",
+  "Narrator": "boy: green striped shirt, cargo shorts, cap; number 0, later climbs to 1, 50, 400, then the town population (e.g. 2,417)",
+  "Mayor": "man in a suit with a sash, number 4,812",
+  "Baby": "baby in a stroller with parents, number 2",
+  "Strangers": "8-12 townspeople in different outfits standing still on the lawn, smiling",
+  "kids": "classmates in different outfits"
+ },
+ "shots": [
+  {
+   "t": [
+    0.0,
+    1.23
+   ],
+   "desc": "OPENER (0-1.8 s): narrator spinning in circles super fast in the town square, numbers glowing over everyone"
+  },
+  {
+   "t": [
+    1.23,
+    2.46
+   ],
+   "desc": "Wide town street, numbers floating over every head"
+  },
+  {
+   "t": [
+    2.46,
+    4.35
+   ],
+   "desc": "Close-up of a glowing number above a head, slow push-in (huss plays)"
+  },
+  {
+   "t": [
+    4.35,
+    6.25
+   ],
+   "desc": "Townspeople walking, numbers changing slightly"
+  },
+  {
+   "t": [
+    6.25,
+    8.29
+   ],
+   "desc": "Mayor at his podium, huge number 4,812"
+  },
+  {
+   "t": [
+    8.29,
+    10.33
+   ],
+   "desc": "Baby in a stroller, number 2, parents smiling down"
+  },
+  {
+   "t": [
+    10.33,
+    11.71
+   ],
+   "desc": "Ava walking down the school hallway, number 300"
+  },
+  {
+   "t": [
+    11.71,
+    13.09
+   ],
+   "desc": "Boys turning to look at her as she passes"
+  },
+  {
+   "t": [
+    13.09,
+    14.47
+   ],
+   "desc": "Narrator watching her from his locker"
+  },
+  {
+   "t": [
+    14.47,
+    15.47
+   ],
+   "desc": "Narrator alone on a bench, big glowing 0 above him"
+  },
+  {
+   "t": [
+    15.47,
+    16.46
+   ],
+   "desc": "Close-up of the 0"
+  },
+  {
+   "t": [
+    16.46,
+    17.58
+   ],
+   "desc": "Birthday cake with candles, number still 0"
+  },
+  {
+   "t": [
+    17.58,
+    18.69
+   ],
+   "desc": "Narrator with an arm cast, number 0"
+  },
+  {
+   "t": [
+    18.69,
+    19.88
+   ],
+   "desc": "Science class, beakers bubbling"
+  },
+  {
+   "t": [
+    19.88,
+    21.06
+   ],
+   "desc": "His number flips from 0 to 1, he notices"
+  },
+  {
+   "t": [
+    21.06,
+    22.18
+   ],
+   "desc": "Narrator looking around the class"
+  },
+  {
+   "t": [
+    22.18,
+    23.3
+   ],
+   "desc": "Ava turned in her seat, looking right at him, smiling"
+  },
+  {
+   "t": [
+    23.3,
+    24.81
+   ],
+   "desc": "Ava at the school gate, asking"
+  },
+  {
+   "t": [
+    24.81,
+    25.94
+   ],
+   "desc": "Walking together down a pretty street"
+  },
+  {
+   "t": [
+    25.94,
+    27.08
+   ],
+   "desc": "His number at 50"
+  },
+  {
+   "t": [
+    27.08,
+    28.71
+   ],
+   "desc": "Dinner table, number at 400"
+  },
+  {
+   "t": [
+    28.71,
+    30.34
+   ],
+   "desc": "Through the window: strangers standing on the lawn, perfectly still, smiling"
+  },
+  {
+   "t": [
+    30.34,
+    31.59
+   ],
+   "desc": "Ava's number counting down 200 to 10"
+  },
+  {
+   "t": [
+    31.59,
+    32.83
+   ],
+   "desc": "Ava's number at 0, her face pale"
+  },
+  {
+   "t": [
+    32.83,
+    34.15
+   ],
+   "desc": "Ava on the porch, serious close-up"
+  },
+  {
+   "t": [
+    34.15,
+    35.57
+   ],
+   "desc": "Ava stepping back into the dark"
+  },
+  {
+   "t": [
+    35.57,
+    37.0
+   ],
+   "desc": "Strangers on the lawn all turning their heads at once"
+  },
+  {
+   "t": [
+    37.0,
+    38.36
+   ],
+   "desc": "Narrator looking up at his own number"
+  },
+  {
+   "t": [
+    38.36,
+    39.72
+   ],
+   "desc": "Number shows 2,417, glowing bright"
+  },
+  {
+   "t": [
+    39.72,
+    41.15
+   ],
+   "desc": "Street lights going out one by one"
+  },
+  {
+   "t": [
+    41.15,
+    42.57
+   ],
+   "desc": "Only the narrator's number glowing in the dark"
+  },
+  {
+   "t": [
+    42.57,
+    43.47
+   ],
+   "desc": "The front door, a slow knock rattles it"
+  },
+  {
+   "t": [
+    43.47,
+    47.6
+   ],
+   "desc": "Hold on the dark front door from inside, the glowing number reflected on the wall, slow push-in. (Follow for Part 2 text added in post.)"
+  }
+ ]
+}

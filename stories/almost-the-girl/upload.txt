@@ -1,0 +1,13 @@
+SERIES: Almost Get The Girl (Dec 21 2026). Roblox Studio episode, person's idea ("In this town, I almost get the girl"). ~56.6 s.
+Story: every time the narrator almost gets Maya, the day resets to 7 AM. On day 47 he asks her to the winter dance in front of everyone;
+she almost says yes, then grabs his wrist: she remembers, SHE is resetting the day, because every time he almost gets her, "he" gets him.
+"He" is the new kid in the hallway, who turns out to wear the narrator's hoodie and face. Ends: "Don't turn around."
+Files: lines.json, sfx.json (animation/tools/episode_audio.py), shotplan.json -> shots.json (lib/make_shots.py); captions lib/caption_mux.py.
+
+Title: In This Town, I Almost Get The Girl #shorts
+Description: Every time I almost get her, the day starts over. Day 47, I finally asked... and she remembers everything. Part 2 is coming. Follow so you don't miss it.
+#inthistown #roblox #storytime #crush
+Pinned comment: Would you turn around? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+TikTok caption: In this town, every time I almost get the girl, the day starts over... day 47 she finally remembered 😳 #inthistown #roblox #storytime #crush
+Part 2 idea: he doesn't turn around; Maya pulls him out the cafeteria door into a frozen 7 AM street where every clock is stopped; the double follows, one step closer each reset.
