@@ -11,6 +11,6 @@ head = """<!doctype html><html><head><meta charset=utf-8><style>
 *{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#fff}</style></head>
 <body><canvas id=c width=1080 height=1920></canvas><script>"""
 src = open(scene).read(); first = src.split('\n')[0]
-kit = open(here / (first.split('KIT:')[1].strip() + '_kit.js')).read() + '\n' if 'KIT:' in first else ''
+kit = ''.join(open(here / (k.strip() + '_kit.js')).read() + '\n' for k in first.split('KIT:')[1].split(',')) if 'KIT:' in first else ''
 html = head + 'const SPEC = ' + json.dumps(spec) + ';\n' + open(here / 'flat_common.js').read() + '\n' + kit + open(scene).read() + '\n</script></body></html>'
 (work / 'index.html').write_text(html); print('ok', work, spec['total'])
