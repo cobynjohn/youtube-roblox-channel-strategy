@@ -224,3 +224,8 @@ Source: laSenu/roblox-in-this-town (free, open-source Claude skill built from me
 - **Toy-world look.** Pastel self-made blocks read as a toy; hits use real-looking Roblox kits and textures. Longer-term asset upgrade.
 - **Mix.** -14 to -16 LUFS, music 8-12 dB under the voice.
 - Before/after (8 s): project `style-tuning/dec21-player-camera-moving-hold-8s.mp4`.
+
+### Round 10b (Dec 21 2026): sound effects and the "varsity" gap
+- Our sound effects were all synthesized (sine waves + noise in `animation/tools/*_audio.py`, `lib/sfx.py`), which is why the whistle didn't sound like a whistle. Now: 139 real CC0 recordings from Freesound in project `sfx/` (`lib/fetch_sfx.py` builds it, `lib/sfxlib.py` loads it; `credits.tsv` lists sources).
+- The hits are built in real Roblox Studio (real avatars, clothing, lighting, materials); the "Using Claude" tutorial (qGhhl_mp5Pk) has Claude Code build the whole place through the Roblox Studio MCP and screen-records it. That's the biggest remaining gap vs our three.js imitation. Roblox's 3D avatar API is blocked from cloud sessions.
+- Roblox Studio has no ChromeOS app. Options: Linux on the Chromebook + Vinegar (free, unofficial, Intel/AMD Chromebook, 8 GB RAM recommended); Chrome Remote Desktop to a PC/Mac; or a cloud Windows PC (~20-50 EUR/month). Source: space-node.net/blog/roblox-studio-chromebook-2026 (a seller of cloud PCs).
