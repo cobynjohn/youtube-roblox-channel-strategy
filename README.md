@@ -1,6 +1,8 @@
 # youtube-roblox-channel-strategy
 Toolkit for a faceless YouTube Shorts / TikTok channel of short, narrated spooky stories with blocky 3D characters (generic blocky style, no Roblox assets or branding).
 
+**Tedwardo6: start in [for-Tedwardo6](for-Tedwardo6/README.md).**
+
 ## How a video is made
 
 1. **Script:** `stories/<name>/lines.json`, one narration line per shot, with optional sound-effect cues.

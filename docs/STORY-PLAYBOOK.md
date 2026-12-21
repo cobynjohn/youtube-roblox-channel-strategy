@@ -1,6 +1,7 @@
 # Story and hook playbook (Dec 21 2026)
 
-Read this before writing any script. Full write-up with three ready scripts: https://claude.ai/artifact/TeAjnCfZooDKfxRR5mYcPp
+Read this before writing any script. Three draft scripts: `for-Tedwardo6/STORIES.md`.
+The standing opener stays (squats with "In this town" over them, then huss): put the rule's picture behind the squats.
 Based on 10 current "In this town" Shorts followed through their captions and stills (7 hits from 531K to 17M, two mid-size Part 2s, one flop at 1K), plus our own Studio numbers. Small sample: treat these as strong hints and check them against each new upload.
 
 ## Our numbers (Studio, Dec 21, ~12:40 PM Pacific)
