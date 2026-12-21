@@ -1,0 +1,18 @@
+[
+ {"say": "In this town, if you're late for school, the school leaves without you.", "pause": 0.1},
+ {"say": "Eight o'clock sharp, it stands up and walks away.", "pause": 1.35},
+ {"say": "Marcus missed it by one second. That was in October. He's still chasing it. Hi, Marcus.", "pause": 0.25},
+ {"say": "The bus doesn't stop. It just speeds up, and you jump.", "pause": 0.25},
+ {"say": "The teachers painted the back windows black. They say it helps us focus.", "pause": 0.25},
+ {"say": "My cousin Dean went up to the high school last year, and nobody's seen him since. Mom says that's just high school.", "pause": 0.3},
+ {"say": "My sister Nell is always late, so every morning I drag her there by her backpack.", "pause": 0.3},
+ {"say": "But today we had a fight. So I left her in bed.", "pause": 0.3},
+ {"say": "Then my shoelace snapped. The doors shut in my face, the school stood up, and I grabbed the doormat.", "pause": 0.35},
+ {"say": "So I'm the first kid who ever saw where it goes. It doesn't go anywhere. It runs.", "pause": 0.35},
+ {"say": "Through the corn. Over the bridge. And the principal was up on the roof, looking behind us. So I looked too.", "pause": 0.3},
+ {"say": "Something was coming over the hill. It was bigger than us, and it had more legs.", "pause": 0.5},
+ {"say": "And over its front doors, it said, high school.", "pause": 0.4},
+ {"say": "Our school was never leaving kids behind. It was getting us out.", "pause": 0.45},
+ {"say": "Then the big one stopped. It sniffed. And it turned around, back toward town.", "pause": 0.45},
+ {"say": "Nell's alarm goes off at eight fifteen.", "pause": 0.6, "tail": 5.2}
+]

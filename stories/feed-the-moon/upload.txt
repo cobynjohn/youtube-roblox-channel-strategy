@@ -1,0 +1,10 @@
+STORY: Somebody Has To Feed The Moon (Dec 21 2026), flat 2D cartoon, 54.2 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/feed-the-moon_scene.js (words feed-the-moon_words.json). Audio: animation/tools/toon_audio.py with stories/feed-the-moon/sfx.json.
+
+Title: In This Town, Somebody Has To Feed The Moon #shorts
+Description: One sandwich, every night, don't ask. I ate it. The next night the moon was bigger. Follow so you don't miss Part 2.
+#inthistown #animation #storytime
+Pinned comment: Would you have eaten the sandwich? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "In this town, somebody has to feed the moon. Last night I didn't, and now something is eating the stars."

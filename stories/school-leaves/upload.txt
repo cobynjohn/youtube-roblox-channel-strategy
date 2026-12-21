@@ -1,0 +1,10 @@
+STORY: The School Leaves Without You (Dec 21 2026), flat 2D cartoon, 54.3 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/school-leaves_scene.js (words school-leaves_words.json). Audio: animation/tools/toon_audio.py with stories/school-leaves/sfx.json.
+
+Title: In This Town, The School Leaves Without You #shorts
+Description: Eight o'clock sharp, the school stands up and walks away. I grabbed the doormat and found out what it runs from. Follow so you don't miss Part 2.
+#inthistown #animation #storytime
+Pinned comment: Has your school ever run away? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "In this town, if you're late, the school leaves without you. And my sister is late every day."

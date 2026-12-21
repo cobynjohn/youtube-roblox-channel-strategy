@@ -1,0 +1,20 @@
+[
+ {"say": "In this town, when you turn twelve, the phone rings. And it's you.", "pause": 0.1},
+ {"say": "It's you, from the future. You get one minute, and you give yourself one tip.", "pause": 1.35},
+ {"say": "Tess told herself to buy a goat. Nobody knows why. She loves that goat.", "pause": 0.25},
+ {"say": "Marcus told himself, never eat the blue one. He asked, the blue what? And he hung up.", "pause": 0.25},
+ {"say": "Oh, and every call ends the same way. Come to the old well on Friday.", "pause": 0.3},
+ {"say": "On Saturday, I had a soccer game. I screamed so hard, I lost my voice. All week, I couldn't say one word.", "pause": 0.3},
+ {"say": "Then I turned twelve. And my phone didn't ring.", "pause": 0.35},
+ {"say": "People got really nice to me. Mom gave me two cakes. A man I don't know measured how tall I am.", "pause": 0.35},
+ {"say": "So I sat by the phone, all night, by myself. And at eleven fifty nine, it rang.", "pause": 0.35},
+ {"say": "It was an old man. He was whispering.", "pause": 0.9},
+ {"say": "It's me. I'm you. I'm sorry I'm late. I had to hide.", "pause": 0.35, "voice": "bm_george", "speed": 0.86},
+ {"say": "Those other calls aren't from us. Nobody in this town grows up. It's the thing in the well.", "pause": 0.3, "voice": "bm_george", "speed": 0.86},
+ {"say": "It can copy any voice it hears. But you lost yours. So it couldn't call you.", "pause": 0.3, "voice": "bm_george", "speed": 0.86},
+ {"say": "Then he said, so whatever you do, don't talk.", "pause": 0.4},
+ {"say": "And I was so happy my voice was back, I said, okay.", "pause": 0.45},
+ {"say": "The line went quiet.", "pause": 0.6},
+ {"say": "And then the phone in the kitchen rang. I picked it up. And it said,", "pause": 0.7},
+ {"say": "Okay.", "pause": 0.5, "tail": 4.6}
+]

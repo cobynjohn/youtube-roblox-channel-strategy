@@ -1,0 +1,10 @@
+STORY: The Weather Is Whatever My Baby Sister Feels (Dec 21 2026), flat 2D cartoon, 50.2 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/baby-weather_scene.js (words baby-weather_words.json). Audio: animation/tools/toon_audio.py with stories/baby-weather/sfx.json.
+
+Title: In This Town, My Baby Sister Controls The Weather #shorts
+Description: Scared means snow, and I had a math test on Friday. So I told her about the Long Man. Follow so you don't miss Part 2.
+#inthistown #animation #storytime
+Pinned comment: Snow day or math test? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "In this town, whatever my baby sister feels comes true. I scared her, and now he's at the window."

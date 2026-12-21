@@ -43,6 +43,8 @@ The person wants the quality upgrades done before starting the new town series (
 - [ ] Thumbnail/cover frame designed on purpose for each video.
 - [ ] Captions with a pop-in animation and a coloured emphasis word.
 - [x] New animation styles (Dec 20): hand-drawn stick figures and flat pastel cartoon, both 2D canvas in `animation/flat/` (0.03 s a frame vs 0.8 s for 3D).
+- [x] 2D story kit (Dec 21): shared places, props, camera moves and sound list for 50-60 s flat cartoons (`animation/flat/story_kit.js`, `animation/tools/toon_audio.py`).
+- [ ] 2D travel-through transitions (Dec 21): eye zoom, through a window, pole or dust wipe, straight-down shots, close foreground objects. See the tutorial notes in LESSONS.md.
 - [ ] Transition effects on scary cuts (glitch, black flash, zoom punch).
 
 ## Done

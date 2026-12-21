@@ -16,7 +16,7 @@ const talking = (t, i) => t > LS(i) && t < LE(i) && Math.floor(t * 10) % 2 === 0
 // shots: [{ t0, cam: [[t, cx, cy, zoom, rotDeg], ...] }]
 function shotAt(shots, t) { let s = shots[0], i = 0; shots.forEach((q, k) => { if (t >= q.t0) { s = q; i = k; } }); return { ...s, i }; }
 function camFrom(keys, t) { if (keys.length === 1) return keys[0].slice(1); let i = 0; while (i < keys.length - 2 && t > keys[i + 1][0]) i++; const a = keys[i], b = keys[i + 1], k = smooth(a[0], b[0], t); return a.slice(1).map((v, j) => lerp(v, b[j + 1], k)); }
-function applyCam(c, shake = 0, t = 0) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(540 + shake * Math.sin(t * 61), 960 + shake * Math.sin(t * 47)); ctx.rotate((c[3] || 0) * D); ctx.scale(c[2], c[2]); ctx.translate(-c[0], -c[1]); }
+let applyCam = function (c, shake = 0, t = 0) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(540 + shake * Math.sin(t * 61), 960 + shake * Math.sin(t * 47)); ctx.rotate((c[3] || 0) * D); ctx.scale(c[2], c[2]); ctx.translate(-c[0], -c[1]); };
 // frantic squats opener (person's rule): k = 0 standing .. 1 deep squat, one clap per squat bottom at (n + .5) / rate
 const squatK = (t, rate = 3.6) => (1 - Math.cos(t * rate * TAU)) / 2;
 // ---------- captions: 1-2 word chunks, yellow with a dark outline, pop in (same look as the 3D videos)

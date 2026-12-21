@@ -1,0 +1,10 @@
+STORY: My Brother Has Been Five For Nine Years (Dec 21 2026), flat 2D cartoon, 58.2 s. NOT POSTED: waiting for the person's OK.
+Scene: animation/flat/five-forever_scene.js (words five-forever_words.json). Audio: animation/tools/toon_audio.py with stories/five-forever/sfx.json.
+
+Title: My Brother Has Been Five For Nine Years #shorts
+Description: Same cake, same five candles, every March. This year I blew them out first. Follow so you don't miss Part 2.
+#animation #storytime #family
+Pinned comment: Would you blow out the last candle? 👇
+AI question (altered or synthetic content): No (person's rule, Dec 20).
+
+Part 2 opens with: "Somebody in my family has to stay five. This year it's my turn."
