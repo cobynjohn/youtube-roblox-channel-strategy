@@ -1,0 +1,47 @@
+[
+ {
+  "say": "In this town, your pumpkin grows a face on Halloween. It's whoever is out to get you."
+ },
+ {
+  "say": "My teacher's grew her dentist. The mayor's grew the other mayor.",
+  "pause": 1.9
+ },
+ {
+  "say": "Mine grew Mr. Grubbs, from across the street."
+ },
+ {
+  "say": "That made sense. Every night he stands on his porch with a flashlight and yells, get inside!"
+ },
+ {
+  "say": "So I showed everybody. By nine o'clock, they put him on a bus."
+ },
+ {
+  "say": "He didn't even argue. He just gave me his flashlight."
+ },
+ {
+  "say": "That night, nobody yelled."
+ },
+ {
+  "say": "And something really tall stepped over my house."
+ },
+ {
+  "say": "I pointed the flashlight at it. It backed up."
+ },
+ {
+  "say": "The pumpkins were never showing who's out to get you. They show who's been keeping that thing away."
+ },
+ {
+  "say": "Then my pumpkin cracked. Mr. Grubbs was gone. A new face was growing, with two little pigtails."
+ },
+ {
+  "say": "It was my sister, Bea. She's four."
+ },
+ {
+  "say": "The front door was wide open. And way out in the dark, I heard her."
+ },
+ {
+  "say": "Get inside!",
+  "voice": "girl",
+  "tail": 2.2
+ }
+]
