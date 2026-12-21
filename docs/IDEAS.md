@@ -66,3 +66,9 @@ Pattern: the winning hook is ONE visible, strange rule you can see in the first 
 
 ## Pitch: our twist (proposed Dec 19, not yet approved)
 "In this town, the number above your door shows how many people are inside. Ours says 3. It's just me and my mom." Horror twist on the #3 hit, and it ties back to our Doorbell series (same channel feel). First frame: the number above our door ticking from 2 to 3 at midnight while the kid stands outside. Over 1 minute, 2-3 parts.
+
+## Trend spice (person, Dec 21 2026): every once in a while, not every video
+- Slang/trends to drop in naturally: mogging, aura farming, chopped, larp, -maxxing (looksmaxxing, sleepmaxxing), "he's cooked", NPC, glazing. Check what's current before each use; slang ages fast.
+- Original town characters with internet-personality energy: the hype streamer who yells at everything, the kid who aura-farms in slow motion, the guy everyone roasts in the comments, the tall athlete who keeps getting dunked on. Original names and looks only.
+- Episode seeds: "In this town, your aura points float above your head" / "In this town, if you get mogged you shrink an inch" / "In this town, the NPCs started larping as us".
+- Keep it light and not cringy: one or two slang words per video, said by a character, not the narrator stacking them.
