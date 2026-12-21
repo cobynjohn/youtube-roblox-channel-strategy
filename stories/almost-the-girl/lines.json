@@ -1,0 +1,19 @@
+[
+ {"say": "In this town, every time I almost get the girl, the whole day starts over."},
+ {"say": "Same alarm. Same rain. Same song on the bus.", "pause": 1.9},
+ {"say": "Her name is Maya. She sits two seats in front of me in math, and she draws little moons on her hand."},
+ {"say": "The first time, I only got as far as hi. Then I woke up in bed. Seven a.m. Again."},
+ {"say": "By the tenth time, I knew every word she'd say before she said it."},
+ {"say": "The thirtieth time, I made her laugh. Then, seven a.m."},
+ {"say": "Nobody else remembers. Mom burns the same pancakes. My dog trips on the same stair."},
+ {"say": "But today, something was different. A new kid was standing in the hallway, staring at me. He was never there before."},
+ {"say": "At lunch, I finally did it. I walked up to Maya, in front of everybody, and asked her to the winter dance."},
+ {"say": "She smiled. She opened her mouth to say yes. Almost."},
+ {"say": "Then she grabbed my wrist. Hard.", "pause": 4.4},
+ {"say": "Forty seven. You've never gotten this far.", "voice": "girl"},
+ {"say": "She remembers. She remembers every single day."},
+ {"say": "I'm the one restarting it. Every time you almost get me, he gets you.", "voice": "girl"},
+ {"say": "Who? I asked. She looked over my shoulder. At the new kid."},
+ {"say": "Except he wasn't a kid anymore. He had my hoodie. My shoes. My face."},
+ {"say": "Don't turn around.", "voice": "girl", "tail": 2.2}
+]
