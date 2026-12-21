@@ -136,23 +136,24 @@ const stopKids = [27, 28].map((sd) => person(ST, sd));
 const driver = person(ST, 50, { shirt: '#ffffff', hat: ['cap', '#ff4f8b', '#ffffff'], skin: '#ffd9b8', pack: false, glasses: undefined, face: { brow: '#1e1410' }, print: ['stripes', '#ffffff', '#ff8fb5', 1] });
 const nameCone = cone(ST, 'MAX'); nameCone.rotation.y = 90 * D;
 
+driver.noCollide = true;   // stands inside the truck on purpose
 const caps = refCaptions(WORDS);
 const SHOTS = [
-  { t0: 0, opener: true, cam: [[0, 17, 6.4, 11, 5, 3.2, 1], [2.2, 16, 6.2, 10, 5, 3.2, 1]] },
-  { t0: 2.2, close: true, cam: [[2.2, 13.4, 4.8, 1.4, 6.6, 4.0, 1.2], [4.4, 12.6, 4.7, 1.3, 6.6, 4.0, 1.2]] },
-  { t0: 4.4, close: true, cam: [[4.4, 11.8, 4.6, 3.2, 6.6, 4.2, 2.4], [6.4, 11.2, 4.6, 3.0, 6.6, 4.2, 2.4]] },
-  { t0: 6.4, cam: [[6.4, 14.5, 6.2, 4.2, 6.4, 3.6, 7.5], [8.2, 13.8, 6.0, 5.2, 6.4, 3.6, 7.5]] },
-  { t0: 8.2, close: true, cam: [[8.2, 11.6, 5.0, -1.6, 6.6, 4.2, 0], [10.5, 10.6, 4.8, -1.3, 6.6, 4.2, 0]] },
+  { t0: 0, opener: true, cam: [[0, 13.4, 7.4, 2.2, 6.4, 3.2, 10], [2.2, 13.0, 7.2, 2.8, 6.4, 3.2, 10]] },
+  { t0: 2.2, close: true, cam: [[2.2, 14.6, 4.9, 4.6, 6.6, 4.0, 8.3], [4.4, 14.0, 4.8, 5.0, 6.6, 4.0, 8.3]] },
+  { t0: 4.4, close: true, cam: [[4.4, 13.2, 4.6, 7.2, 6.6, 4.2, 10.2], [6.4, 12.6, 4.6, 7.6, 6.6, 4.2, 10.2]] },
+  { t0: 6.4, cam: [[6.4, 14.5, 6.8, 23, 6.4, 3.6, 19], [8.2, 14.0, 6.6, 22.4, 6.4, 3.6, 19]] },
+  { t0: 8.2, close: true, cam: [[8.2, 13.2, 4.8, 5.2, 6.6, 4.2, 6], [10.5, 12.0, 4.6, 5.4, 6.6, 4.2, 6]] },
 ];
 function update(t) {
-  if (t < 2.2) pose(me, { ...OPENERS.franticSquats(t), x: 7.4, z: -1.5, yaw: 90 });
-  else pose(me, { ...POSES.stand(t), x: 6.6, z: 0, yaw: t < 8.2 ? 70 : 90, face: t > 8.2 ? 'scared' : talk(t, 2.4, 3.4, 'smile', 'happy'), armR: t > 8.2 ? [-10, 30, 20] : [70, 0, 50], armL: t > 8.2 ? [-10, 30, 20] : [4, 6, 8] });
+  if (t < 2.2) pose(me, { ...OPENERS.franticSquats(t), x: 6.8, z: 5.6, yaw: 90 });
+  else pose(me, { ...POSES.stand(t), x: 6.6, z: 6, yaw: t < 8.2 ? 70 : 90, face: t > 8.2 ? 'scared' : talk(t, 2.4, 3.4, 'smile', 'happy'), armR: t > 8.2 ? [-10, 30, 20] : [70, 0, 50], armL: t > 8.2 ? [-10, 30, 20] : [4, 6, 8] });
   myCone.visible = t > 2.2 && t < 8.2;
-  pose(mia, { ...POSES.stand(t, 1), x: 6.6, z: 2.4, yaw: t < 4.4 ? 115 : 90, face: talk(t, 3.4, 6.2, 'smile', 'happy'), armR: [70, 0, 50] }); miaCone.visible = true;
-  line.forEach((k, i) => pose(k, { ...POSES.stand(t, i), x: 6.4 + (i % 2) * .5, z: 5 + i * 2.1, yaw: 90 + (i % 3 - 1) * 15, face: ['happy', 'smile', 'grin', 'worry', 'smile'][i] }));
+  pose(mia, { ...POSES.stand(t, 1), x: 6.6, z: 10.2, yaw: t < 4.4 ? 115 : 90, face: talk(t, 3.4, 6.2, 'smile', 'happy'), armR: [70, 0, 50] }); miaCone.visible = true;
+  line.forEach((k, i) => pose(k, { ...POSES.stand(t, i), x: 6.4 + (i % 2) * .6, z: 14.6 + i * 4.3, yaw: 90 + (i % 3 - 1) * 15, face: ['happy', 'smile', 'grin', 'worry', 'smile'][i] }));
   pose(driver, { ...POSES.stand(t), x: 3.9, y: -.5, z: -1.2, yaw: 90, face: 'smile' });
-  stopKids.forEach((k, i) => pose(k, { ...POSES.stand(t, i + 2), x: 7, z: -6 - i * 2.2, yaw: 100, face: i ? 'sideeye' : 'grin' }));
-  pose(miaMom, { ...POSES.stand(t), x: 8.4, z: -10.5, yaw: 60, face: 'smile' });
+  stopKids.forEach((k, i) => pose(k, { ...POSES.stand(t, i + 2), x: 7, z: .4 - i * 4.4, yaw: 100, face: i ? 'sideeye' : 'grin' }));
+  pose(miaMom, { ...POSES.stand(t), x: 8.6, z: -8, yaw: 60, face: 'smile' });
 }
 function renderAt(t) {
   const shot = shotAt(SHOTS, t);

@@ -58,9 +58,12 @@ if (ROBLOX_LOOK) {
   };
   const kitMakeKid = makeKid;
   makeKid = function (s) {
-    const K = kitMakeKid(s);
+    const K = kitMakeKid(s); (window.__kids = window.__kids || []).push(K);
     K.head.scale.setScalar(RBX.head); K.head.position.y = .63 * RBX.head;          // keep the chin on the neck
     K.root.traverse((m) => { if (m.isMesh && m.material && m.material.isMeshStandardMaterial && m.material !== K.faceMat) { m.material.roughness = Math.max(m.material.roughness, RBX.rough); m.material.metalness = 0; } });
     return K;
   };
 }
+
+// Hook for tools/collide.js (the glitch check): characters and the scene, readable from outside the module.
+window.__rbx = { THREE, get scene() { return scene; }, get camera() { return camera; } };
