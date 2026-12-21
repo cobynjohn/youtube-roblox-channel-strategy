@@ -1,0 +1,33 @@
+[
+ {
+  "say": "In this town, the Christmas lights spell out a name every night."
+ },
+ {
+  "say": "Whoever's name shows up is gone by morning.",
+  "pause": 1.9
+ },
+ {
+  "say": "Last night, the lights spelled Leo."
+ },
+ {
+  "say": "Leo said it was a prank. He did squats on the sidewalk to prove he wasn't scared."
+ },
+ {
+  "say": "This morning, his house was empty. Just his red cap on the porch."
+ },
+ {
+  "say": "Okay, who is doing this?",
+  "voice": "girl"
+ },
+ {
+  "say": "Then the lights started blinking again. M. I."
+ },
+ {
+  "say": "But it wasn't Mia's name.",
+  "pause": 5.3
+ },
+ {
+  "say": "The lights spelled Y. O. U.",
+  "tail": 2.2
+ }
+]
