@@ -1,0 +1,235 @@
+{
+ "fps": 30,
+ "duration": 46.6,
+ "size": [
+  1080,
+  1920
+ ],
+ "look": "Bright, colorful school (daytime, ClockTime 13): a big gym decorated for 'ASK DAY' with streamers, balloons, a banner, bleachers packed with students in different outfits, a microphone stand at center court; the rule painted in big letters on the gym wall above the clock (generic wording, no real brands). Quiet suburban street for Marcus's house. Crisp, saturated, no bloom/blur. From 'everybody stood up' on, the gym lights cool slightly and shadows deepen.",
+ "cast": {
+  "Zoe": "girl the narrator likes: band jacket, drumsticks in her back pocket, short pink hair, freckles",
+  "Narrator": "boy: blue varsity-style jacket (no logos), khakis, high-top sneakers, curly hair",
+  "Marcus": "boy: black hoodie, beanie, arms crossed",
+  "Principal": "woman in a blazer at the mic calling names",
+  "Students": "about 30-60 students in the bleachers, all different outfits"
+ },
+ "shots": [
+  {
+   "t": [
+    0.0,
+    1.31
+   ],
+   "desc": "OPENER (0-1.8 s): narrator doing jitter jumps super fast at center court, packed decorated gym behind"
+  },
+  {
+   "t": [
+    1.31,
+    2.62
+   ],
+   "desc": "The ASK DAY banner and the painted rule on the wall"
+  },
+  {
+   "t": [
+    2.62,
+    4.13
+   ],
+   "desc": "Microphone stand at center court, slow push-in (huss plays)"
+  },
+  {
+   "t": [
+    4.13,
+    5.64
+   ],
+   "desc": "Packed bleachers wide shot"
+  },
+  {
+   "t": [
+    5.64,
+    7.32
+   ],
+   "desc": "The painted rule on the gym wall above the clock"
+  },
+  {
+   "t": [
+    7.32,
+    9.01
+   ],
+   "desc": "Students glancing at it nervously"
+  },
+  {
+   "t": [
+    9.01,
+    10.09
+   ],
+   "desc": "Last year: Marcus at the mic, arms crossed, shaking his head"
+  },
+  {
+   "t": [
+    10.09,
+    11.18
+   ],
+   "desc": "Kids gasping in the bleachers"
+  },
+  {
+   "t": [
+    11.18,
+    12.77
+   ],
+   "desc": "Marcus's house next morning: smooth walls, no doors, no windows"
+  },
+  {
+   "t": [
+    12.77,
+    14.37
+   ],
+   "desc": "Close-up of the blank wall where the front door was"
+  },
+  {
+   "t": [
+    14.37,
+    15.1
+   ],
+   "desc": "Principal at the mic reading a card"
+  },
+  {
+   "t": [
+    15.1,
+    15.82
+   ],
+   "desc": "Spotlight swinging onto the narrator in the bleachers"
+  },
+  {
+   "t": [
+    15.82,
+    17.55
+   ],
+   "desc": "Zoe drumming in the band corner, laughing big"
+  },
+  {
+   "t": [
+    17.55,
+    19.28
+   ],
+   "desc": "Narrator staring at her, blushing"
+  },
+  {
+   "t": [
+    19.28,
+    20.44
+   ],
+   "desc": "Narrator running for the exit"
+  },
+  {
+   "t": [
+    20.44,
+    21.6
+   ],
+   "desc": "Narrator almost reaching the doors, hand out"
+  },
+  {
+   "t": [
+    21.6,
+    26.1
+   ],
+   "desc": "Gym doors wrapped in chains, padlock swinging"
+  },
+  {
+   "t": [
+    26.1,
+    27.41
+   ],
+   "desc": "Narrator at the mic, 800 kids watching"
+  },
+  {
+   "t": [
+    27.41,
+    28.72
+   ],
+   "desc": "Narrator pointing at Zoe"
+  },
+  {
+   "t": [
+    28.72,
+    29.98
+   ],
+   "desc": "Whole gym silent, nobody moves"
+  },
+  {
+   "t": [
+    29.98,
+    30.43
+   ],
+   "desc": "Zoe close-up, answering"
+  },
+  {
+   "t": [
+    30.43,
+    32.24
+   ],
+   "desc": "Every student standing up at the same instant"
+  },
+  {
+   "t": [
+    32.24,
+    34.05
+   ],
+   "desc": "Everyone clapping in perfect sync, blank faces"
+  },
+  {
+   "t": [
+    34.05,
+    35.23
+   ],
+   "desc": "Zoe walking down to center court"
+  },
+  {
+   "t": [
+    35.23,
+    36.41
+   ],
+   "desc": "Zoe holding the narrator's hand, frost on his fingers"
+  },
+  {
+   "t": [
+    36.41,
+    37.71
+   ],
+   "desc": "Zoe close-up, relieved, whispering"
+  },
+  {
+   "t": [
+    37.71,
+    38.92
+   ],
+   "desc": "Zoe walking out"
+  },
+  {
+   "t": [
+    38.92,
+    40.14
+   ],
+   "desc": "Chains sliding off the doors on their own"
+  },
+  {
+   "t": [
+    40.14,
+    41.3
+   ],
+   "desc": "Narrator looking up at the wall"
+  },
+  {
+   "t": [
+    41.3,
+    42.45
+   ],
+   "desc": "The painted rule now ends with the narrator's name, push-in"
+  },
+  {
+   "t": [
+    42.45,
+    46.6
+   ],
+   "desc": "Hold on the narrator alone at center court while every student in the bleachers stares at him without blinking, slow push-in. (Follow for Part 2 text added in post.)"
+  }
+ ]
+}

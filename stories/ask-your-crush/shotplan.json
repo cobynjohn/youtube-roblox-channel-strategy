@@ -1,0 +1,30 @@
+{
+ "look": "Bright, colorful school (daytime, ClockTime 13): a big gym decorated for 'ASK DAY' with streamers, balloons, a banner, bleachers packed with students in different outfits, a microphone stand at center court; the rule painted in big letters on the gym wall above the clock (generic wording, no real brands). Quiet suburban street for Marcus's house. Crisp, saturated, no bloom/blur. From 'everybody stood up' on, the gym lights cool slightly and shadows deepen.",
+ "cast": {
+  "Zoe": "girl the narrator likes: band jacket, drumsticks in her back pocket, short pink hair, freckles",
+  "Narrator": "boy: blue varsity-style jacket (no logos), khakis, high-top sneakers, curly hair",
+  "Marcus": "boy: black hoodie, beanie, arms crossed",
+  "Principal": "woman in a blazer at the mic calling names",
+  "Students": "about 30-60 students in the bleachers, all different outfits"
+ },
+ "lines": [
+  ["OPENER (0-1.8 s): narrator doing jitter jumps super fast at center court, packed decorated gym behind", "The ASK DAY banner and the painted rule on the wall"],
+  ["Microphone stand at center court, slow push-in (huss plays)", "Packed bleachers wide shot"],
+  ["The painted rule on the gym wall above the clock", "Students glancing at it nervously"],
+  ["Last year: Marcus at the mic, arms crossed, shaking his head", "Kids gasping in the bleachers"],
+  ["Marcus's house next morning: smooth walls, no doors, no windows", "Close-up of the blank wall where the front door was"],
+  ["Principal at the mic reading a card", "Spotlight swinging onto the narrator in the bleachers"],
+  ["Zoe drumming in the band corner, laughing big", "Narrator staring at her, blushing"],
+  ["Narrator running for the exit", "Narrator almost reaching the doors, hand out"],
+  ["Gym doors wrapped in chains, padlock swinging"],
+  ["Narrator at the mic, 800 kids watching", "Narrator pointing at Zoe"],
+  ["Whole gym silent, nobody moves"],
+  ["Zoe close-up, answering"],
+  ["Every student standing up at the same instant", "Everyone clapping in perfect sync, blank faces"],
+  ["Zoe walking down to center court", "Zoe holding the narrator's hand, frost on his fingers"],
+  ["Zoe close-up, relieved, whispering"],
+  ["Zoe walking out", "Chains sliding off the doors on their own"],
+  ["Narrator looking up at the wall", "The painted rule now ends with the narrator's name, push-in"]
+ ],
+ "end": "Hold on the narrator alone at center court while every student in the bleachers stares at him without blinking, slow push-in. (Follow for Part 2 text added in post.)"
+}
