@@ -12,6 +12,7 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | [My Balloon Pulled Me Out The Window](../stories/balloon-pulls/story.md) | Family mystery | a small boy in a too-big party suit | A choice between two moms (tense, human) |
 | [Your Backpack Weighs As Much As Your Worries](../stories/worry-backpack/story.md) | Outdoor trip, kindness | a hiker kid and Theo, the class clown | Something hatches (weird) |
 | [My Pumpkin Grew My Neighbor's Face](../stories/pumpkin-face/story.md) | Spooky chase | a kid in a homemade costume and Bea, four, in pigtails | The tiny sister is the brave one |
+| [Don't Wake Up The New Kid](../stories/dont-wake-him/lines.json) | Comedy that turns into a giant dream | A kid in striped pyjamas asleep on the school bus, and Brock, whose seat it is | The bus drives into a mouth: he's dreaming again, and not about ducks |
 
 ## 2D, about a minute
 
@@ -46,7 +47,6 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | One Hour ([lines](../stories/one-hour/lines.json)) | Time runs differently, sad | A sister who grows old, and her brother in a washing machine rocket | "I was only gone an hour." then a clip Cobyn finds |
 | Walkie Talkie ([lines](../stories/walkie-talkie/lines.json)) | Two kids in different seasons, sad | A boy in a snowy village, and a girl on the same bridge in summer | "Wait! What's your name?" then a clip Cobyn finds |
 | The Rock Had Toes ([lines](../stories/rock-with-toes/lines.json)) | Funny, then huge | A GIRL with black braids and her dog Pickle, at summer camp | "And the rock lifted its foot." then our cut of the free film Spring |
-| Don't Wake Up The New Kid ([lines](../stories/dont-wake-him/lines.json)) | Comedy that turns tense | A kid in striped pyjamas asleep on the school bus, and Brock, whose seat it is | "You woke me up." then a clip Cobyn finds |
 
 Films we're allowed to use for the next ones: [FREE-FILMS.md](../docs/FREE-FILMS.md).
 

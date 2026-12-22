@@ -6,5 +6,10 @@
  {"say": "You're in my seat.", "pause": 0.55, "voice": "am_onyx", "speed": 0.9},
  {"say": "He snored.", "pause": 0.75},
  {"say": "You're finished.", "pause": 0.3, "voice": "am_onyx", "speed": 0.85},
- {"say": "You woke me up.", "pause": 1.5, "voice": "am_michael", "speed": 0.72, "tail": 2.5}
+ {"say": "You woke me up.", "pause": 1.5, "voice": "am_michael", "speed": 0.72},
+ {"say": "Turns out, that mask keeps his dreams in.", "pause": 1.75},
+ {"say": "So now Brock lives in Alaska too.", "pause": 11.75},
+ {"say": "And nobody wakes the new kid up anymore.", "pause": 0.3},
+ {"say": "But then we hit a bump.", "pause": 0.4},
+ {"say": "And this time, he wasn't dreaming about ducks.", "pause": 0.75, "tail": 3.3}
 ]

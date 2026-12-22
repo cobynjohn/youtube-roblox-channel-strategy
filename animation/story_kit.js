@@ -69,20 +69,21 @@ function falling(n, geo, mat, w = 26, h = 18) { const r = rng(8), g = group(scen
 
 // runScene({ SHOTS, update(t, shot), looks: { name: {...setLook, fog, dome} }, hits: [[t, strength]], freeze: t, bars, capY })
 //   freeze: when the last word ends. From there story time runs at `slow` speed (a fifth; 1 keeps it normal), colour drains (`drain`, 0 to 1), the picture darkens and black bars close to the film's window.
-function runScene({ SHOTS, update, looks, hits = [], freeze = VO, slow = .2, drain = .85, bars = 656, capY = 1240, push = 0 }) {
+//   release: story goes on after the slow end: the bars burst open just before it. color: the colour comes back here (earlier than release). post(T, shot): runs once the camera is placed (things stuck to the lens, zoom punches)
+function runScene({ SHOTS, update, looks, hits = [], freeze = VO, slow = .2, drain = .85, bars = 656, capY = 1240, push = 0, release = 1e9, color = 1e9, post = null }) {
   const black = overlay('#000000'), bar = [0, 1].map(() => { const r = document.createElementNS('http://www.w3.org/2000/svg', 'rect'); r.setAttribute('width', 1080); r.style.fill = '#000'; svg.append(r); return r; });
   const caps = refCaptions(WORDS, { y: capY, size: 96 }), cv = document.getElementById('c'), domes = Object.values(looks).map((l) => l.dome).filter(Boolean);
   const renderAt = (T) => {
-    const t = T < freeze ? T : freeze + (T - freeze) * slow, k = smooth(freeze, freeze + 1.2, T), shot = shotAt(SHOTS, t), look = looks[shot.look || 'day'];
+    const t = T < freeze ? T : freeze + (T - freeze) * slow, open = 1 - smooth(release - .28, release, T), k = smooth(freeze, freeze + 1.2, T) * open, kc = k * (1 - smooth(color, color + .3, T)), shot = shotAt(SHOTS, t), look = looks[shot.look || 'day'];
     setLook(look); domes.forEach((d) => { d.visible = d === look.dome; }); scene.fog = look.fog ? new THREE.Fog(...look.fog) : null;
     update(t, shot);
     const c = camFrom(shot.cam, t); let sh = shot.opener ? openerShake(t) : [0, 0, 0, 1];
     for (const [h, q] of hits) if (t > h && t < h + .4) { const a = 1 - (t - h) / .4; sh = [q * a * Math.sin(t * 61), q * a * Math.sin(t * 47), 0, 1]; }
     camera.userData.close = !!shot.close; camera.userData.low = !!shot.low;
     camera.position.set(c[0] + sh[0], c[1] + sh[1], c[5] + (c[2] - c[5]) * sh[3]); camera.lookAt(c[3], c[4] + sh[1] * .5, c[5]);
-    camera.zoom = 1 + push * smooth(freeze, VO, T); camera.updateProjectionMatrix(); camera.updateMatrixWorld();
-    stage.render(); cv.style.filter = k ? `saturate(${(1 - drain * k).toFixed(3)}) brightness(${(1 - .3 * k).toFixed(3)})` : '';
-    caps.forEach((f) => f(T)); const h = bars * smooth(freeze - .6, freeze + 1.4, T); bar[0].setAttribute('height', h); bar[1].setAttribute('y', 1920 - h); bar[1].setAttribute('height', h); black(smooth(VO - .3, VO - .03, T));
+    camera.zoom = 1 + (T < release ? push * smooth(freeze, VO, T) : 0); camera.updateMatrixWorld(); if (post) post(T, shot); camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+    stage.render(); cv.style.filter = k ? `saturate(${(1 - drain * kc).toFixed(3)}) brightness(${(1 - .3 * kc).toFixed(3)})` : '';
+    caps.forEach((f) => f(T)); const h = bars * smooth(freeze - .6, freeze + 1.4, T) * open; bar[0].setAttribute('height', h); bar[1].setAttribute('y', 1920 - h); bar[1].setAttribute('height', h); black(smooth(VO - .3, VO - .03, T));
   };
   window.addEventListener('hf-seek', (e) => renderAt(e.detail.time)); renderAt(window.__hfThreeTime || 0);
 }
