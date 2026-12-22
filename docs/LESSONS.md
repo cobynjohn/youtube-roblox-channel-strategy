@@ -198,3 +198,10 @@ Seen in the closer look and NOT used yet, so try these next:
 - Big comic words: keep "WHAM!" at size 250 or less for the frame width; captions longer than 10 letters shouldn't be highlighted (highlighted words are bigger and get cut off).
 - Render: 2-3 minutes a video. Files are capped at 9 Mbit/s so they stay under GitHub's 100 MB upload limit.
 - Not checked: nobody has listened to the mixes yet, only the levels were measured (about -14.4 LUFS).
+
+### Three more 2D stories, three new art styles (Dec 21 2026)
+- night-light (56 s), still-hiding (64 s), birthday-elevator (61 s). New styles in `animation/flat/style_kit.js`: `wood` (Japanese woodblock print), `riso` (three inks that don't line up) and `neon` (dark shapes with glowing outlines). Render about 1-1.5 min each.
+- What looked best: a small set of colours for the whole video, and one huge character that keeps coming back. The seeker with its hands over its eyes stands in the background from the 1987 shot on.
+- Gotchas: skin goes grey or green when the night tint meets a small palette, so give `LIGHTS.night` a nearly white `mul` or add dark skin tones to the palette. In neon, the outline colour is also the pupil colour, so it is mapped to dark by hand. A mid-brown monster vanishes in brown woods; make it pale.
+- `WT('and', 3)` counts every earlier "and". Print the word times and count before snapping: most wrong shots came from this.
+- Person, Dec 21, about the Dune and Cyberpunk Roblox edits: "great job with the animation. That's what we need to have for all of our videos." What those do: a big readable action in every shot, bright clean colours, people who walk in and react, and a slow push onto a face at the end.
