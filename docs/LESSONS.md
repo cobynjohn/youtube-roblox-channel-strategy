@@ -188,3 +188,12 @@ Seen in the closer look and NOT used yet, so try these next:
 - Things close to the lens (barrel, rope, railing) in front of the characters, which gives flat drawings depth.
 - Dissolves of about 5 frames between calm shots, hard cuts for jokes.
 - Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.
+
+### Six decorated 40 s 3D episodes (Dec 21 2026): grandpa-letters, snack-machine, lemonade-memory, balloon-pulls, worry-backpack, pumpkin-face
+- Each one has its own set and time of day: a home at night, a sunset boardwalk, a lemonade hill, a party street at dusk, a spring mountain hike, and a Halloween night street. The decor kit is `animation/decor.js` (`buildTown(theme, seed, {houses, keep})`, `D_bulbs`, `D_tree`, `DPROP.*`).
+- Brought over from the edits the person praised (Dec 21, 4:54 PM: "That's what we need to have for all of our videos"): closer chest-up framing, sun at 1.6, big pop-up keyword text (an SVG `tag()` at 540,520), hair instead of caps, and no headphones. `people_head` `outfit()` now respects `phones: undefined`.
+- Camera bug: style_lock's `camera.lookAt` scales the camera offset by K = tan(29°)/tan(fov/2), so cameras ended up behind walls and inside trees. Dividing by K right after `camFrom` makes the shot list's numbers the real camera positions.
+- `group(parent, x, y, z)` takes no rotation. Set `g.rotation.y = yaw * D` yourself, or props face +z. This hid every pumpkin face until it was fixed.
+- To lay a character flat, set `k.root.rotation.set(82 * D, 0, 0)` after `pose()`. `tilt` doesn't lay the body down.
+- Common collide.js failures: low lanterns or arches at head height, lawn props from `buildTown`, rocks or props held at face height, cheering arms in a tight crowd (keep about 5 units apart), and back rows hidden behind front heads (raise the camera).
+- Render: about 1.2-1.3 s/frame, about 25 min per 38 s episode. The glitch check takes 5-10 min per episode.
