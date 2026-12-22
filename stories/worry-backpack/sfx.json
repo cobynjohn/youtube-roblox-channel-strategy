@@ -1,0 +1,7 @@
+{"opener_claps": true, "huss_after": "worries",
+ "events": [["field", 1, 0, "birds", 1, 0.15, 3.0], ["wagon", 1, 0, "steps_grass", 1, 0.25, 1.2], ["donkeys", 1, 0, "crowd_laugh", 1, 0.2, 1.5],
+  ["finger", 1, 0, "swoosh_fast", 1, 0.3, 0], ["lighter", 1, 0, "magic", 1, 0.3, 0], ["mountain", 1, 0, "kids_playing", 1, 0.2, 2.0],
+  ["come", 1, 0, "sting", 1, 0.3, 0], ["bridge", 1, 0, "wind", 1, 0.2, 2.0], ["unzipped", 1, 0, "zipper", 1, 0.4, 0],
+  ["rocks", 1, 0, "crunch", 1, 0.3, 0], ["mine", 2, 0, "heartbeat", 1, 0.3, 1.5], ["night", 1, 0, "crickets", 1, 0.2, 2.0],
+  ["back", 1, 0, "steps_run", 1, 0.2, 1.2], ["warm", 1, 0, "riser", 1, 0.25, 0], ["growing", 1, 0, "heartbeat", 2, 0.35, 1.5],
+  ["cracked", 1, 0, "glass_break", 1, 0.4, 0], ["eye", 1, 0, "horror_hit", 1, 0.8, 0], ["eye", 1, 0.2, "monster_growl", 1, 0.3, 1.5]]}
