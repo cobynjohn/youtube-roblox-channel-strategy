@@ -1,5 +1,5 @@
 // Glitch check (person, Dec 21 2026: "characters overlapping each other... they just walk through buildings").
-// node collide.js <workdir> <dur> [step=0.1]
+// node collide.js <workdir> <dur> [step=0.1] [from=0]   (use from to check long episodes in parts, side by side)
 // Seeks every step, and for each character that the camera can see reports:
 //   - two characters whose bodies overlap (feet circles closer than 1.7 units),
 //   - a character inside a solid scene part (house walls, truck, fences, lamps, props...),
@@ -7,7 +7,7 @@
 // Prints one line per problem span and exits 1 if anything is found. Run it before every full render.
 const { chromium } = require('/tmp/anim/cas/kit/node_modules/playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
-const [work, durS, stepS] = process.argv.slice(2), dur = +durS, step = +(stepS || .1), port = 8800 + Math.floor(Math.random() * 900);
+const [work, durS, stepS, fromS] = process.argv.slice(2), dur = +durS, step = +(stepS || .1), from = +(fromS || 0), port = 8800 + Math.floor(Math.random() * 900);
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.woff2': 'font/woff2' };
 const srv = http.createServer((q, r) => { const f = path.join(work, decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); }).listen(port);
 (async () => {
@@ -15,7 +15,7 @@ const srv = http.createServer((q, r) => { const f = path.join(work, decodeURICom
   const p = await b.newPage({ viewport: { width: 540, height: 960 } }); p.on('pageerror', (e) => console.error('PAGEERR', e.message));
   await p.goto(`http://127.0.0.1:${port}/index.html`); await p.waitForTimeout(1500);
   const hits = [];
-  for (let t = 0; t <= dur + 1e-6; t += step) {
+  for (let t = from; t <= dur + 1e-6; t += step) {
     const r = await p.evaluate((t) => {
       window.dispatchEvent(new CustomEvent('hf-seek', { detail: { time: t } }));
       const { THREE, scene, camera } = window.__rbx, kids = window.__kids || [];
