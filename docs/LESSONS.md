@@ -214,3 +214,12 @@ Seen in the closer look and NOT used yet, so try these next:
 - Big comic words: keep "WHAM!" at size 250 or less for the frame width; captions longer than 10 letters shouldn't be highlighted (highlighted words are bigger and get cut off).
 - Render: 2-3 minutes a video. Files are capped at 9 Mbit/s so they stay under GitHub's 100 MB upload limit.
 - Not checked: nobody has listened to the mixes yet, only the levels were measured (about -14.4 LUFS).
+
+### "My name is..." with our own edit: Rook Stormwhistle (Dec 21 2026), not posted
+- Cobyn asked for our own edit without a creator's watermark. The new kid gets an original reveal: keeper of the last lighthouse, with a storm, a fleet and a sea monster. 37.2 s. Everything after 17.8 s is in the same scene file (`SEA` set at x = 1000).
+- For these edits, make up our own hero. Don't rebuild a film or show character; for the real thing, cut footage the person uploads.
+- What works: two slow lines in the letterbox window, then the window bursts open to full screen on the drop, ten shots of 0.96 s each on a 125 bpm grid with a zoom punch and a short flash. Then a dead-silent cut back to the cafeteria and a cliffhanger (an eye opens outside the window).
+- `animation/tools/storm_beat.py` builds the beat from real recordings only (thud, clap, click, vine boom, thunder, roar).
+- `collide.js` has a new optional start time, so long episodes can be checked in parts side by side. It ignores characters marked `noCollide` (seated kids), so look at stills for overlaps with them.
+- Night sets blow out fast: point lights near a face need about 15-35, not 160, and the sea needs roughness near 1.
+- Nobody has listened to the mix yet.
