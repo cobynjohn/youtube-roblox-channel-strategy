@@ -215,7 +215,7 @@ Seen in the closer look and NOT used yet, so try these next:
 - Render: 2-3 minutes a video. Files are capped at 9 Mbit/s so they stay under GitHub's 100 MB upload limit.
 - Not checked: nobody has listened to the mixes yet, only the levels were measured (about -14.4 LUFS).
 
-### Never Dropped, a sad edit (Dec 21 2026), not posted, waiting for the person to watch it
+### Never Dropped, a sad edit (Dec 21 2026), REJECTED by the person ("It's trash"), never posted; reason not known yet
 - 16.3 s, original autumn orchard story and characters (`animation/never1_scene.js`, `stories/never-dropped/`). Otis has a giant mitt and catches everything; the girl telling the story falls from a tree right after he says "Don't worry. I'll catch you." The clip goes on at 16.27 s, mid-fall.
 - Upgrade: a dramatic transition. When she lets go, time drops to one fifth speed, the colour drains out (`saturate()` on the canvas), the piano cuts out and only a heartbeat, soft wind and a riser are left, so the clip can hit at full level.
 - Joined with the new `animation/tools/fall_cut.py`: the last 14 story frames rush at the viewer and go dark, 4 frames of black and total silence, then the edit hits at full level (16.4 s; 39 s in all). For full-screen 9:16 edits; use `bait_switch.py` or `blend_edit.py` for letterboxed ones.
