@@ -9,5 +9,5 @@ const srv = http.createServer((q, r) => { const f = path.join(work, decodeURICom
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', (e) => console.error('PAGEERR', e.message)); p.on('console', (m) => { if (m.type() === 'error') console.error('CONSOLE', m.text()); });
   await p.goto(`http://127.0.0.1:${port}/index.html`); await p.waitForTimeout(1500);
   for (const t of ts.split(',').map(Number)) { await p.evaluate((t) => window.dispatchEvent(new CustomEvent('hf-seek', { detail: { time: t } })), t);
-    await p.screenshot({ path: path.join(out, 't' + t.toFixed(2) + '.jpg'), type: 'jpeg', quality: 80, scale: 'css' }); }
+    await p.screenshot({ path: path.join(out, 't' + t.toFixed(2).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 80, scale: 'css' }); }
   await b.close(); srv.close(); })();

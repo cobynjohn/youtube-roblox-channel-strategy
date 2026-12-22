@@ -189,6 +189,14 @@ Seen in the closer look and NOT used yet, so try these next:
 - Dissolves of about 5 frames between calm shots, hard cuts for jokes.
 - Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.
 
+### Seven Upgrades + Cyberpunk: Edgerunners edit (Dec 21 2026), bait and switch, not posted
+- New format from the person's example TikTok: a normal Roblox story, a new character halfway through, he says "My name is..." and it cuts to an anime edit the person supplied. 16.9 s of story, then 29.3 s of edit (46.2 s).
+- `animation/tools/blend_edit.py` joins them. The edit's picture and sound stay in their original sync, the song sits low under the last word and jumps to full level when he stops talking, and the last story frames smear and fade into the edit's own black opening. The edit is shown whole with its creator's watermark, over a dim blurred copy of itself. Cut the edit just before TikTok's end card, which has a loud sound.
+- New reusable parts in `animation/seven1_scene.js`: `robotArm()`, `robotLegs()`, `gift()`, `partyHat()`, the upgrade shop, and a decorated classroom with a door and window wall.
+- Gotchas: random scarves and headphones from `outfit()` look odd in summer, so pass `scarf: null` to switch both off. Seated kids need `y: -.4`.
+- Song tempo measured from the file: 125 BPM.
+- Not checked: nobody has listened to the mix yet, only levels were measured.
+
 ### "My name is..." edit intro (Dec 21 2026), not posted
 - New format from the person: a 15-25 s Roblox story, a new character arrives halfway and says "My name is", and it cuts to an edit they supply (here a Dune one). `animation/myname1_scene.js`, 17.8 s, original cafeteria story and characters. No squats-with-"In this town" line, because the story has to lead into the edit.
 - `animation/tools/bait_switch.py` joins the halves. How the cue was found: look at every frame around the cut for the first frame of the new caption, then a spectrogram of the edit's sound for the gap between the two voices. The edit's music fades in during that gap (0.24 s before the cut), under our character's last word, so the other film's voice is never heard.

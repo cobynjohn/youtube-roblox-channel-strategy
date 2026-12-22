@@ -1,0 +1,6 @@
+{"opener_claps": true,
+ "events": [["upgrade", 1, 0, "ding", 1, 0.35, 1], ["birthday", 1, 0, "crowd_cheer", 1, 0.18, 1.0],
+  ["faster", 1, 0, "steps_run", 1, 0.35, 1.2], ["now", 1, 0, "whoosh", 1, 0.45, 0], ["cant", 1, 0, "swoosh_fast", 1, 0.4, 0],
+  ["robot", 1, 0, "lock", 1, 0.35, 0.8], ["we", 1, 0.05, "door_slam", 1, 0.45, 1.0], ["doors", 1, 0.1, "thud", 1, 0.4, 0],
+  ["then", 1, 0, "door_creak", 1, 0.3, 1.0], ["he", 2, 0, "vine_boom", 1, 0.5, 0], ["robot", 2, 0, "lock", 2, 0.45, 0.6], ["robot", 3, 0, "thud", 2, 0.5, 0], ["spine", 1, -0.3, "riser", 1, 0.25, 1.0],
+  ["nobody", 1, 0, "crowd_gasp", 1, 0.3, 1.2], ["he", 3, 0, "heartbeat", 1, 0.45, 2.2], ["name", 1, -0.3, "riser", 2, 0.3, 0.85]]}
