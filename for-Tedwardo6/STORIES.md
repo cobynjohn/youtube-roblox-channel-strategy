@@ -1,6 +1,6 @@
 # Story scripts (Dec 21 2026)
 
-Twelve new scripts, built on what the most-liked story Shorts have in common ([story playbook](../docs/STORY-PLAYBOOK.md)). The six 2D ones are animated (Dec 21). Each page has the script, the setting and its decoration, a shot list, and how Part 2 starts. They're listed in the order to make them.
+Twelve new scripts, built on what the most-liked story Shorts have in common ([story playbook](../docs/STORY-PLAYBOOK.md)). The six 2D ones are animated (Dec 21), and three more 2D ones were written and animated the same day. Each page has the script, the setting and its decoration, a shot list, and how Part 2 starts. They're listed in the order to make them.
 
 ## 3D, about 40 seconds
 
@@ -23,6 +23,9 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | [I Pulled A Boy Out Of The Lost And Found](../stories/lost-and-found/story.md) | Reunion | Walter in a bow tie and Miss Dot the lunch lady | A price to pay |
 | [My Whole Town Voted To Forget Me](../stories/forget-vote/story.md) | Conspiracy | a kid nobody remembers and Juno with inky hands | The friend is lost (sad) |
 | [They Built A Statue Of Me... Dated Tomorrow](../stories/statue-tomorrow/story.md) | Unwilling hero | a kid in a bath helmet and his bully | A happy ending, then a whole-town puzzle |
+| [My Dad's Lighthouse Isn't For Ships](../stories/night-light/story.md) | Family secret at sea | a curly-haired kid in a yellow vest, and Dad in slippers | Something huge answers (scale, wonder) |
+| [In This Town, One Kid Is Still Hiding](../stories/still-hiding/story.md) | Sports mystery that turns spooky | a GIRL in a star shirt (every line is the girl voice) and Benny in stripes | The seeker opens its eyes (creepy) |
+| [The Elevator In My Building Goes To Birthdays](../stories/birthday-elevator/story.md) | Brother and sister, a gift with a price | a red-haired kid, his little sister June, and Otis the elevator man | Everything goes white and somebody is in the door (wonder, worry) |
 
 ## Edits (a Roblox story that cuts to film clips)
 

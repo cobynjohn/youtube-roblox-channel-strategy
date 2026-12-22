@@ -223,3 +223,19 @@ Seen in the closer look and NOT used yet, so try these next:
 - Big comic words: keep "WHAM!" at size 250 or less for the frame width; captions longer than 10 letters shouldn't be highlighted (highlighted words are bigger and get cut off).
 - Render: 2-3 minutes a video. Files are capped at 9 Mbit/s so they stay under GitHub's 100 MB upload limit.
 - Not checked: nobody has listened to the mixes yet, only the levels were measured (about -14.4 LUFS).
+
+### Three more 2D stories, three new art styles (Dec 21 2026)
+- night-light (56 s), still-hiding (64 s), birthday-elevator (61 s). New styles in `animation/flat/style_kit.js`: `wood` (Japanese woodblock print), `riso` (three inks that don't line up) and `neon` (dark shapes with glowing outlines). Render about 1-1.5 min each.
+- What looked best: a small set of colours for the whole video, and one huge character that keeps coming back. The seeker with its hands over its eyes stands in the background from the 1987 shot on.
+- Gotchas: skin goes grey or green when the night tint meets a small palette, so give `LIGHTS.night` a nearly white `mul` or add dark skin tones to the palette. In neon, the outline colour is also the pupil colour, so it is mapped to dark by hand. A mid-brown monster vanishes in brown woods; make it pale.
+- `WT('and', 3)` counts every earlier "and". Print the word times and count before snapping: most wrong shots came from this.
+- Person, Dec 21, about the Dune and Cyberpunk Roblox edits: "great job with the animation. That's what we need to have for all of our videos." What those do: a big readable action in every shot, bright clean colours, people who walk in and react, and a slow push onto a face at the end.
+
+### "My name is..." with our own edit: Rook Stormwhistle (Dec 21 2026), not posted
+- Cobyn asked for our own edit without a creator's watermark. The new kid gets an original reveal: keeper of the last lighthouse, with a storm, a fleet and a sea monster. 37.2 s. Everything after 17.8 s is in the same scene file (`SEA` set at x = 1000).
+- For these edits, make up our own hero. Don't rebuild a film or show character; for the real thing, cut footage the person uploads.
+- What works: two slow lines in the letterbox window, then the window bursts open to full screen on the drop, ten shots of 0.96 s each on a 125 bpm grid with a zoom punch and a short flash. Then a dead-silent cut back to the cafeteria and a cliffhanger (an eye opens outside the window).
+- `animation/tools/storm_beat.py` builds the beat from real recordings only (thud, clap, click, vine boom, thunder, roar).
+- `collide.js` has a new optional start time, so long episodes can be checked in parts side by side. It ignores characters marked `noCollide` (seated kids), so look at stills for overlaps with them.
+- Night sets blow out fast: point lights near a face need about 15-35, not 160, and the sea needs roughness near 1.
+- Nobody has listened to the mix yet.
