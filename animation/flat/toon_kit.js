@@ -3,8 +3,8 @@
 // #  thought bubble() + ICONs, and the pastel bedroom set().                                          #
 // ##################################################################################################
 // ##################################################################################################
-const OUT = '#2b1d3a', FLOOR = 1330;
-const ow = (w = 9) => { ctx.lineWidth = w; ctx.strokeStyle = OUT; ctx.lineJoin = ctx.lineCap = 'round'; };
+let OUT = '#2b1d3a'; const FLOOR = 1330;
+let ow = (w = 9) => { ctx.lineWidth = w; ctx.strokeStyle = OUT; ctx.lineJoin = ctx.lineCap = 'round'; };
 function fillStroke(fill, w = 9) { ctx.fillStyle = fill; ctx.fill(); ow(w); ctx.stroke(); }
 function ell(x, y, rx, ry, fill, w = 9, rot = 0) { ctx.beginPath(); ctx.ellipse(x, y, Math.max(1, rx), Math.max(1, ry), rot, 0, TAU); fillStroke(fill, w); }
 function rr(x, y, w, h, r, fill, lw = 9) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); fillStroke(fill, lw); }
