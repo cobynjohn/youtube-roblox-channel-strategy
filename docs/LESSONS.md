@@ -299,3 +299,14 @@ Seen in the closer look and NOT used yet, so try these next:
 - `person()` with `noArms` has no hands, so `held` crashes. Draw the arm and the held thing yourself (see `maxJ`). `mouth: 'none'` now draws no mouth.
 - Cowboy hats: `cow()` in `never-blink_scene.js` puts a hat on anybody. Don't combine it with curly dark hair and a dark hat.
 - When something big moves in front of the characters in the last shot, move it away before the end so the last frame shows the scary part.
+
+### Don't Wake Up The New Kid (Dec 22 2026), complete 36 s story, not posted
+- `animation/wake1_scene.js`, `stories/dont-wake-him/`. A new kid in pyjamas and a googly-eyed sleep mask is asleep on the school bus, in the bully's seat. The bully pops his snore bubble, the mask comes off and his dream gets out: the bus flies through a night sky and Kevin the duck is as big as a building. Started as the story half of an anime edit; Cobyn then asked us to finish the story ourselves with no clip.
+- SMOOTH SWITCH (Cobyn, Dec 21: a character's movement should flow straight into the next scene). Here he throws the mask at the camera, it fills the screen for two frames, and it flies on into the dream, still spinning. The change of place hides behind it. Copy `post()` in this scene: it places a thing relative to the lens.
+- Big moments: eight shots of 1 s each, cut on a 120 bpm track that jumps in volume on the first one, with a zoom punch, a short flash and speed lines.
+- Two callbacks pay off what was planted: Alaska, and the bus bump from the first second.
+- Avoid the most famous blindfold power (things stopping in the air) so he stays our own character.
+- New reusable parts: the bus inside and out (moving scenery, folding door, wheels), dream sky (clouds, moon, lanterns, clocks), `duckK()` at any size, a mouth with closing teeth, polar bear and snow set, sleep mask, snore bubble, `speedLines()`. `runScene()` takes `slow`, `drain`, `release`, `color` and `post`. `story_mix.py` takes `cues` for a second track. New faces `snore`, `asleep`, `mutter`, `void`, `voidgrin`.
+- Gotchas: a camera at a shallow angle gets lifted through the bus roof unless the shot has `low: true`. A sky dome has to move with a far-away set (radius 200). Raw daylight behind the teeth made them look black, so the inside of the mouth is dark and the teeth glow.
+- If only the end changes, keep the frames that didn't: compare two of them first, then render the rest.
+- Render 1.2 s a frame with 4 workers, about 6 minutes. Nobody has listened to the mix yet, only levels were measured (-14.4 LUFS).
