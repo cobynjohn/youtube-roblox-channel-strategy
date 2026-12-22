@@ -1,0 +1,20 @@
+[
+ {"say": "In this town, it's been winter for six years. And it's because we're slow.", "pause": 0.1},
+ {"say": "Every January, one kid races the yeti down the mountain. If we win, we get spring. If he wins, it keeps snowing.", "pause": 1.35},
+ {"say": "He's nine feet tall. He rides a refrigerator door. And he has never lost.", "pause": 0.3},
+ {"say": "We sent our fastest kid. We sent a kid with a rocket. He's fine. He's in Canada now.", "pause": 0.3},
+ {"say": "This year, we ran out of fast kids. So they sent me. With a lunch tray.", "pause": 0.35},
+ {"say": "Three! Two! One!", "pause": 0.35, "voice": "am_fenrir"},
+ {"say": "He beat me to the trees. He beat me to the jump. Then he hit the brakes, to move a baby bunny off the track.", "pause": 0.3},
+ {"say": "And I passed him.", "pause": 0.35},
+ {"say": "The whole town was screaming. The finish line was right there. And I looked back.", "pause": 0.35},
+ {"say": "He wasn't mad. He was scared. And his hand was dripping.", "pause": 0.45},
+ {"say": "That's when I got it. He's made of snow. If spring comes, he's gone.", "pause": 0.4},
+ {"say": "So I stopped, one inch from the line. Everybody yelled, go! And I couldn't do it.", "pause": 0.4},
+ {"say": "The yeti walked up. He looked at all the little kids in their coats. Kids who had never seen grass.", "pause": 0.45},
+ {"say": "And he picked me up. And he carried me over.", "pause": 0.5},
+ {"say": "The sun came out. There were flowers in about ten seconds. Everybody danced. And I was just standing there, holding a wet scarf.", "pause": 0.55},
+ {"say": "So I saved every drop of him. But all we had at home was the ice cube tray.", "pause": 0.45},
+ {"say": "Last night, I heard something in the freezer.", "pause": 0.5},
+ {"say": "I opened it. And there were twelve of them. And every single one wants a race.", "pause": 0.45, "tail": 3.6}
+]

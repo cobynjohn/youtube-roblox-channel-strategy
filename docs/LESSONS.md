@@ -230,3 +230,13 @@ Seen in the closer look and NOT used yet, so try these next:
 - `collide.js` has a new optional start time, so long episodes can be checked in parts side by side. It ignores characters marked `noCollide` (seated kids), so look at stills for overlaps with them.
 - Night sets blow out fast: point lights near a face need about 15-35, not 160, and the sea needs roughness near 1.
 - Nobody has listened to the mix yet.
+
+### Three more 2D stories: ski poster, embroidery, 1930s cartoon film (Dec 21 2026)
+- yeti-race (61 s), grandma-soup (59 s), duck-lawyer (57 s). New styles in `animation/flat/style_kit.js`: `poster` (grainy flat travel poster), `stitch` (every shape made of slanted threads) and `film` (sepia, flicker, dust, dark corners). Render about 1.5 min each.
+- Used the notes from the Roblox edits: one big action per shot, people react, slow push onto a face at the end.
+- Best trick: the end reveal is one small object seen earlier. The other me licks a fork on the video, then the fork is in my hand. The bowl by the window sits in the background from the first shot.
+- `film`: override `eyes` for pie-cut eyes, add `glove: '#fffdf4'` to a person for white gloves, use the 'i' circle to change scene. Colours only matter as light or dark, so give the lead black and white stripes. Captions stay in colour and are easy to read.
+- `stitch`: small text can't be read in threads. Write signs at size 100 or more in a dark colour. `sharp: 1` on a style draws the comic words after the texture so they stay crisp.
+- `poster`: an outline of width 0 still draws a ring; use a plain fill for the sun. A person with a scarf or a held prop may need `noArms: 1` or they get three arms.
+- Use plain seconds from the printed word times in scenes instead of `WT()` counts. Far fewer wrong shots.
+- Nobody has listened to the mixes yet, only levels were measured (about -14.4 LUFS).

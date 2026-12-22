@@ -26,6 +26,9 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | [My Dad's Lighthouse Isn't For Ships](../stories/night-light/story.md) | Family secret at sea | a curly-haired kid in a yellow vest, and Dad in slippers | Something huge answers (scale, wonder) |
 | [In This Town, One Kid Is Still Hiding](../stories/still-hiding/story.md) | Sports mystery that turns spooky | a GIRL in a star shirt (every line is the girl voice) and Benny in stripes | The seeker opens its eyes (creepy) |
 | [The Elevator In My Building Goes To Birthdays](../stories/birthday-elevator/story.md) | Brother and sister, a gift with a price | a red-haired kid, his little sister June, and Otis the elevator man | Everything goes white and somebody is in the door (wonder, worry) |
+| [It's Been Winter For Six Years Because We're Slow](../stories/yeti-race/story.md) | Underdog race, and winning costs somebody | Gus, orange coat and yellow beanie, on a lunch tray; the yeti with the long red scarf | A funny swarm: twelve tiny yetis in the freezer all want a race |
+| [My Grandma's Soup Tastes Like Your Best Day](../stories/grandma-soup/story.md) | Warm family mystery | Nia, curly hair and a red dotted dress, and her grandma | Somebody who's gone answers back (warm, with a shiver) |
+| [My Brother Sued Me. His Lawyer Is A Duck.](../stories/duck-lawyer/story.md) | Courtroom comedy that turns creepy | A kid in a cap and striped shirt, his little brother, a duck in a bowler hat, and Miss Pearl, 94 | The storyteller might be the wrong one: the fork is in his own hand |
 
 ## Already made in 2D
 
