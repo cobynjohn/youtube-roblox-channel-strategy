@@ -1,0 +1,20 @@
+[
+ {"say": "In this town, every year, we send the dragon one kid. And every year, he sends one back.", "pause": 0.15},
+ {"say": "But they always come back a little different.", "pause": 1.35},
+ {"say": "Tommy couldn't tie his shoes. He came back speaking four languages. Big Carl came back with glasses, and now he says please.", "pause": 0.3},
+ {"say": "Last year, they sent my sister Rose. And this year, he sent back a goat.", "pause": 0.35},
+ {"say": "So I went up there to get her myself. I took a sword. Okay, it was a spoon.", "pause": 0.35},
+ {"say": "The cave was huge. The dragon was bigger. He opened one eye. And he said,", "pause": 0.35},
+ {"say": "Can you read?", "pause": 0.45, "voice": "bm_george", "speed": 0.7},
+ {"say": "I said, what? He said,", "pause": 0.3},
+ {"say": "My eyes are old. And I need to know how it ends.", "pause": 0.4, "voice": "bm_george", "speed": 0.8},
+ {"say": "That's all it ever was. The kids read to him. And when they finish a book, they get to go home.", "pause": 0.35},
+ {"say": "And there was Rose, on a mountain of books. She was on the last page. And she wouldn't read it.", "pause": 0.3},
+ {"say": "If it ends, he's all alone again.", "pause": 0.4, "voice": "girl"},
+ {"say": "So I sat down next to her. And I read it out loud.", "pause": 0.35},
+ {"say": "The little dragon waited in his cave for four thousand years. And he was very, very good.", "pause": 0.4},
+ {"say": "And the dragon started to cry. He said,", "pause": 0.3},
+ {"say": "That's me.", "pause": 0.45, "voice": "bm_george", "speed": 0.7},
+ {"say": "So I turned the page. There was one more line. It said, and then, his mother came home.", "pause": 0.6},
+ {"say": "And that's when the mountain stood up.", "pause": 0.9, "tail": 4.4}
+]

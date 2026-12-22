@@ -1,0 +1,75 @@
+[
+ {
+  "say": "Whatever my little sister draws, comes true. And she is really bad at drawing.",
+  "pause": 0.2
+ },
+ {
+  "say": "She drew our dog. Now he has seven legs, and he walks like a piano.",
+  "pause": 0.3
+ },
+ {
+  "say": "She drew Dad. Now he has a hand with eleven fingers. He says it's great for carrying groceries.",
+  "pause": 0.3
+ },
+ {
+  "say": "She drew a birthday cake. We think. It bit the mailman.",
+  "pause": 0.3
+ },
+ {
+  "say": "So I told her. June, your drawings are terrible. Please stop.",
+  "pause": 0.35
+ },
+ {
+  "say": "She didn't cry. She just put the crayons away.",
+  "pause": 0.4
+ },
+ {
+  "say": "And the next morning, my left arm was gone.",
+  "pause": 0.45
+ },
+ {
+  "say": "Then my feet. Then my mouth. I was getting erased!",
+  "pause": 0.35
+ },
+ {
+  "say": "So I ran to her room, to find out why. And there was the family picture. Mom. Dad. The dog, sort of. But no me.",
+  "pause": 0.35
+ },
+ {
+  "say": "I said, you left me out. And she said,",
+  "pause": 0.35
+ },
+ {
+  "say": "No I didn't. You get your own page.",
+  "pause": 0.35,
+  "voice": "girl"
+ },
+ {
+  "say": "Under her pillow, there was a drawing of me. She'd drawn it so many times, the paper was soft. She'd been fixing it every night.",
+  "pause": 0.4
+ },
+ {
+  "say": "You're the hardest one. I wanted to get you right.",
+  "pause": 0.35,
+  "voice": "girl"
+ },
+ {
+  "say": "So I gave her back the crayons. And she drew my arm. It's a little long. I love it.",
+  "pause": 0.4
+ },
+ {
+  "say": "Then I turned the page over. And on the back, there was another drawing. Of our house. And both of us, in this room, looking at this page.",
+  "pause": 0.45
+ },
+ {
+  "say": "I said, June, this one's really good. And she said,",
+  "pause": 0.35
+ },
+ {
+  "say": "I didn't draw that one.",
+  "pause": 0.5,
+  "voice": "girl",
+  "speed": 0.8,
+  "tail": 4.0
+ }
+]

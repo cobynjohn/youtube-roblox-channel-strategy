@@ -230,3 +230,35 @@ Seen in the closer look and NOT used yet, so try these next:
 - `collide.js` has a new optional start time, so long episodes can be checked in parts side by side. It ignores characters marked `noCollide` (seated kids), so look at stills for overlaps with them.
 - Night sets blow out fast: point lights near a face need about 15-35, not 160, and the sea needs roughness near 1.
 - Nobody has listened to the mix yet.
+
+### Three more 2D stories: ski poster, embroidery, 1930s cartoon film (Dec 21 2026)
+- yeti-race (61 s), grandma-soup (59 s), duck-lawyer (57 s). New styles in `animation/flat/style_kit.js`: `poster` (grainy flat travel poster), `stitch` (every shape made of slanted threads) and `film` (sepia, flicker, dust, dark corners). Render about 1.5 min each.
+- Used the notes from the Roblox edits: one big action per shot, people react, slow push onto a face at the end.
+- Best trick: the end reveal is one small object seen earlier. The other me licks a fork on the video, then the fork is in my hand. The bowl by the window sits in the background from the first shot.
+- `film`: override `eyes` for pie-cut eyes, add `glove: '#fffdf4'` to a person for white gloves, use the 'i' circle to change scene. Colours only matter as light or dark, so give the lead black and white stripes. Captions stay in colour and are easy to read.
+- `stitch`: small text can't be read in threads. Write signs at size 100 or more in a dark colour. `sharp: 1` on a style draws the comic words after the texture so they stay crisp.
+- `poster`: an outline of width 0 still draws a ring; use a plain fill for the sun. A person with a scarf or a held prop may need `noArms: 1` or they get three arms.
+- Use plain seconds from the printed word times in scenes instead of `WT()` counts. Far fewer wrong shots.
+- Nobody has listened to the mixes yet, only levels were measured (about -14.4 LUFS).
+
+### Three more 2D stories: stained glass, blueprint, illustrated scroll (Dec 21 2026)
+- sorry-works (57 s), robot-dinner (58 s), dragon-reader (55 s). New styles in `animation/flat/style_kit.js`: `glass` (lead lines and glowing panes), `blue` (blueprint with one accent colour) and `scroll` (old pigments on parchment with a painted border).
+- Best trick: pick a style that belongs to the story. Glass for a story about breaking things, a blueprint for a story about robots, a scroll for a fairy tale.
+- Hide the ending in plain sight. In dragon-reader the sleeping mountain has a face in every outdoor shot. In robot-dinner only robots have orange on them.
+- `bits(x, y, w, h, k, draw)` in `sorry-works_scene.js` breaks any drawing into flying pieces and puts it back together. Copy it for anything that shatters.
+- `blue`: strong orange stays orange, everything else turns blue. Faces need light skin and near-black hair or they melt together.
+- `pause` in lines.json is the silence BEFORE that line, not after it.
+- Glow colours must be written in the long form (#fff4d8, not #fff) or the bulbs crash the render.
+- A camera move starts at its time and takes about 0.7 s, so start it about 0.4 s before the word it's for.
+- Nobody has listened to the mixes yet, only levels were measured.
+- A slide-in draws the next shot a few frames before its start time, so anything picked by `Math.floor((t - start) / x)` must be clamped to 0 or the render crashes.
+- Text on screen that carries the twist needs to be complete about 0.5 s before the cut, and the cut after it shouldn't be the zoom one.
+
+### Three more 2D stories: crayon, western poster, oil paint (Dec 21 2026)
+- bad-drawings (54 s), never-blink (61 s), moon-flashlight (59 s). New styles: `crayon`, `west`, `paint`.
+- Put the twist on screen from the first frame and let the characters ignore it. In never-blink the creature is behind the saloon in every street shot, and viewers can spot it before anyone in the story does.
+- Set up a code early and pay it off at the end. In moon-flashlight, "one long flash means come get me" is said at 6 seconds and used by the whole sky at 55.
+- `paint`: long strokes turn faces to mush. Strokes 13 px long and 4 px wide, mixed about half with the clean picture, keep the eyes readable.
+- `person()` with `noArms` has no hands, so `held` crashes. Draw the arm and the held thing yourself (see `maxJ`). `mouth: 'none'` now draws no mouth.
+- Cowboy hats: `cow()` in `never-blink_scene.js` puts a hat on anybody. Don't combine it with curly dark hair and a dark hat.
+- When something big moves in front of the characters in the last shot, move it away before the end so the last frame shows the scary part.

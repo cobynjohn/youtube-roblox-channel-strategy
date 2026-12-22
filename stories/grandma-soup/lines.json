@@ -1,0 +1,20 @@
+[
+ {"say": "My grandma's soup tastes like the best day of your life.", "pause": 0.1, "voice": "girl"},
+ {"say": "Mr. Lee tastes the beach. The mailman tastes his wedding cake. And one lady just laughs and laughs, every single Tuesday.", "pause": 0.3, "voice": "girl"},
+ {"say": "People drive all night for one bowl.", "pause": 0.25, "voice": "girl"},
+ {"say": "But mine just tastes like soup.", "pause": 0.4, "voice": "girl"},
+ {"say": "I tried it with my eyes closed. I tried it upside down. I tried it with a fork. Nothing.", "pause": 0.3, "voice": "girl"},
+ {"say": "I said, Grandma, what's wrong with me?", "pause": 0.35, "voice": "girl"},
+ {"say": "Nothing, baby. Your best day just hasn't happened yet.", "pause": 0.35, "voice": "bf_emma", "speed": 0.82},
+ {"say": "Every night, she leaves one bowl by the window. It's for my grandpa. He's been gone nine years. Nobody ever touches it.", "pause": 0.4, "voice": "girl"},
+ {"say": "And Grandma never eats any, either. She always says she's full.", "pause": 0.35, "voice": "girl"},
+ {"say": "So on her birthday, I made the soup myself. I burned the onions. I dropped in a whole carrot. I cried in it, a little.", "pause": 0.4, "voice": "girl"},
+ {"say": "She took one bite. And she put down her spoon.", "pause": 0.4, "voice": "girl"},
+ {"say": "I said, what is it? Is it your wedding? Is it when Mom was born?", "pause": 0.45, "voice": "girl"},
+ {"say": "And she started to cry. She said,", "pause": 0.4, "voice": "girl"},
+ {"say": "It's today.", "pause": 0.4, "voice": "bf_emma", "speed": 0.82},
+ {"say": "So I tried mine. And for the first time ever, it tasted like something. It tasted like burned onions.", "pause": 0.6, "voice": "girl"},
+ {"say": "It was my best day, too.", "pause": 0.45, "voice": "girl"},
+ {"say": "We were laughing so hard, we didn't even see it. Grandpa's bowl was empty.", "pause": 0.5, "voice": "girl"},
+ {"say": "And on the napkin, somebody wrote, needs salt.", "pause": 0.55, "voice": "girl", "tail": 4.2}
+]

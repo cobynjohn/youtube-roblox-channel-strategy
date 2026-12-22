@@ -24,7 +24,7 @@ function eyes(x, y, r, gap, o = {}) {   // o.look [-1..1], o.mode open|blink|nar
   }
 }
 function star(x, y, r) { ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5 - Math.PI / 2, q = i % 2 ? r * .45 : r; ctx.lineTo(x + Math.cos(a) * q, y + Math.sin(a) * q); } ctx.closePath(); ctx.fill(); }
-function mouth(x, y, w, mode) {
+function mouth(x, y, w, mode) { if (mode === 'none') return;
   ow(8); ctx.beginPath();
   if (mode === 'talk' || mode === 'laugh') { ctx.ellipse(x, y + w * .1, w * .5, mode === 'laugh' ? w * .45 : w * .3, 0, 0, TAU); fillStroke('#a3324a', 7); ctx.fillStyle = '#ff8fa8'; ctx.beginPath(); ctx.ellipse(x, y + w * .3, w * .28, w * .12, 0, 0, TAU); ctx.fill(); return; }
   if (mode === 'o') { ctx.ellipse(x, y + w * .1, w * .22, w * .28, 0, 0, TAU); fillStroke('#a3324a', 7); return; }

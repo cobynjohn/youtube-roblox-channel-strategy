@@ -1,0 +1,20 @@
+[
+ {"say": "My little brother took me to court. His lawyer is a duck.", "pause": 0.1},
+ {"say": "He says I ate the last waffle. I did not. I was asleep.", "pause": 0.3},
+ {"say": "Kid court is under the library, behind the big books. The judge is Miss Pearl. She's ninety four, and she loves that hammer.", "pause": 0.3},
+ {"say": "If you lose, you trade places for a year. I'd have to go back to kindergarten. In his dinosaur pajamas.", "pause": 0.3},
+ {"say": "First, they called our dog. He swore on a bone. Then he pointed right at me.", "pause": 0.35},
+ {"say": "Then the duck held up my pillow. It had syrup on it.", "pause": 0.35},
+ {"say": "I said, that could be anybody's syrup! And the duck said,", "pause": 0.3},
+ {"say": "And the whole room gasped.", "pause": 1.0},
+ {"say": "I was losing to a duck.", "pause": 0.4},
+ {"say": "So I said, prove it. And my brother got really quiet. He said,", "pause": 0.4},
+ {"say": "I put up a camera. To catch you.", "pause": 0.35, "voice": "am_puck", "speed": 1.12},
+ {"say": "They turned off the lights. And there I was, on the big screen. Two in the morning. Sound asleep.", "pause": 0.45},
+ {"say": "I said, see? I told you! The whole room clapped. Even the duck clapped.", "pause": 0.35},
+ {"say": "Then in the video, the kitchen light came on. And somebody walked in, and ate the waffle.", "pause": 0.5},
+ {"say": "It was me. Same hair. Same pajamas. Same face. But I was still in bed. You could see both of us.", "pause": 0.45},
+ {"say": "And the one in the kitchen licked his fork. Then he looked right at the camera. And he waved.", "pause": 0.45},
+ {"say": "Miss Pearl put down her hammer. She said,", "pause": 0.5},
+ {"say": "Nobody panic. Which one of you did we bring here today?", "pause": 0.4, "voice": "bf_isabella", "speed": 0.78, "tail": 4.4}
+]
