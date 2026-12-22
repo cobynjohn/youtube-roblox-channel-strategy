@@ -1,0 +1,12 @@
+[
+ {"say": "In this town, every kid gets one upgrade on their birthday."},
+ {"say": "My best friend picked faster legs. Now he can't stop.", "pause": 0.2},
+ {"say": "My sister picked a robot arm. We don't have doors anymore.", "pause": 0.25},
+ {"say": "One is plenty.", "voice": "af_sarah", "pause": 0.25},
+ {"say": "Then a new kid walked into class. He had seven.", "pause": 0.35},
+ {"say": "Robot arms. Robot legs. Even his spine.", "pause": 0.3},
+ {"say": "Nobody can handle seven.", "voice": "girl", "pause": 0.3},
+ {"say": "He just smiled.", "pause": 0.35},
+ {"say": "I'm special.", "voice": "am_michael", "pause": 0.35},
+ {"say": "My name is...", "voice": "am_michael", "pause": 0.4, "tail": 0.05}
+]

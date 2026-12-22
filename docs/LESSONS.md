@@ -189,6 +189,22 @@ Seen in the closer look and NOT used yet, so try these next:
 - Dissolves of about 5 frames between calm shots, hard cuts for jokes.
 - Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.
 
+### Seven Upgrades + Cyberpunk: Edgerunners edit (Dec 21 2026), bait and switch, not posted
+- New format from the person's example TikTok: a normal Roblox story, a new character halfway through, he says "My name is..." and it cuts to an anime edit the person supplied. 16.9 s of story, then 29.3 s of edit (46.2 s).
+- `animation/tools/blend_edit.py` joins them. The edit's picture and sound stay in their original sync, the song sits low under the last word and jumps to full level when he stops talking, and the last story frames smear and fade into the edit's own black opening. The edit is shown whole with its creator's watermark, over a dim blurred copy of itself. Cut the edit just before TikTok's end card, which has a loud sound.
+- New reusable parts in `animation/seven1_scene.js`: `robotArm()`, `robotLegs()`, `gift()`, `partyHat()`, the upgrade shop, and a decorated classroom with a door and window wall.
+- Gotchas: random scarves and headphones from `outfit()` look odd in summer, so pass `scarf: null` to switch both off. Seated kids need `y: -.4`.
+- Song tempo measured from the file: 125 BPM.
+- Not checked: nobody has listened to the mix yet, only levels were measured.
+
+### "My name is..." edit intro (Dec 21 2026), not posted
+- New format from the person: a 15-25 s Roblox story, a new character arrives halfway and says "My name is", and it cuts to an edit they supply (here a Dune one). `animation/myname1_scene.js`, 17.8 s, original cafeteria story and characters. No squats-with-"In this town" line, because the story has to lead into the edit.
+- `animation/tools/bait_switch.py` joins the halves. How the cue was found: look at every frame around the cut for the first frame of the new caption, then a spectrogram of the edit's sound for the gap between the two voices. The edit's music fades in during that gap (0.24 s before the cut), under our character's last word, so the other film's voice is never heard.
+- Match cut: black bars close in during the last line until the picture is the same 1080x608 window the edit plays in. Works much better than a hard jump from full screen to a letterbox.
+- Fixed in `roblox_look.js`: the angry and worried eyebrows were swapped, so every "angry" face looked worried in the earlier Roblox-look videos.
+- Gotchas: cap brims hide faces from the raised camera, use hair instead. The random outfit kit adds headphones; this scene turns them off. Render about 1.1 s a frame, 4 workers, 2.5 minutes.
+- Nobody has listened to the mix yet; timing was checked from levels and stills.
+
 ### Six 2D stories in six art styles, 54-62 s each (Dec 21 2026)
 - Person: "too many of the videos are just so bland. They all look the same", then "They don't have to be cartoon 2D. It can be any type of 2D." So each video now has its own art style, setting, cast and ending: pets-pick-you (painted storybook), sister-dollar (pixel art), laugh-float (cut paper), lost-and-found (chalk on a blackboard), forget-vote (black, white and red), statue-tomorrow (superhero comic with panels).
 - New shared files: `animation/flat/style_kit.js` (call `setStyle('story'|'pixel'|'paper'|'chalk'|'noir'|'comic')` on the scene's second line; load it last in the KIT line) and `decor_kit.js` (shops, lanterns, flags, bulbs, lampposts, flowers, fountain, carts, balloons, falling leaves, animals). New ways to change scene in `town_kit.js`: 'e' (blackboard eraser), 'i' (old-film circle), 'x' (slanted comic edge).
@@ -205,3 +221,12 @@ Seen in the closer look and NOT used yet, so try these next:
 - Gotchas: skin goes grey or green when the night tint meets a small palette, so give `LIGHTS.night` a nearly white `mul` or add dark skin tones to the palette. In neon, the outline colour is also the pupil colour, so it is mapped to dark by hand. A mid-brown monster vanishes in brown woods; make it pale.
 - `WT('and', 3)` counts every earlier "and". Print the word times and count before snapping: most wrong shots came from this.
 - Person, Dec 21, about the Dune and Cyberpunk Roblox edits: "great job with the animation. That's what we need to have for all of our videos." What those do: a big readable action in every shot, bright clean colours, people who walk in and react, and a slow push onto a face at the end.
+
+### "My name is..." with our own edit: Rook Stormwhistle (Dec 21 2026), not posted
+- Cobyn asked for our own edit without a creator's watermark. The new kid gets an original reveal: keeper of the last lighthouse, with a storm, a fleet and a sea monster. 37.2 s. Everything after 17.8 s is in the same scene file (`SEA` set at x = 1000).
+- For these edits, make up our own hero. Don't rebuild a film or show character; for the real thing, cut footage the person uploads.
+- What works: two slow lines in the letterbox window, then the window bursts open to full screen on the drop, ten shots of 0.96 s each on a 125 bpm grid with a zoom punch and a short flash. Then a dead-silent cut back to the cafeteria and a cliffhanger (an eye opens outside the window).
+- `animation/tools/storm_beat.py` builds the beat from real recordings only (thud, clap, click, vine boom, thunder, roar).
+- `collide.js` has a new optional start time, so long episodes can be checked in parts side by side. It ignores characters marked `noCollide` (seated kids), so look at stills for overlaps with them.
+- Night sets blow out fast: point lights near a face need about 15-35, not 160, and the sea needs roughness near 1.
+- Nobody has listened to the mix yet.
