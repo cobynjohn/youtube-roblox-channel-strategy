@@ -1,0 +1,20 @@
+[
+ {"say": "I built a robot me, so I'd never have to eat dinner with my dad again.", "pause": 0.2, "voice": "girl"},
+ {"say": "She has my hair. She has my laugh. She even hates peas.", "pause": 0.3, "voice": "girl"},
+ {"say": "It's not that I don't like him. He just asks the same three questions. How was school? What did you learn? Are you cold?", "pause": 0.3, "voice": "girl"},
+ {"say": "So every night at six, she goes in. And I go out to the garage, and build stuff.", "pause": 0.3, "voice": "girl"},
+ {"say": "And it worked! He never noticed. He even told her, good talk, kiddo.", "pause": 0.3, "voice": "girl"},
+ {"say": "But then it started to bug me. How could he not notice? She has a plug.", "pause": 0.35, "voice": "girl"},
+ {"say": "So I looked through the window. And Dad was laughing. He never laughs like that with me.", "pause": 0.4, "voice": "girl"},
+ {"say": "Then he passed her the potatoes. And his hand fell off.", "pause": 0.55, "voice": "girl"},
+ {"say": "He just put it back on. And he said,", "pause": 0.3, "voice": "girl"},
+ {"say": "How was school?", "pause": 0.4, "voice": "am_michael", "speed": 0.85},
+ {"say": "My dad is a robot.", "pause": 0.45, "voice": "girl"},
+ {"say": "So where was my dad? I ran back to the garage. And I looked behind the big shelf.", "pause": 0.4, "voice": "girl"},
+ {"say": "And there he was. With a flashlight, and a sandwich, building a toy boat. He said,", "pause": 0.35, "voice": "girl"},
+ {"say": "I never know what to say to you. So I built a guy who does.", "pause": 0.4, "voice": "am_michael"},
+ {"say": "We laughed so hard, we cried. He gave me half the sandwich. He asked me zero questions.", "pause": 0.35, "voice": "girl"},
+ {"say": "Then we went home, for a real dinner. But the door was locked.", "pause": 0.4, "voice": "girl"},
+ {"say": "They looked at us through the window. And my robot pulled down the shade. She said,", "pause": 0.4, "voice": "girl"},
+ {"say": "We already have a family.", "pause": 0.4, "voice": "girl", "speed": 0.75, "tail": 4.2}
+]

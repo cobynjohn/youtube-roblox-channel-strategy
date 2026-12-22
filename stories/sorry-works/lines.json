@@ -1,0 +1,20 @@
+[
+ {"say": "In this town, sorry really works. You say it, and the broken thing goes back together.", "pause": 0.15},
+ {"say": "But something of yours breaks instead.", "pause": 1.35},
+ {"say": "Mister Lee dropped a cake. Sorry! Cake's fine. Now his glasses are cracked.", "pause": 0.3},
+ {"say": "The mailman hit a fence. Sorry! Fence is fine. Now he walks everywhere.", "pause": 0.3},
+ {"say": "I break everything. I broke the lamp. I broke the couch. I broke the stairs, and I don't even know how.", "pause": 0.3},
+ {"say": "And I never say it. I just run. But by dinner, it's always fixed. I thought our house was magic.", "pause": 0.35},
+ {"say": "Then I broke the music box. It was from Mom's mom.", "pause": 0.35},
+ {"say": "So I hid behind the couch. And I heard her come in. She picked up the pieces, and she whispered,", "pause": 0.35},
+ {"say": "Sorry.", "pause": 0.4, "voice": "af_heart", "speed": 0.8},
+ {"say": "And the box started to play. And her watch stopped.", "pause": 0.45},
+ {"say": "So I really looked at her. Taped glasses. One shoe. A sling on her arm. She told me she was clumsy.", "pause": 0.4},
+ {"say": "It was never her. It was all me.", "pause": 0.4},
+ {"say": "So I ran to the middle of town, and I said it for everything. The lamp. The couch. The stairs. Sorry, sorry, sorry!", "pause": 0.35},
+ {"say": "Mom's arm got better. Her glasses popped back. And I waited for something of mine to break.", "pause": 0.5},
+ {"say": "Nothing did.", "pause": 0.5},
+ {"say": "Then everybody looked up. There was a crack in the sky.", "pause": 0.4},
+ {"say": "It went all the way across. And from the other side, somebody really big said,", "pause": 0.5},
+ {"say": "Sorry.", "pause": 0.9, "voice": "bm_lewis", "speed": 0.6, "tail": 4.2}
+]

@@ -240,3 +240,14 @@ Seen in the closer look and NOT used yet, so try these next:
 - `poster`: an outline of width 0 still draws a ring; use a plain fill for the sun. A person with a scarf or a held prop may need `noArms: 1` or they get three arms.
 - Use plain seconds from the printed word times in scenes instead of `WT()` counts. Far fewer wrong shots.
 - Nobody has listened to the mixes yet, only levels were measured (about -14.4 LUFS).
+
+### Three more 2D stories: stained glass, blueprint, illustrated scroll (Dec 21 2026)
+- sorry-works (57 s), robot-dinner (58 s), dragon-reader (55 s). New styles in `animation/flat/style_kit.js`: `glass` (lead lines and glowing panes), `blue` (blueprint with one accent colour) and `scroll` (old pigments on parchment with a painted border).
+- Best trick: pick a style that belongs to the story. Glass for a story about breaking things, a blueprint for a story about robots, a scroll for a fairy tale.
+- Hide the ending in plain sight. In dragon-reader the sleeping mountain has a face in every outdoor shot. In robot-dinner only robots have orange on them.
+- `bits(x, y, w, h, k, draw)` in `sorry-works_scene.js` breaks any drawing into flying pieces and puts it back together. Copy it for anything that shatters.
+- `blue`: strong orange stays orange, everything else turns blue. Faces need light skin and near-black hair or they melt together.
+- `pause` in lines.json is the silence BEFORE that line, not after it.
+- Glow colours must be written in the long form (#fff4d8, not #fff) or the bulbs crash the render.
+- A camera move starts at its time and takes about 0.7 s, so start it about 0.4 s before the word it's for.
+- Nobody has listened to the mixes yet, only levels were measured.

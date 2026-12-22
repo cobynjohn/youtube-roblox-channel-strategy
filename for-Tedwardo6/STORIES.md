@@ -29,6 +29,9 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | [It's Been Winter For Six Years Because We're Slow](../stories/yeti-race/story.md) | Underdog race, and winning costs somebody | Gus, orange coat and yellow beanie, on a lunch tray; the yeti with the long red scarf | A funny swarm: twelve tiny yetis in the freezer all want a race |
 | [My Grandma's Soup Tastes Like Your Best Day](../stories/grandma-soup/story.md) | Warm family mystery | Nia, curly hair and a red dotted dress, and her grandma | Somebody who's gone answers back (warm, with a shiver) |
 | [My Brother Sued Me. His Lawyer Is A Duck.](../stories/duck-lawyer/story.md) | Courtroom comedy that turns creepy | A kid in a cap and striped shirt, his little brother, a duck in a bowler hat, and Miss Pearl, 94 | The storyteller might be the wrong one: the fork is in his own hand |
+| [In This Town, Sorry Really Works](../stories/sorry-works/story.md) | Family secret, and somebody paying for you | Sam, green jacket and spiky hair, and Mom in a pink dotted top | Something enormous behind the sky says sorry too, and its glasses fall on the town |
+| [I Built A Robot Me To Eat Dinner With My Dad](../stories/robot-dinner/story.md) | Comedy about a dad and daughter who don't know how to talk | Dot, ponytail and a star shirt (every line is the girl voice), and Dad with a mustache | The copies lock them out and pull down the shade |
+| [Every Year We Send The Dragon One Kid](../stories/dragon-reader/story.md) | Fairy tale quest that turns kind | Pip in a cooking-pot helmet with a wooden spoon, and his sister Rose with red hair | The mountain in every shot is his mother, and she stands up |
 
 ## Already made in 2D
 
