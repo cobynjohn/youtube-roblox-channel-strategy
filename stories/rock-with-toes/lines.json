@@ -1,0 +1,11 @@
+[
+ {"say": "My dog Pickle is scared of nothing.", "pause": 0.05, "voice": "girl"},
+ {"say": "Not the goose. Not thunder. Not even the camp cook.", "pause": 0.12, "voice": "girl"},
+ {"say": "But at camp, he would not stop barking at the big rock.", "pause": 0.15, "voice": "girl"},
+ {"say": "Everybody said, it's just a rock.", "pause": 0.15, "voice": "girl"},
+ {"say": "So I brushed off the moss.", "pause": 0.15, "voice": "girl"},
+ {"say": "And the rock had toes.", "pause": 0.35, "voice": "girl", "speed": 0.9},
+ {"say": "Then Pickle ran right under it.", "pause": 0.25, "voice": "girl"},
+ {"say": "Pickle! Come back!", "pause": 0.3, "voice": "girl", "speed": 0.95},
+ {"say": "And the rock lifted its foot.", "pause": 0.4, "voice": "girl", "speed": 0.8, "tail": 0.5}
+]

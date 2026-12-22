@@ -1,0 +1,13 @@
+[
+ {"say": "My brother built a rocket out of a washing machine.", "pause": 0.05, "voice": "girl"},
+ {"say": "And it actually worked.", "pause": 0.12, "voice": "girl"},
+ {"say": "Save me some cake. I'll only be gone an hour!", "pause": 0.2, "voice": "am_michael"},
+ {"say": "So I saved him a slice.", "pause": 0.3, "voice": "girl"},
+ {"say": "I saved him one the next year. And the next.", "pause": 0.15, "voice": "girl"},
+ {"say": "I saved him one when I got taller than him.", "pause": 0.15, "voice": "girl"},
+ {"say": "I saved him one when my hair turned gray.", "pause": 0.2, "voice": "girl", "speed": 0.95},
+ {"say": "Then last night, the washing machine landed.", "pause": 0.35, "voice": "girl", "speed": 0.92},
+ {"say": "And he was still ten years old.", "pause": 0.3, "voice": "girl", "speed": 0.9},
+ {"say": "Did you save me some cake?", "pause": 0.5, "voice": "am_michael", "speed": 0.85},
+ {"say": "I was only gone an hour.", "pause": 0.5, "voice": "am_michael", "speed": 0.75, "tail": 2.6}
+]

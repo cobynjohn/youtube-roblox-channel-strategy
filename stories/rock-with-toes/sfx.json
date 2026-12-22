@@ -1,0 +1,8 @@
+{"claps": false, "quiet": [["L7", "E8+2"]],
+ "fx": [
+  ["0.0", "swoosh_fast", 1, 0.25, 0.4], ["0.45", "swoosh_fast", 2, 0.25, 0.4], ["0.9", "swoosh_fast", 1, 0.25, 0.4],
+  ["L1", "duck_quack", 1, 0.45, 0.6], ["W:not#2-.1", "thunder", 1, 0.55, 0.9], ["W:not#3", "spoon", 1, 0.4, 0.8],
+  ["L2+.2", "dog_bark", 1, 0.3, 1.0], ["W:barking-.05", "dog_bark", 2, 0.4, 1.0], ["L3+.1", "crowd_laugh", 1, 0.35, 1.4],
+  ["L4+.2", "steps_grass", 1, 0.4, 0.9], ["L5", "wind", 2, 0.35, 3], ["L5+.35", "crunch", 2, 0.5, 0.5], ["W:toes", "vine_boom", 1, 0.4, 1.2],
+  ["W:ran-.1", "steps_run", 1, 0.45, 0.8], ["L7", "heartbeat", 1, 0.55, 2.6], ["W:lifted-.1", "monster_growl", 1, 0.5, 1.8], ["W:lifted-.05", "crunch", 1, 0.5, 0.8], ["W:lifted", "riser", 1, 0.3, 1.2]
+ ]}

@@ -1,0 +1,13 @@
+[
+ {"say": "In this town, every kid gets an egg when they turn ten.", "pause": 0.05},
+ {"say": "Max got a duck. Rosie got a turtle.", "pause": 0.12},
+ {"say": "Wren's egg did nothing for a whole year.", "pause": 0.15},
+ {"say": "So she read to it. She made it a hat.", "pause": 0.12},
+ {"say": "And everybody laughed at her.", "pause": 0.12},
+ {"say": "Then one night, it cracked.", "pause": 0.2},
+ {"say": "It was the only dragon in town. She named him Biscuit.", "pause": 0.35},
+ {"say": "He was scared of the dark, so he slept in her shoe.", "pause": 0.15},
+ {"say": "Then something huge flew over the town. And it took him.", "pause": 0.3},
+ {"say": "Biscuit!", "pause": 0.35, "voice": "girl", "speed": 0.9},
+ {"say": "I'll find you. I promise.", "pause": 0.5, "voice": "girl", "speed": 0.75, "tail": 0.3}
+]

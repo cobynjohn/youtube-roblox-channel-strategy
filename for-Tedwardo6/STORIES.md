@@ -36,6 +36,19 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | [Whoever Blinks First Has To Leave Town](../stories/never-blink/story.md) | Western comedy with a creature hiding in plain sight | Wyatt, red vest and a brown cowboy hat, and Sheriff Boone with a white mustache | He has to blink, and the thing behind the saloon is waiting for it |
 | [My Best Friend Moved To The Moon](../stories/moon-flashlight/story.md) | Friendship across a long way, sad then warm | Mia, curly hair and an orange coat (every line is the girl voice), her frog, and her friend on the moon | Every star asks to be picked up, so she starts building a rocket (wonder) |
 
+## Edits (a Roblox story that cuts to film clips)
+
+| Story | Kind | Lead | Ending |
+| --- | --- | --- | --- |
+| The Last Egg ([lines](../stories/last-egg/lines.json)) | A pet taken away, sad | Wren, a GIRL with short red hair, and Biscuit the baby dragon | "I'll find you. I promise." then our cut of the free film Sintel |
+
+| Waiting For The Bus ([lines](../stories/waiting-for-the-bus/lines.json)) | A friend with a secret, sad | A boy who plays piano for pigeons, and a girl in yellow | "I only told one lie." then a clip Cobyn finds |
+| One Hour ([lines](../stories/one-hour/lines.json)) | Time runs differently, sad | A sister who grows old, and her brother in a washing machine rocket | "I was only gone an hour." then a clip Cobyn finds |
+| Walkie Talkie ([lines](../stories/walkie-talkie/lines.json)) | Two kids in different seasons, sad | A boy in a snowy village, and a girl on the same bridge in summer | "Wait! What's your name?" then a clip Cobyn finds |
+| The Rock Had Toes ([lines](../stories/rock-with-toes/lines.json)) | Funny, then huge | A GIRL with black braids and her dog Pickle, at summer camp | "And the rock lifted its foot." then our cut of the free film Spring |
+
+Films we're allowed to use for the next ones: [FREE-FILMS.md](../docs/FREE-FILMS.md).
+
 ## Already made in 2D
 
 I Knocked Back, I Returned My Brother and The School Leaves Without You (the three drafts that used to be on this page). Their Part 2 plans, not made yet:

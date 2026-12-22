@@ -189,6 +189,24 @@ Seen in the closer look and NOT used yet, so try these next:
 - Dissolves of about 5 frames between calm shots, hard cuts for jokes.
 - Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.
 
+### Three sad story halves and the camp rock (Dec 21 2026), not posted
+- Person: "Great and some that might be good for unexpected edits". Three story halves with an open end for a clip the person finds: `waiting-for-the-bus` (21.1 s, "I only told one lie", for Your Lie in April), `one-hour` (21.4 s, "I was only gone an hour", for Interstellar), `walkie-talkie` (22.5 s, "Wait! What's your name?", for Your Name). One complete edit: `rock-with-toes` (13.9 s story, then 28.5 s of our own cut of the free film Spring).
+- `animation/story_kit.js` is new: put `KIT: story` in a scene's first line and it brings outfits, captions, string lights, sky domes, trees, rain/leaves/snow and `runScene()`, which does the camera, looks, shakes and the slow ending where colour drains and black bars close. A new scene is now about 100 lines.
+- What reads best: one object that carries the time (cake slices piling up, 1 to 27), the same framing twice with one thing changed (green summer bridge, then the snowy one), and an old character who keeps the same shirt and flower at every age.
+- `story_mix.py` takes `"music"` and `"bed"`, so sad stories use `sad-piano-cc0.mp3`. It also runs in seconds now, not minutes.
+- Gotchas: scene names `H`, `W`, `L`, `LE` are taken. Count words before using `WT('the', 4)`. Day ground colours need to be darker than you think or they blow out. Things held at chest height hide mouths, so keep them near the belly.
+- For film edits, find the film's own cuts near each shot (`select='gt(scene,0.08)'` on a few seconds) so no shot jumps halfway.
+- Nobody has listened to the mixes yet; levels are about -15 LUFS on the three halves.
+
+### The Last Egg + Sintel (Dec 21 2026), first hands-off edit, not posted
+- Person asked for edits they don't have to find clips for. 19.4 s story, then 28.2 s of our own cut of Sintel, an open film that allows reuse with credit (47.6 s). Sources and license terms for more: `docs/FREE-FILMS.md`.
+- Wren has short red hair and a baby dragon so the cut lands on the film's girl holding hers. The story's black bars close to the 1080x1080 window the film plays in.
+- New tools: `animation/tools/film_edit.py` (shot list in beats, zoom hits, cross-fades, credit line, music and effects) and `animation/tools/story_mix.py` (reads the `sfx.json` format).
+- New reusable parts in `animation/egg1_scene.js`: `dragon()` (baby or giant), `egg()`, `knitHat()`, `duck()`, `turtle()`, the egg-stand square with blossom trees, a night bedroom, a giant sneaker. New faces `plead` and `vow` (talking and determined, with tears) in `roblox_look.js`.
+- Shots counted in beats made the cut quick: 1 beat for feelings, half a beat for action. Dark cave shots needed `lift` 0.72 to read on a phone. Speed 1.25 makes a 24 fps film smooth at 30.
+- Glitch check: only the turtle in front of Rosie is left, on purpose. Ground 1 unit thick shows up as false "inside ... size 58.0x1.0" lines.
+- Render: 3 minutes for the story, about 3 to join. Nobody has listened to the mix yet; levels measured at -14.3 LUFS.
+
 ### Seven Upgrades + Cyberpunk: Edgerunners edit (Dec 21 2026), bait and switch, not posted
 - New format from the person's example TikTok: a normal Roblox story, a new character halfway through, he says "My name is..." and it cuts to an anime edit the person supplied. 16.9 s of story, then 29.3 s of edit (46.2 s).
 - `animation/tools/blend_edit.py` joins them. The edit's picture and sound stay in their original sync, the song sits low under the last word and jumps to full level when he stops talking, and the last story frames smear and fade into the edit's own black opening. The edit is shown whole with its creator's watermark, over a dim blurred copy of itself. Cut the edit just before TikTok's end card, which has a loud sound.
