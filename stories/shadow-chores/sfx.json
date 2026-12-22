@@ -1,0 +1,6 @@
+{"opener_claps": true, "huss_after": "sleep",
+ "events": [["cows", 1, 0, "birds", 1, 0.15, 3.0], ["tractor", 1, 0, "car_horn", 1, 0.2, 0], ["yelled", 1, 0, "door_slam", 1, 0.3, 0],
+  ["mine", 3, 0, "sting", 1, 0.3, 0], ["loose", 1, 0, "steps_run", 1, 0.25, 1.4], ["roof", 1, 0, "boing", 1, 0.3, 0],
+  ["all", 1, 0, "heartbeat", 1, 0.3, 1.5], ["cornfield", 1, 0, "wind", 1, 0.25, 2.0], ["barn", 1, 0, "door_creak", 1, 0.4, 0],
+  ["circle", 1, 0, "crowd_gasp", 1, 0.25, 0], ["pitchfork", 1, 0, "riser", 1, 0.25, 0], ["behind", 1, 0, "horror_hit", 1, 0.6, 0],
+  ["either", 1, 0, "heartbeat", 2, 0.35, 1.5], ["go", 1, 0, "horror_hit", 1, 0.8, 0]]}
