@@ -4,7 +4,7 @@
 // #  depth (background layers move slower than the front) and scene light on the characters.          #
 // #  Needs toon_kit.js first: start a scene with  // KIT: toon,town                                    #
 // ##################################################################################################
-const GROUND = 1330, INK = OUT;
+const GROUND = 1330; let INK = OUT;
 const hit = (t, arr, len = .16) => { let m = 0; for (const a of arr) if (t >= a && t < a + len) m = Math.max(m, 1 - (t - a) / len); return m; };
 const since = (t, arr) => { let r = 99; for (const a of arr) if (t >= a) r = t - a; return r; };
 // ---------- light: setLight('day' | 'dusk' | 'night' | 'warm' | 'spook'). Everyone is tinted by it, shaded on the far side, rim-lit on the near side
@@ -28,6 +28,7 @@ function runScenes(SC, t, dur = .5) {
   const how = SC[i][2] || 'r', a = SC[i][0] - dur / 2, k0 = clamp((t - a) / dur), k = k0 * k0 * k0 * (k0 * (k0 * 6 - 15) + 10), D2 = { l: [1, 0], r: [-1, 0], u: [0, 1], d: [0, -1] }[how];
   const one = (q, ox, oy, sc, tt) => { OFF = [ox, oy, sc]; ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.beginPath(); ctx.rect(Math.max(0, ox), Math.max(0, oy), W - Math.abs(ox), H - Math.abs(oy)); ctx.clip(); q[1](tt); ctx.restore(); OFF = [0, 0, 1]; };
   if (i === 0 || k0 >= 1 || how === 'cut') { if (how === 'cut' && i && t < SC[i][0]) i--; one(SC[i], 0, 0, 1, t); return; }
+  if (how === 'e') { const x = k * (W + 260), y = 960 + 620 * Math.sin(k * 15); one(SC[i - 1], 0, 0, 1, t); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.beginPath(); ctx.rect(0, 0, Math.max(0, x - 130), H); ctx.clip(); OFF = [0, 0, 1]; ctx.save(); SC[i][1](t); ctx.restore(); ctx.restore(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = 'rgba(235,238,228,.32)'; ctx.fillRect(x - 210, 0, 170, H); rr(x - 190, y - 170, 150, 340, 20, '#d9a05a', 10); rr(x - 60, y - 160, 46, 320, 10, '#8a8fa8', 9); return; }   // a blackboard eraser wipes to the next place
   if (how === 'z') { if (k0 < .5) one(SC[i - 1], 0, 0, 1 + 2.2 * (k0 * 2) ** 3, t); else one(SC[i], 0, 0, 1 + .5 * (1 - (k0 - .5) * 2) ** 3, t); if (Math.abs(k0 - .5) < .3) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(255,255,255,${.75 * (1 - Math.abs(k0 - .5) / .3)})`; ctx.fillRect(0, 0, W, H); } return; }
   one(SC[i - 1], D2[0] * W * k, D2[1] * H * k, 1, t); one(SC[i], D2[0] * W * (k - 1), D2[1] * H * (k - 1), 1, t);
 }
