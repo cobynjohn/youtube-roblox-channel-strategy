@@ -1,12 +1,74 @@
 [
- {"say": "This kid Derek runs our whole cafeteria."},
- {"say": "He takes your fries. He takes your chair. And then he takes your name.", "pause": 0.1},
- {"say": "I'm Soggy now. My best friend is Crumbs.", "pause": 0.12},
- {"say": "And nobody has ever told him no.", "pause": 0.12},
- {"say": "Then on Monday, a new kid walked in.", "pause": 0.3},
- {"say": "He sat in Derek's chair. He ate Derek's fries.", "pause": 0.12},
- {"say": "So Derek leaned in and said,", "pause": 0.15},
- {"say": "Your name is Napkin now.", "pause": 0.12, "voice": "am_onyx", "speed": 0.95},
- {"say": "The whole room went quiet. And the new kid stood up.", "pause": 0.3},
- {"say": "My name is", "pause": 0.55, "voice": "am_michael", "speed": 0.75, "tail": 0.05}
+ {
+  "say": "This kid Derek runs our whole cafeteria."
+ },
+ {
+  "say": "He takes your fries. He takes your chair. And then he takes your name.",
+  "pause": 0.1
+ },
+ {
+  "say": "I'm Soggy now. My best friend is Crumbs.",
+  "pause": 0.12
+ },
+ {
+  "say": "And nobody has ever told him no.",
+  "pause": 0.12
+ },
+ {
+  "say": "Then on Monday, a new kid walked in.",
+  "pause": 0.3
+ },
+ {
+  "say": "He sat in Derek's chair. He ate Derek's fries.",
+  "pause": 0.12
+ },
+ {
+  "say": "So Derek leaned in and said,",
+  "pause": 0.15
+ },
+ {
+  "say": "Your name is Napkin now.",
+  "pause": 0.12,
+  "voice": "am_onyx",
+  "speed": 0.95
+ },
+ {
+  "say": "The whole room went quiet. And the new kid stood up.",
+  "pause": 0.3
+ },
+ {
+  "say": "My name is",
+  "pause": 0.55,
+  "voice": "am_michael",
+  "speed": 0.75
+ },
+ {
+  "say": "Rook Stormwhistle.",
+  "pause": 0.1,
+  "voice": "am_michael",
+  "speed": 0.72
+ },
+ {
+  "say": "Keeper of the last light.",
+  "pause": 0.55,
+  "voice": "am_michael",
+  "speed": 0.72
+ },
+ {
+  "say": "And Derek said,",
+  "pause": 14.0
+ },
+ {
+  "say": "You can keep the chair.",
+  "pause": 0.15,
+  "voice": "am_onyx",
+  "speed": 0.95
+ },
+ {
+  "say": "I didn't come for the chair.",
+  "pause": 0.7,
+  "voice": "am_michael",
+  "speed": 0.8,
+  "tail": 2.9
+ }
 ]

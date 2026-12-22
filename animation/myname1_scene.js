@@ -1,5 +1,5 @@
-// ##### EDIT INTRO (Dec 21 2026): "My name is...", 18 s. Original cafeteria story that cuts to black on the last word; the edit footage goes after it. #####
-const WORDS = SPEC.words, VO = SPEC.dur, LN = SPEC.lines;
+// ##### EDIT INTRO (Dec 21 2026): "My name is...", 18 s. Original cafeteria story; on the last word it cuts to our own edit (Rook Stormwhistle, keeper of the last lighthouse), then back to the cafeteria. #####
+const WORDS = SPEC.words, VO = 17.834, END = SPEC.dur, LN = SPEC.lines;   // VO = end of the cafeteria part
 const L = (i) => LN[i].start, LS = (i) => LN[i].say, LE = (i) => LN[i].end;
 const WT = (w, n = 1) => { for (const x of WORDS) if (x[0].toLowerCase().replace(/[^a-z]/g, '') === w && --n === 0) return x[1]; return 0; };
 const talk = (t, a, b, f = 'smile', on = 'happy') => t > a && t < b ? (Math.floor(t * 9) % 2 ? on : 'smile') : f;
@@ -116,9 +116,68 @@ const SHOTS = [
   { t0: L(9), low: true, close: true, cam: [[L(9), .5, 6.4, 5.2, 0, 6.9, -.5], [VO, .1, 7.1, 2.7, 0, 7.36, -.5]] },           // My name is
 ];
 const dark = overlay('#0a0820'), black = overlay('#000000'), bars = [0, 1].map(() => { const r = document.createElementNS('http://www.w3.org/2000/svg', 'rect'); r.setAttribute('width', 1080); r.style.fill = '#000'; svg.append(r); return r; }),
-  caps = [...refCaptions(WORDS.slice(0, -3), { y: 1240, size: 96 }), ...refCaptions(WORDS.slice(-3), { y: 1190, size: 96 })];
+  caps = [...WORDS.flatMap((w) => refCaptions([w], w[1] > LS(9) - .05 && w[1] < LE(11) ? { y: 1190, size: 96 } : { y: 1240, size: 96 }))];
 // black bars close in during "My name is" until the picture is the same 1080x608 window the edit plays in (y 656 to 1264)
 const setBars = (k) => { const h = 656 * k; bars[0].setAttribute('height', h); bars[1].setAttribute('y', 1920 - h); bars[1].setAttribute('height', h); };
+
+// ---------------- THE EDIT: Rook Stormwhistle, keeper of the last lighthouse. A sea set far away at x = 1000; shot positions below are relative to it.
+const CUT = 17.8 - .001, BEAT = .48, DROP = LE(11) + .25, BACK = DROP + 20 * BEAT, SX = 1000;
+const SEA = group(scene, SX, 0, 0);
+const seaGeo = new THREE.PlaneGeometry(240, 240, 110, 110).rotateX(-Math.PI / 2), seaBase = seaGeo.attributes.position.array.slice();
+const seaMesh = new THREE.Mesh(seaGeo, new THREE.MeshStandardMaterial({ color: '#123f5c', roughness: .95, flatShading: true })); seaMesh.userData.detail = true; seaMesh.position.z = 40; SEA.add(seaMesh);
+const wave = (x, z, t) => 1.5 * Math.sin(x * .13 + t * 2.1) + 1.2 * Math.sin(z * .17 - t * 2.6 + x * .05) + .5 * Math.sin(x * .5 + z * .4 + t * 4);
+function seaUpdate(t) { const a = seaGeo.attributes.position.array; for (let i = 0; i < a.length; i += 3) a[i + 1] = wave(seaBase[i], seaBase[i + 2] + 40, t); seaGeo.attributes.position.needsUpdate = true; }
+// the rock: stacked slabs, flat top at y = 10
+{ const r = rng(31); add(SEA, block(26, 2, 26, { r: .3 }), '#5b6472', -3, 9, -8); for (let i = 0; i < 26; i++) { const a = r() * TAU, q = 11 + r() * 3, h = 6 + r() * 5; add(SEA, block(4 + r() * 4, h, 4 + r() * 4, { r: .3 }), ['#4a5260', '#5b6472', '#3d4552'][i % 3], -3 + Math.cos(a) * q, 9.2 - h / 2 - r() * 1.2, -8 + Math.sin(a) * q * .85, 0, r() * 90, 0); }
+  for (let i = 0; i < 9; i++) { add(SEA, tube(.12, 1.8), '#8a5a35', -13 + i * 2.6, 10.9, 4.3); if (i < 8 && i !== 5) add(SEA, block(2.6, .14, .14, { r: .03 }), '#c9b28a', -11.7 + i * 2.6, 11.5, 4.3); } }
+// the lighthouse: red and white bands, glowing lamp room, two turning beams
+const LH = group(SEA, -9, 10, -11);
+for (let i = 0; i < 7; i++) add(LH, tube(3.1 - i * .2, 2.6, { top: 2.9 - i * .2, seg: 24 }), i % 2 ? '#ffffff' : '#d8323a', 0, 1.3 + i * 2.6, 0);
+add(LH, tube(2.7, .5, { seg: 24 }), '#2b2f3d', 0, 18.4, 0); const lampRoom = add(LH, tube(1.3, 2.6, { seg: 20 }), glowing('#ffe9a8', 2.4), 0, 20, 0); add(LH, once('lhroof', () => shaded(new THREE.ConeGeometry(2.1, 1.9, 20), .1)), '#d8323a', 0, 22.2, 0);
+add(LH, block(1.8, 3.4, .3, { r: .05 }), '#5a3a22', 0, 1.7, 3.05); for (const y of [6.5, 11.5]) add(LH, block(1, 1.4, .3, { r: .05 }), glowing('#ffcf86', 1.6), 0, y, 2.6);
+for (let i = 0; i < 10; i++) add(LH, tube(.06, 1.1), '#2b2f3d', 2.5 * Math.cos(i * TAU / 10), 19.2, 2.5 * Math.sin(i * TAU / 10));
+const beamMat = new THREE.MeshBasicMaterial({ color: '#ffe9a8', transparent: true, opacity: .22, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false });
+const beams = group(LH, 0, 20, 0); for (const d of [0, 180]) { const g = group(beams); g.rotation.y = d * D; const m = new THREE.Mesh(new THREE.CylinderGeometry(7, .8, 90, 20, 1, true).rotateX(Math.PI / 2).translate(0, 0, 45), beamMat); g.add(m); }
+const lampL = new THREE.PointLight('#ffd890', 0, 60, 1.2); lampL.position.set(0, 14.5, 4); SEA.add(lampL);
+// a fleet of little boats, each with a lantern
+const BOATS = []; { const r = rng(8), cs = ['#c8743a', '#3f7a9a', '#8a4f6a', '#5a8a4a']; for (let i = 0; i < 22; i++) { const b = group(SEA); b.p = [(i % 6 - 2.5) * 9 + r() * 4, 18 + Math.floor(i / 6) * 9 + r() * 4, r() * TAU]; add(b, block(2.6, 1.1, 5, { r: .4 }), cs[i % 4], 0, .5, 0); add(b, block(2, .3, 4.2, { r: .1 }), '#e8d2a0', 0, 1.1, 0); add(b, tube(.09, 4), '#5a3a22', 0, 3, 0); add(b, block(.08, 1.6, 1.8, { r: .02 }), i % 2 ? '#ffffff' : '#ffd23f', 0, 3.6, -.95); b.lan = add(b, ball(.42), glowing('#ffb347', 2.6), 0, 5.2, 0); BOATS.push(b); } }
+// the thing in the water: a huge smooth head, two yellow eyes, curling arms
+const BEAST = group(SEA, 0, 0, 62), bSkin = plastic('#2a2350', { rough: .4 }), bSpot = plastic('#5a3f9a', { rough: .4 });
+{ const h = add(BEAST, ball(11), bSkin, 0, 4, 0); h.scale.set(1.25, 1, .9); const r = rng(3); for (let i = 0; i < 14; i++) add(BEAST, ball(.8 + r() * .8), bSpot, (r() - .5) * 20, 9 + r() * 4, -5 - r() * 3); }
+const bEyes = [-1, 1].map((s) => { const g = group(BEAST, s * 5.4, 7.5, -8.6); add(g, ball(2.6, { shade: 0 }), glowing('#ffe14a', 1.8)); const p = add(g, ball(1, { shade: 0 }), glowing('#0a0614', 1), 0, 0, -2.0); p.scale.set(.55, 2, .9); return g; });
+const ARMS = Array.from({ length: 6 }, (_, i) => { const g = group(SEA), s = i < 3 ? -1 : 1, k = i % 3; g.at = [s * (15 + k * 8), 46 + k * 7 - (k === 2 ? 14 : 0), s]; g.seg = Array.from({ length: 18 }, (_, j) => { const b = add(g, ball(1.9 - j * .09), j % 3 ? bSkin : bSpot); return b; }); return g; });
+function armUpdate(t, up) { ARMS.forEach((g, i) => { const [x, z, s] = g.at; let px = x, py = -6, a = Math.PI / 2; g.seg.forEach((b, j) => { b.position.set(px, py + (up - 1) * 24, z); a += s * (.05 + .012 * j) * (1 + .5 * Math.sin(t * 2.2 + i)) + .05 * Math.sin(t * 3 + i * 2 + j * .5); px += Math.cos(a) * 1.75; py += Math.sin(a) * 1.75; }); }); }
+// rain and lightning
+const RN = 700, rainPos = new Float32Array(RN * 6), rainGeo = new THREE.BufferGeometry(); rainGeo.setAttribute('position', new THREE.BufferAttribute(rainPos, 3)); const rainM = new THREE.LineSegments(rainGeo, new THREE.LineBasicMaterial({ color: '#a8d4f0', transparent: true, opacity: .5, fog: false })); rainM.frustumCulled = false; SEA.add(rainM);
+const rainB = (() => { const r = rng(77); return Array.from({ length: RN }, () => [r() * 44 - 22, r() * 34, r() * 44 - 22]); })();
+function rainUpdate(t, cx, cy, cz) { rainB.forEach(([x, y, z], i) => { const yy = ((y - t * 46) % 34 + 34) % 34; rainPos.set([cx + x + yy * .12, cy - 14 + yy, cz + z, cx + x + yy * .12 + .16, cy - 14 + yy + 1.3, cz + z], i * 6); }); rainGeo.attributes.position.needsUpdate = true; }
+const bolt = group(SEA, 0, 0, 105), boltM = new THREE.MeshBasicMaterial({ color: '#f4fbff', fog: false }); { const r = rng(12); for (const [x0, y1] of [[-22, 0], [26, 0]]) { let x = x0, y = 62; while (y > y1) { const nx = x + (r() - .5) * 11, ny = y - 5 - r() * 5, l = Math.hypot(nx - x, ny - y); const m = new THREE.Mesh(new THREE.BoxGeometry(.7, l + .4, .7), boltM); m.position.set((x + nx) / 2, (y + ny) / 2, 0); m.rotation.z = -Math.atan2(nx - x, ny - y); bolt.add(m); x = nx; y = ny; } } }
+const storm = add(scene, new THREE.SphereGeometry(230, 24, 16), new THREE.MeshBasicMaterial({ side: THREE.BackSide, fog: false, depthWrite: false, map: paint(8, 256, (c) => { const g = c.createLinearGradient(0, 0, 0, 256); g.addColorStop(0, '#0b1230'); g.addColorStop(.35, '#25386a'); g.addColorStop(.5, '#6a7fa8'); g.addColorStop(.56, '#2a4a66'); g.addColorStop(1, '#12283c'); c.fillStyle = g; c.fillRect(0, 0, 8, 256); }) })); storm.castShadow = false; storm.renderOrder = -2;
+const lantern = group(kid.elbowR, 0, -1.25, .1); add(lantern, tube(.05, .5), '#2b2f3d', 0, -.2, 0); add(lantern, block(.62, .12, .62, { r: .03 }), '#2b2f3d', 0, -.45, 0); add(lantern, block(.46, .7, .46, { r: .05 }), glowing('#ffc04a', 2.8), 0, -.85, 0); add(lantern, block(.62, .12, .62, { r: .03 }), '#2b2f3d', 0, -1.25, 0);
+// the eye outside the cafeteria window in the last shot
+const winEye = group(CAF, 16.5, 6.6, 1); winEye.rotation.y = -90 * D; add(winEye, new THREE.PlaneGeometry(3.5, 4.4), new THREE.MeshBasicMaterial({ color: '#0c1024' }), 0, 0, -.1); const lidEye = group(winEye); { const e = add(lidEye, once('eyeD', () => new THREE.CircleGeometry(1.6, 40)), new THREE.MeshBasicMaterial({ color: '#ffe14a' })); const p = add(lidEye, once('eyeP', () => new THREE.CircleGeometry(1, 30)), new THREE.MeshBasicMaterial({ color: '#0a0614' }), 0, 0, .03); p.scale.set(.3, 1.3, 1); e.castShadow = p.castShadow = false; }
+
+// Derek has backed away behind the table line by now, so he doesn't touch Crumbs
+const M = (i) => DROP + i * 2 * BEAT, SPOKE = LS(14), EYE = LE(14) + .35;
+const m = (i, a, b, o = {}) => ({ t0: M(i), sea: i, low: true, close: true, cam: [[M(i), ...a], [M(i + 1), ...b]], ...o });
+SHOTS.push(
+  { t0: CUT, sea: -2, low: true, close: true, cam: [[CUT, .5, 14.4, 4.1, 0, 14.6, 0], [L(11), .3, 14.4, 3.5, 0, 14.6, 0]] },                     // Rook Stormwhistle
+  { t0: L(11) + .2, sea: -1, low: true, close: true, cam: [[L(11) + .2, 5.5, 12.2, 12, -1.6, 13.4, 0], [DROP, 4.8, 12.2, 10.6, -1.4, 13.4, 0]] }, // keeper of the last light
+  m(0, [3.4, 17.5, -13, 2.2, 14.5, 20], [3, 17.3, -11, 2, 14.5, 20]),                 // from behind: lightning over the sea
+  m(1, [10, 4.5, 11, 0, 4, 32], [8, 4.5, 12, 0, 4, 32]),                  // the little boats in the waves
+  m(2, [7, 13.4, 9, 0, 13, -2], [7, 13.4, 11, 0, 13, 1]),                 // running with the lantern
+  m(3, [0, 8, 22, 0, 9, 60], [0, 8, 27, 0, 9, 60]),                       // two eyes open
+  m(4, [16, 7, 14, 0, 13, 52], [13, 7, 17, 0, 14, 52]),                   // the arms come up
+  m(5, [2.4, 12, 7.4, .4, 14.6, 0], [1.8, 12, 6.4, .4, 15, 0]),           // lantern up
+  m(6, [6, 21, 9, -9, 28, -11], [4, 22, 6, -9, 29.5, -11]),               // the big light turns on
+  m(7, [-3, 21, -20, 0, 12, 46], [-2, 20, -17, 0, 12, 46]),               // the beam hits it
+  m(8, [0, 38, -4, 0, 2, 32], [0, 34, 0, 0, 2, 34]),                      // every boat lights up
+  m(9, [1.4, 13, 7.5, 0, 14.4, 0], [.6, 13.6, 4.6, 0, 14.7, 0]),          // Rook
+  { t0: BACK, epi: true, cam: [[BACK, 0, 9.8, 10.2, 0, 4.4, -4], [L(13), 0, 9.4, 9.4, 0, 4.4, -4]] },                                              // back in the cafeteria, dead silent
+  { t0: L(13), epi: true, close: true, cam: [[L(13), 2.3, 6.2, 2.6, 2.8, 4.9, -4.9], [L(14) + .3, 2.3, 6.1, 2.0, 2.8, 4.9, -4.9]] },                 // Derek: keep the chair
+  { t0: L(14) + .3, epi: true, low: true, close: true, cam: [[L(14) + .3, -5.2, 6.9, .2, 0, 6.7, -.4], [EYE - .1, -4.6, 6.9, .2, 0, 6.7, -.4]] },  // he looks at the window
+  { t0: EYE - .1, epi: true, low: true, close: true, cam: [[EYE - .1, -5, 8.6, -5.6, 9, 6.5, .6], [END, 7.5, 7.2, -1.6, 15, 6.6, 1]] },              // what's outside it
+);
 
 function update(t) {
   const sit = (k, x, z, s, more = {}) => pose(k, { ...POSES.sit(t, s), x, y: -.32, z, yaw: 0, ...more });
@@ -144,6 +203,14 @@ function update(t) {
   if (t < SAT) { const q = clamp((t - L(4) - .1) / (SAT - L(4))), r = POSES.run(t * 8.2); pose(kid, { ...r, legL: r.legL.map((v) => v * .55), legR: r.legR.map((v) => v * .55), armL: [r.armL[0] * .4, 8, 12], armR: [r.armR[0] * .4, 8, 12], lean: 2, twist: 4, head: [0, 0, 0], x: 11, z: lerp(-16.4, -8.4, q), yaw: 0, face: 'smile' }); }
   else if (t < STOOD + .1) { const chew = t > ATE; pose(kid, { ...POSES.sit(t), x: 0, y: -.45, z: -2.45, yaw: 0, face: chew && t < LEAN ? (Math.floor(t * 7) % 2 ? 'smile' : 'yell') : 'smile', armR: chew && t < LEAN ? [118, -14, 62 + 18 * Math.sin(t * 9)] : [42, 2, 34], head: [0, t > LEAN && t < QUIET ? 38 : 0, 0] }); }
   else { const u = smooth(STOOD + .1, STOOD + .65, t); pose(kid, { ...mix({ ...POSES.sit(t), y: -.45 }, { ...POSES.stand(t) }, u), air: u < .5, x: 0, y: lerp(-.45, 2.55, smooth(0, .7, u)), z: lerp(-2.45, -.5, smooth(.45, 1, u)), yaw: 0, head: [t > L(9) ? -4 : 6, 0, 0], face: t > LS(9) ? (Math.floor(t * 7) % 2 ? 'go' : 'focus') : 'focus' }); }
+  // ----- the edit and the ending
+  const S = t >= CUT && t < BACK, epi = t >= BACK; lantern.visible = S;
+  if (S) { const i = Math.floor((t - DROP) / (2 * BEAT)), q = clamp((t - M(2)) / .96);
+    if (i === 2 && t > DROP) pose(kid, { ...POSES.run(t * 15), x: SX, y: 10.2, z: lerp(-5, 1.2, q), yaw: 0, face: 'go' });
+    else pose(kid, { ...POSES.stand(t), x: SX, y: 10, z: 0, yaw: i === 0 && t > DROP ? 0 : 0, armR: t > DROP && (i === 5 || i === 7 || i >= 8) ? [i === 5 ? lerp(40, 168, smooth(M(5), M(5) + .3, t)) : 168, 10, 4] : [14, 12, 10], armL: [-8, 14, 12], lean: -2, face: t < DROP ? (t > LS(10) && t < LE(10) || t > LS(11) && t < LE(11) ? (Math.floor(t * 7) % 2 ? 'go' : 'focus') : 'focus') : i === 5 || i === 9 ? 'go' : 'focus' }); }
+  if (epi) { pose(kid, { ...POSES.stand(t), x: 0, y: 2.55, z: -.5, yaw: lerp(0, t > EYE - .1 ? 90 : -90, smooth(L(14) - .1, L(14) + .25, t)), face: t > SPOKE && t < LE(14) ? (Math.floor(t * 7) % 2 ? 'smile' : 'go') : 'focus' });
+    pose(derek, { ...POSES.stand(t), x: 2.9, z: -4.9, yaw: t < L(13) ? -58 : -18, lean: -6, face: t > LS(13) && t < LE(13) ? (Math.floor(t * 8) % 2 ? 'worry' : 'yell') : 'scared', ...(t < L(13) ? { armL: [70, -8, 50], armR: [70, -8, 50] } : { armL: [26, 14, 40], armR: [26, 14, 40] }) }); }
+  winEye.visible = t >= EYE; lidEye.scale.y = Math.max(.02, smooth(EYE + .25, EYE + .5, t)) * (t > EYE + 1.15 && t < EYE + 1.27 ? .08 : 1); lidEye.position.x = .35 * smooth(EYE + 1.4, EYE + 1.6, t);
   oneFry.visible = t > ATE && t < LEAN; throne.visible = t >= L(3); tableFries.position.x = t > SAT ? -1.5 : t < L(1) ? 2.3 : 0; tableFries.visible = t < FRY - .1 ? t < L(1) : t >= L(3) && t < STOOD;
   tKid(t >= NAP && t < QUIET ? t - NAP : 0);
   // the room: chatting, then every head turns
@@ -151,16 +218,30 @@ function update(t) {
 }
 const chairUp = PROPS.chair(CAF, 1.2, -2.0, 0, '#3a6fc0'); chairUp.position.y = 6.5; chairUp.visible = false;
 
+const flash = overlay('#eaf6ff');
 function renderAt(t) {
-  const shot = shotAt(SHOTS, t), last = smooth(L(9) - .3, LS(9), t);
-  setLook({ ...DAY_LOOK, sky: '#ffe9c0', sun: lerp(1.5, .9, last), hemi: lerp(.95, .5, last), at: [0, 0, -4], shadow: [-20, 20, 24, -22] }); scene.fog = null;
+  const shot = shotAt(SHOTS, t), S = shot.sea !== undefined, last = t < CUT ? smooth(L(9) - .3, LS(9), t) : 0;
+  CAF.children.forEach((o) => { if (o !== kid.root) { if (S && o.wasOn === undefined) { o.wasOn = o.visible; o.visible = false; } else if (!S && o.wasOn !== undefined) { o.visible = o.wasOn; delete o.wasOn; } } });
+  SEA.visible = storm.visible = S;
+  const beat = S && t > DROP ? (t - DROP) % (2 * BEAT) : 9, out = shot.epi ? smooth(EYE - .1, EYE + .3, t) : 0;   // out = the daylight goes away
+  const strike = S ? Math.max(shot.sea === 0 || shot.sea === 9 || shot.sea === -2 ? Math.exp(-(t - shot.t0) * 6) : 0, shot.sea === 4 ? Math.exp(-Math.abs(t - shot.t0 - .5) * 12) : 0) : 0;
+  if (S) { setLook({ sky: '#25386a', sun: .42 + 1.5 * strike, hemi: .5 + .4 * strike, sunColor: '#bcd4ff', ground: '#24405a', at: [SX, 0, 0], shadow: [-24, 24, 34, -24] }); scene.fog = new THREE.Fog('#3a5478', 45, 170); }
+  else { setLook({ ...DAY_LOOK, sky: '#ffe9c0', sun: lerp(lerp(1.5, .9, last), .25, out), hemi: lerp(lerp(.95, .5, last), .3, out), at: [0, 0, -4], shadow: [-20, 20, 24, -22] }); scene.fog = null; }
   update(t);
-  const c = camFrom(shot.cam, t); let sh = shot.opener ? openerShake(t) : [0, 0, 0, 1];
-  for (const h of [CH2 + .55, STOOD + .65]) if (t > h && t < h + .35) { const a = 1 - (t - h) / .35; sh = [.14 * a * Math.sin(t * 61), .14 * a * Math.sin(t * 47), 0, 1]; }
+  if (S) { const lit = t >= M(6), up = smooth(M(4) - .1, M(4) + .9, t), open = smooth(M(3) + .15, M(3) + .4, t);
+    seaUpdate(t); armUpdate(t, up); BEAST.visible = t >= M(3); BEAST.position.y = -2 + .8 * Math.sin(t * 2); bEyes.forEach((e) => { e.scale.y = Math.max(.03, open) * (shot.sea === 7 ? .45 : 1); }); ARMS.forEach((g) => { g.visible = t >= M(4); });
+    BOATS.forEach((b) => { const [x, z, ph] = b.p; b.position.set(x, wave(x, z, t) + .1, z); b.rotation.set(.16 * Math.sin(t * 2.4 + ph), ph * .3, .2 * Math.sin(t * 2 + ph)); b.visible = shot.sea !== 3; b.lan.visible = t < DROP || shot.sea !== 8 || t > M(8) + .12 + (z - 18) * .012; });
+    beamMat.opacity = lit ? .3 : t < DROP ? .14 : .04; lampL.intensity = lit ? 34 : 14; lampRoom.scale.setScalar(shot.sea === 6 ? 1 + .25 * Math.exp(-beat * 5) : 1);
+    beams.rotation.y = shot.sea === 7 || shot.sea === 8 ? lerp(-.5, .12, smooth(shot.t0, shot.t0 + .4, t)) : t * 1.3; beams.rotation.x = shot.sea === 7 ? .3 : .06; bolt.visible = strike > .15 && shot.sea >= 0; }
+  const c = camFrom(shot.cam, t).map((v, i) => S && i % 3 === 0 ? v + SX : v); let sh = shot.opener ? openerShake(t) : [0, 0, 0, 1];
+  for (const h of [CH2 + .55, STOOD + .65, EYE + .3, ...(S && t > DROP ? [shot.t0] : [])]) if (t > h && t < h + .35) { const a = 1 - (t - h) / .35; sh = [.14 * a * Math.sin(t * 61), .14 * a * Math.sin(t * 47), 0, 1]; }
   camera.userData.close = !!shot.close; camera.userData.low = !!shot.low;
   camera.position.set(c[0] + sh[0], c[1] + sh[1], c[5] + (c[2] - c[5]) * sh[3]); camera.lookAt(c[3], c[4] + sh[1] * .5, c[5]);
-  camera.zoom = 1; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
-  stage.render(); caps.forEach((f) => f(t)); dark(.22 * last + .25 * smooth(VO - .35, VO, t)); setBars(smooth(LS(9), VO - .08, t)); black(t >= VO - .02 ? 1 : 0);
+  camera.zoom = beat < 1 ? 1 + .14 * Math.exp(-beat * 9) + .05 * Math.exp(-Math.abs(beat - BEAT) * 14) * (beat > BEAT ? 1 : 0) : 1; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+  if (S) { rainUpdate(t, camera.position.x - SX, camera.position.y, camera.position.z); storm.position.copy(camera.position); }
+  stage.render(); caps.forEach((f) => f(t)); dark(t < CUT ? .22 * last + .25 * smooth(VO - .35, VO, t) : .3 * out);
+  setBars(t < CUT ? smooth(LS(9), VO - .08, t) : S ? 1 - smooth(DROP - .02, DROP + .16, t) : 0);          // the window bursts open on the drop
+  flash(S ? Math.min(.8, .55 * strike + (t > DROP ? .35 * Math.exp(-beat * 16) : 0)) : 0); black(t > END - .12 ? 1 : 0);
 }
 window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
 renderAt(window.__hfThreeTime || 0);
