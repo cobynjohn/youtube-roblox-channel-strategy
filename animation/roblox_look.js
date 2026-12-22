@@ -22,6 +22,7 @@ if (ROBLOX_LOOK) {
     sideeye: { e: 'oval', m: 'side', look: -26 }, awkward: { e: 'oval', m: 'flat', b: 'worry', look: -26 },
     dizzy: { e: 'x', m: 'o' }, stare: { e: 'big', m: 'flat' }, creep: { e: 'dot', m: 'grin' }, cold: { e: 'shut', m: 'flat' },
     cry: { e: 'oval', m: 'wavy', b: 'worry', tears: true }, sad: { e: 'oval', m: 'frown', b: 'worry' },
+    plead: { e: 'oval', m: 'o', b: 'worry', tears: true }, vow: { e: 'oval', m: 'flat', b: 'angry', tears: true },
   };
   faceTexture = function (name, o = {}) {
     return once('rf' + name + JSON.stringify(o), () => paint(640, 360, (g) => {

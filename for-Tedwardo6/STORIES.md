@@ -24,6 +24,14 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | [My Whole Town Voted To Forget Me](../stories/forget-vote/story.md) | Conspiracy | a kid nobody remembers and Juno with inky hands | The friend is lost (sad) |
 | [They Built A Statue Of Me... Dated Tomorrow](../stories/statue-tomorrow/story.md) | Unwilling hero | a kid in a bath helmet and his bully | A happy ending, then a whole-town puzzle |
 
+## Edits (a Roblox story that cuts to film clips)
+
+| Story | Kind | Lead | Ending |
+| --- | --- | --- | --- |
+| The Last Egg ([lines](../stories/last-egg/lines.json)) | A pet taken away, sad | Wren, a GIRL with short red hair, and Biscuit the baby dragon | "I'll find you. I promise." then our cut of the free film Sintel |
+
+Films we're allowed to use for the next ones: [FREE-FILMS.md](../docs/FREE-FILMS.md).
+
 ## Already made in 2D
 
 I Knocked Back, I Returned My Brother and The School Leaves Without You (the three drafts that used to be on this page). Their Part 2 plans, not made yet:

@@ -189,6 +189,15 @@ Seen in the closer look and NOT used yet, so try these next:
 - Dissolves of about 5 frames between calm shots, hard cuts for jokes.
 - Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.
 
+### The Last Egg + Sintel (Dec 21 2026), first hands-off edit, not posted
+- Person asked for edits they don't have to find clips for. 19.4 s story, then 28.2 s of our own cut of Sintel, an open film that allows reuse with credit (47.6 s). Sources and license terms for more: `docs/FREE-FILMS.md`.
+- Wren has short red hair and a baby dragon so the cut lands on the film's girl holding hers. The story's black bars close to the 1080x1080 window the film plays in.
+- New tools: `animation/tools/film_edit.py` (shot list in beats, zoom hits, cross-fades, credit line, music and effects) and `animation/tools/story_mix.py` (reads the `sfx.json` format).
+- New reusable parts in `animation/egg1_scene.js`: `dragon()` (baby or giant), `egg()`, `knitHat()`, `duck()`, `turtle()`, the egg-stand square with blossom trees, a night bedroom, a giant sneaker. New faces `plead` and `vow` (talking and determined, with tears) in `roblox_look.js`.
+- Shots counted in beats made the cut quick: 1 beat for feelings, half a beat for action. Dark cave shots needed `lift` 0.72 to read on a phone. Speed 1.25 makes a 24 fps film smooth at 30.
+- Glitch check: only the turtle in front of Rosie is left, on purpose. Ground 1 unit thick shows up as false "inside ... size 58.0x1.0" lines.
+- Render: 3 minutes for the story, about 3 to join. Nobody has listened to the mix yet; levels measured at -14.3 LUFS.
+
 ### Seven Upgrades + Cyberpunk: Edgerunners edit (Dec 21 2026), bait and switch, not posted
 - New format from the person's example TikTok: a normal Roblox story, a new character halfway through, he says "My name is..." and it cuts to an anime edit the person supplied. 16.9 s of story, then 29.3 s of edit (46.2 s).
 - `animation/tools/blend_edit.py` joins them. The edit's picture and sound stay in their original sync, the song sits low under the last word and jumps to full level when he stops talking, and the last story frames smear and fade into the edit's own black opening. The edit is shown whole with its creator's watermark, over a dim blurred copy of itself. Cut the edit just before TikTok's end card, which has a loud sound.
