@@ -13,7 +13,7 @@ def word(w, n=1):
             n -= 1
             if n == 0: return x['t']
     raise SystemExit(f'word not found: {w} #{n}')
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{M}/mystery-bed-roblox-story-bg.mp3', '-af', 'loudnorm=I=-12:TP=-1.5', '-ar', '48000', '-ac', '1', f'{out}/music.wav'], check=True)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f"{M}/{cfg.get('bed', 'mystery-bed-roblox-story-bg.mp3')}", '-af', 'loudnorm=I=-12:TP=-1.5', '-ar', '48000', '-ac', '1', f'{out}/music.wav'], check=True)
 def save(name, y): p = f'{out}/sfx_{name}.wav'; sf.write(p, (y / (np.abs(y).max() + 1e-9) * .9).astype(np.float32), SR); return p
 def cut(path, a, b):
     p = f'{out}/{os.path.basename(path)}.wav'
