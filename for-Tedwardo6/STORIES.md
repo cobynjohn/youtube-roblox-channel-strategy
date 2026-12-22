@@ -33,6 +33,11 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | --- | --- | --- | --- |
 | The Last Egg ([lines](../stories/last-egg/lines.json)) | A pet taken away, sad | Wren, a GIRL with short red hair, and Biscuit the baby dragon | "I'll find you. I promise." then our cut of the free film Sintel |
 
+| Waiting For The Bus ([lines](../stories/waiting-for-the-bus/lines.json)) | A friend with a secret, sad | A boy who plays piano for pigeons, and a girl in yellow | "I only told one lie." then a clip Cobyn finds |
+| One Hour ([lines](../stories/one-hour/lines.json)) | Time runs differently, sad | A sister who grows old, and her brother in a washing machine rocket | "I was only gone an hour." then a clip Cobyn finds |
+| Walkie Talkie ([lines](../stories/walkie-talkie/lines.json)) | Two kids in different seasons, sad | A boy in a snowy village, and a girl on the same bridge in summer | "Wait! What's your name?" then a clip Cobyn finds |
+| The Rock Had Toes ([lines](../stories/rock-with-toes/lines.json)) | Funny, then huge | A GIRL with black braids and her dog Pickle, at summer camp | "And the rock lifted its foot." then our cut of the free film Spring |
+
 Films we're allowed to use for the next ones: [FREE-FILMS.md](../docs/FREE-FILMS.md).
 
 ## Already made in 2D
