@@ -1,5 +1,5 @@
 # Generic sound builder for Studio episodes (Dec 21 2026). Reads <story>/sfx.json:
-#   {"opener_claps": true, "huss_after": "night", "almost_after": ["i", 1],
+#   {"opener_claps": true, "music_until": 16.1, "huss_after": "night", "almost_after": ["i", 1],
 #    "events": [["word", n, offset_s, "sfx_name", variant, gain, max_len_s], ...]}
 # Real recorded SFX only (lib/sfxlib.py). Writes <out>/music.wav, sfx_*.wav, events.json, then mix_final.wav (-14 LUFS).
 # python3 episode_audio.py stories/<name> <outdir> <total_sec>
@@ -14,6 +14,8 @@ def word(w, n=1):
             if n == 0: return x['t']
     raise SystemExit(f'word not found: {w} #{n}')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{M}/mystery-bed-roblox-story-bg.mp3', '-af', 'loudnorm=I=-12:TP=-1.5', '-ar', '48000', '-ac', '1', f'{out}/music.wav'], check=True)
+if cfg.get('music_until'):   # the bed stops dead here (for a held silence)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{out}/music.wav', '-af', f"afade=t=out:st={cfg['music_until']}:d=0.15", f'{out}/m2.wav'], check=True); os.replace(f'{out}/m2.wav', f'{out}/music.wav')
 def save(name, y): p = f'{out}/sfx_{name}.wav'; sf.write(p, (y / (np.abs(y).max() + 1e-9) * .9).astype(np.float32), SR); return p
 def cut(path, a, b):
     p = f'{out}/{os.path.basename(path)}.wav'

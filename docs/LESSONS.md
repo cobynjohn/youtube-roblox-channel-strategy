@@ -189,6 +189,14 @@ Seen in the closer look and NOT used yet, so try these next:
 - Dissolves of about 5 frames between calm shots, hard cuts for jokes.
 - Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.
 
+### Seven Upgrades, version 2 (Dec 21 2026): original lead, sad switch, our own edit
+- The new kid is now Sev, our own character (copper curls, teal coat, brass limbs, seven lamps in his chest). The first draft copied a show character. For any "edit" of a show, animate original characters and an original story; real show characters only appear in footage the person supplies.
+- Person: "more dramatic", "very sad", no "My name is", end on "I'm special." The switch: classroom goes dark, music stops dead (`music_until` in sfx.json), two heartbeats, his lights go out, black, then the song.
+- Our own edit: `animation/lamps1_scene.js`, 29.3 s cut to 125 BPM. A storm blacks out the town, he gives his lamps away to relight it, the last goes to Wren. Reusable: neon street with `setPower()` blackouts, flower hill at sunset or night, fuse boxes, lantern, kite.
+- Kids sitting side by side need about 5.8 units between them (arms rest wide). `collide.js` passes on both scenes.
+- Person (Dec 21): posts of these edits must not mention the show in the title, caption or hashtags, so the switch is a surprise. Put a short edit credit at the end.
+- Posted: YouTube youtube.com/shorts/21r36IfeuMY and TikTok 7721933878834777358 (Sev story + the supplied edit). Our own edit is not posted.
+
 ### Three sad story halves and the camp rock (Dec 21 2026), not posted
 - Person: "Great and some that might be good for unexpected edits". Three story halves with an open end for a clip the person finds: `waiting-for-the-bus` (21.1 s, "I only told one lie", for Your Lie in April), `one-hour` (21.4 s, "I was only gone an hour", for Interstellar), `walkie-talkie` (22.5 s, "Wait! What's your name?", for Your Name). One complete edit: `rock-with-toes` (13.9 s story, then 28.5 s of our own cut of the free film Spring).
 - `animation/story_kit.js` is new: put `KIT: story` in a scene's first line and it brings outfits, captions, string lights, sky domes, trees, rain/leaves/snow and `runScene()`, which does the camera, looks, shakes and the slow ending where colour drains and black bars close. A new scene is now about 100 lines.
