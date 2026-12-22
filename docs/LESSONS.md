@@ -253,3 +253,12 @@ Seen in the closer look and NOT used yet, so try these next:
 - Nobody has listened to the mixes yet, only levels were measured.
 - A slide-in draws the next shot a few frames before its start time, so anything picked by `Math.floor((t - start) / x)` must be clamped to 0 or the render crashes.
 - Text on screen that carries the twist needs to be complete about 0.5 s before the cut, and the cut after it shouldn't be the zoom one.
+
+### Three more 2D stories: crayon, western poster, oil paint (Dec 21 2026)
+- bad-drawings (54 s), never-blink (61 s), moon-flashlight (59 s). New styles: `crayon`, `west`, `paint`.
+- Put the twist on screen from the first frame and let the characters ignore it. In never-blink the creature is behind the saloon in every street shot, and viewers can spot it before anyone in the story does.
+- Set up a code early and pay it off at the end. In moon-flashlight, "one long flash means come get me" is said at 6 seconds and used by the whole sky at 55.
+- `paint`: long strokes turn faces to mush. Strokes 13 px long and 4 px wide, mixed about half with the clean picture, keep the eyes readable.
+- `person()` with `noArms` has no hands, so `held` crashes. Draw the arm and the held thing yourself (see `maxJ`). `mouth: 'none'` now draws no mouth.
+- Cowboy hats: `cow()` in `never-blink_scene.js` puts a hat on anybody. Don't combine it with curly dark hair and a dark hat.
+- When something big moves in front of the characters in the last shot, move it away before the end so the last frame shows the scary part.

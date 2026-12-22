@@ -32,6 +32,9 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | [In This Town, Sorry Really Works](../stories/sorry-works/story.md) | Family secret, and somebody paying for you | Sam, green jacket and spiky hair, and Mom in a pink dotted top | Something enormous behind the sky says sorry too, and its glasses fall on the town |
 | [I Built A Robot Me To Eat Dinner With My Dad](../stories/robot-dinner/story.md) | Comedy about a dad and daughter who don't know how to talk | Dot, ponytail and a star shirt (every line is the girl voice), and Dad with a mustache | The copies lock them out and pull down the shade |
 | [Every Year We Send The Dragon One Kid](../stories/dragon-reader/story.md) | Fairy tale quest that turns kind | Pip in a cooking-pot helmet with a wooden spoon, and his sister Rose with red hair | The mountain in every shot is his mother, and she stands up |
+| [My Sister's Drawings Come True. She's Bad At Drawing.](../stories/bad-drawings/story.md) | Brother and sister comedy, then guilt | Max, spiky hair and a blue striped shirt, and his little sister June with a pink bow | The whole room is a drawing, and a huge hand draws a dark door behind them |
+| [Whoever Blinks First Has To Leave Town](../stories/never-blink/story.md) | Western comedy with a creature hiding in plain sight | Wyatt, red vest and a brown cowboy hat, and Sheriff Boone with a white mustache | He has to blink, and the thing behind the saloon is waiting for it |
+| [My Best Friend Moved To The Moon](../stories/moon-flashlight/story.md) | Friendship across a long way, sad then warm | Mia, curly hair and an orange coat (every line is the girl voice), her frog, and her friend on the moon | Every star asks to be picked up, so she starts building a rocket (wonder) |
 
 ## Already made in 2D
 

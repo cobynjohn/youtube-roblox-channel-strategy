@@ -1,0 +1,74 @@
+[
+ {
+  "say": "In this town, we settle everything with a staring contest. And whoever blinks first has to leave town. Forever.",
+  "pause": 0.2
+ },
+ {
+  "say": "Who gets the last biscuit? Staring contest. Whose cow is this? Staring contest. The cow won.",
+  "pause": 1.05
+ },
+ {
+  "say": "My dad lost last spring. He got one speck of dust in his eye. Now he waves at me from the other side of the river.",
+  "pause": 0.35
+ },
+ {
+  "say": "So I went to the sheriff, to change the rule. And he said, only the champion can change the rule. And he was the champion.",
+  "pause": 0.3
+ },
+ {
+  "say": "Sheriff Boone hasn't blinked in eleven years.",
+  "pause": 0.35
+ },
+ {
+  "say": "The whole town came to watch. And I asked them, does anybody else see that big thing behind the saloon? Everybody said, what big thing? So I let it go.",
+  "pause": 0.35
+ },
+ {
+  "say": "One minute. Two minutes. My eyes were on fire. His didn't even move.",
+  "pause": 0.35
+ },
+ {
+  "say": "So I leaned in really close. And I heard it.",
+  "pause": 0.35
+ },
+ {
+  "say": "Snoring.",
+  "pause": 0.4
+ },
+ {
+  "say": "His eyes were painted on. On his eyelids!",
+  "pause": 0.4
+ },
+ {
+  "say": "He woke up, and he whispered, please don't tell. I blinked the very first day. I have a little girl here.",
+  "pause": 0.35
+ },
+ {
+  "say": "And then the baker said, mine are painted too. And the barber. And the whole entire town.",
+  "pause": 0.4
+ },
+ {
+  "say": "So we tore up the rule. And my dad came running back across the river.",
+  "pause": 0.35
+ },
+ {
+  "say": "Then everybody opened their real eyes, for the first time in eleven years. And they looked behind the saloon.",
+  "pause": 0.45
+ },
+ {
+  "say": "Kid. How long has that been there?",
+  "pause": 0.45,
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ {
+  "say": "It's not moving. It's not blinking. And it's looking right at me.",
+  "pause": 0.45
+ },
+ {
+  "say": "And I really have to blink.",
+  "pause": 0.5,
+  "speed": 0.85,
+  "tail": 4.0
+ }
+]
