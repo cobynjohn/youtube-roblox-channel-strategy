@@ -22,6 +22,7 @@ Q = {
  'cash': 'cash register', 'typing': 'keyboard typing', 'zipper': 'zipper', 'click': 'click switch', 'lock': 'door lock key',
  'clap': 'single clap', 'ice_cream_truck': 'ice cream truck', 'sneeze': 'sneeze', 'snore': 'snoring', 'eat': 'eating chewing',
  'duck_quack': 'duck quack', 'gavel': 'gavel', 'boiling': 'boiling pot', 'spoon': 'spoon bowl',
+ 'goat': 'goat bleat', 'sleigh_bells': 'sleigh bells', 'ice_skate': 'ice skating', 'bike_bell': 'bicycle bell', 'glass_tap': 'glass tap', 'glass_squeak': 'glass squeak', 'metal_creak': 'metal creak groan', 'earthquake': 'earthquake rumble',
 }
 H = {'User-Agent': 'Mozilla/5.0'}
 def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=30).read()
