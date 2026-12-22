@@ -2,7 +2,7 @@
 
 For the hands-off "edit" format: our Roblox story, a last line that sets it up, then our own cut of a film. Everything here allows reuse on a channel that earns money. We don't pull normal movies, shows or other creators' edits.
 
-**Always:** keep the credit line in the caption, say the film was cropped and re-cut, and mute the film. A film's music often has its own, stricter license. Put free music under it instead (`music/` in the project folder has two public domain tracks).
+**Always:** put the credit line last in the caption (without naming the film, so the switch stays a surprise), show the film's name on screen after the switch, say the film was cropped and re-cut, and mute the film. A film's music often has its own, stricter license. Put free music under it instead (`music/` in the project folder has two public domain tracks).
 
 | Film | Good for | License (checked on) | Credit to paste |
 | --- | --- | --- | --- |
