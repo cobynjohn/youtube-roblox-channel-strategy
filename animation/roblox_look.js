@@ -40,8 +40,8 @@ if (ROBLOX_LOOK) {
         if (f.e === 'closed') line([[x - 18, y], [x, y + 10, x + 18, y]], 8);
         if (f.e === 'shut') line([[x + s * 18, y - 16], [x - s * 14, y], [x + s * 18, y + 16]], 9);
         if (f.e === 'x') { line([[x - 16, y - 18], [x + 16, y + 18]], 9); line([[x + 16, y - 18], [x - 16, y + 18]], 9); }
-        if (f.b === 'angry') line([[x - s * 26, y - 52], [x + s * 22, y - 40]], 8);
-        if (f.b === 'worry') line([[x - s * 26, y - 40], [x + s * 22, y - 54]], 8);
+        if (f.b === 'angry') line([[x - s * 26, y - 40], [x + s * 22, y - 54]], 8);   // inner end low = angry (Dec 21: these two were swapped)
+        if (f.b === 'worry') line([[x - s * 26, y - 54], [x + s * 22, y - 40]], 8);
         if (f.b === 'up') line([[x - 22, y - 56], [x, y - 64, x + 22, y - 56]], 8);
         if (f.tears) oval(x + s * 6, y + 46, 7, 14, 'rgba(110,190,255,.9)');
       }

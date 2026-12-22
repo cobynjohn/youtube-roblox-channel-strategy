@@ -188,3 +188,11 @@ Seen in the closer look and NOT used yet, so try these next:
 - Things close to the lens (barrel, rope, railing) in front of the characters, which gives flat drawings depth.
 - Dissolves of about 5 frames between calm shots, hard cuts for jokes.
 - Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.
+
+### "My name is..." edit intro (Dec 21 2026), not posted
+- New format from the person: a 15-25 s Roblox story, a new character arrives halfway and says "My name is", and it cuts to an edit they supply (here a Dune one). `animation/myname1_scene.js`, 17.8 s, original cafeteria story and characters. No squats-with-"In this town" line, because the story has to lead into the edit.
+- `animation/tools/bait_switch.py` joins the halves. How the cue was found: look at every frame around the cut for the first frame of the new caption, then a spectrogram of the edit's sound for the gap between the two voices. The edit's music fades in during that gap (0.24 s before the cut), under our character's last word, so the other film's voice is never heard.
+- Match cut: black bars close in during the last line until the picture is the same 1080x608 window the edit plays in. Works much better than a hard jump from full screen to a letterbox.
+- Fixed in `roblox_look.js`: the angry and worried eyebrows were swapped, so every "angry" face looked worried in the earlier Roblox-look videos.
+- Gotchas: cap brims hide faces from the raised camera, use hair instead. The random outfit kit adds headphones; this scene turns them off. Render about 1.1 s a frame, 4 workers, 2.5 minutes.
+- Nobody has listened to the mix yet; timing was checked from levels and stills.
