@@ -300,7 +300,7 @@ Seen in the closer look and NOT used yet, so try these next:
 - Cowboy hats: `cow()` in `never-blink_scene.js` puts a hat on anybody. Don't combine it with curly dark hair and a dark hat.
 - When something big moves in front of the characters in the last shot, move it away before the end so the last frame shows the scary part.
 
-### Never Dropped, version 2: one landing across the cut (Dec 21 2026), not posted, waiting for the person
+### Never Dropped, version 2: one landing across the cut (Dec 21 2026), POSTED on YouTube (Iao25nCsV-c) and TikTok; the person: "some of your finest work"
 - Person: the switch must be smooth, the character does something that instantly becomes the edit doing something. So watch the edit FIRST, find its action, then write the last story shot to lead into it.
 - She now falls away from the camera onto her back in a raked pile of leaves. The leaves burst at the lens, and the clip appears behind them on its own impact, 5 frames later, so two landings read as one. 31.2 s, clip from 17.1 s.
 - Our shot has its own setting, pose and camera angle; it does not copy the film's shot. What joins them is the timing, the downward motion and the leaves.
