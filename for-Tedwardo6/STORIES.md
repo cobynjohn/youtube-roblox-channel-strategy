@@ -1,6 +1,6 @@
 # Story scripts (Dec 21 2026)
 
-Twelve new scripts, built on what the most-liked story Shorts have in common ([story playbook](../docs/STORY-PLAYBOOK.md)). None is animated yet. Each page has the script, the setting and its decoration, a shot list, and how Part 2 starts. They're listed in the order to make them.
+Twelve new scripts, built on what the most-liked story Shorts have in common ([story playbook](../docs/STORY-PLAYBOOK.md)). The six 2D ones are animated (Dec 21). Each page has the script, the setting and its decoration, a shot list, and how Part 2 starts. They're listed in the order to make them.
 
 ## 3D, about 40 seconds
 

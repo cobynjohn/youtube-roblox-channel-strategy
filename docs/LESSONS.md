@@ -172,7 +172,7 @@ Tuned once against the top "In This Town" Shorts (5.2M, 9.2M and 17M views): bri
 - `build.py` and `frames.js` no longer need `/tmp/anim`: the font is in `animation/flat/fonts/` and Playwright comes from NODE_PATH.
 - Results: not posted.
 
-### Ten 2D stories, 50-60 s each (Dec 21 2026), not posted yet
+### Ten 2D stories, 50-60 s each (Dec 21 2026), scheduled for Dec 21, 4:20-7:40 PM Pacific
 - Seven town stories (returned-brother, school-leaves, feed-the-moon, shoes-decide, crossing-guard, call-yourself, baby-weather) and three that aren't (friend-quit, tomorrow-machine, five-forever). Each has a rule in the first line, the kid breaking it, a clue planted early that pays off, and an ending that opens a bigger problem.
 - New shared files: `animation/flat/town_kit.js` and `props_kit.js` (places, lights, props), `story_kit.js` (shots, camera moves, poses, close-up faces, weather; scenes start with `// KIT: toon,town,props,story`), and `animation/tools/toon_audio.py` (reads `stories/<k>/sfx.json`, so a new story needs no new sound script).
 - Render: about 1 to 1.5 minutes a video with 4 workers. Writing the scene is the slow part.
@@ -196,3 +196,13 @@ Seen in the closer look and NOT used yet, so try these next:
 - Gotchas: random scarves and headphones from `outfit()` look odd in summer, so pass `scarf: null` to switch both off. Seated kids need `y: -.4`.
 - Song tempo measured from the file: 125 BPM.
 - Not checked: nobody has listened to the mix yet, only levels were measured.
+
+### Six 2D stories in six art styles, 54-62 s each (Dec 21 2026)
+- Person: "too many of the videos are just so bland. They all look the same", then "They don't have to be cartoon 2D. It can be any type of 2D." So each video now has its own art style, setting, cast and ending: pets-pick-you (painted storybook), sister-dollar (pixel art), laugh-float (cut paper), lost-and-found (chalk on a blackboard), forget-vote (black, white and red), statue-tomorrow (superhero comic with panels).
+- New shared files: `animation/flat/style_kit.js` (call `setStyle('story'|'pixel'|'paper'|'chalk'|'noir'|'comic')` on the scene's second line; load it last in the KIT line) and `decor_kit.js` (shops, lanterns, flags, bulbs, lampposts, flowers, fountain, carts, balloons, falling leaves, animals). New ways to change scene in `town_kit.js`: 'e' (blackboard eraser), 'i' (old-film circle), 'x' (slanted comic edge).
+- Hand-made styles look right at 12-15 drawings a second; words and sound stay at 30.
+- Chalk: colour everything at 56% and big flat areas at 11%, or the whole picture turns to mud. Black and white: keep one red thing on the lead so viewers can find them.
+- Comic panels: `panel()` in `statue-tomorrow_scene.js`. Its camera centre is y 1080, not 960, or heads get cut off.
+- Big comic words: keep "WHAM!" at size 250 or less for the frame width; captions longer than 10 letters shouldn't be highlighted (highlighted words are bigger and get cut off).
+- Render: 2-3 minutes a video. Files are capped at 9 Mbit/s so they stay under GitHub's 100 MB upload limit.
+- Not checked: nobody has listened to the mixes yet, only the levels were measured (about -14.4 LUFS).
