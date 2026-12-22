@@ -197,6 +197,24 @@ Seen in the closer look and NOT used yet, so try these next:
 - Person (Dec 21): posts of these edits must not mention the show in the title, caption or hashtags, so the switch is a surprise. Put a short edit credit at the end.
 - Posted: YouTube youtube.com/shorts/21r36IfeuMY and TikTok 7721933878834777358 (Sev story + the supplied edit). Our own edit is not posted.
 
+### Three sad story halves and the camp rock (Dec 21 2026), not posted
+- Person: "Great and some that might be good for unexpected edits". Three story halves with an open end for a clip the person finds: `waiting-for-the-bus` (21.1 s, "I only told one lie", for Your Lie in April), `one-hour` (21.4 s, "I was only gone an hour", for Interstellar), `walkie-talkie` (22.5 s, "Wait! What's your name?", for Your Name). One complete edit: `rock-with-toes` (13.9 s story, then 28.5 s of our own cut of the free film Spring).
+- `animation/story_kit.js` is new: put `KIT: story` in a scene's first line and it brings outfits, captions, string lights, sky domes, trees, rain/leaves/snow and `runScene()`, which does the camera, looks, shakes and the slow ending where colour drains and black bars close. A new scene is now about 100 lines.
+- What reads best: one object that carries the time (cake slices piling up, 1 to 27), the same framing twice with one thing changed (green summer bridge, then the snowy one), and an old character who keeps the same shirt and flower at every age.
+- `story_mix.py` takes `"music"` and `"bed"`, so sad stories use `sad-piano-cc0.mp3`. It also runs in seconds now, not minutes.
+- Gotchas: scene names `H`, `W`, `L`, `LE` are taken. Count words before using `WT('the', 4)`. Day ground colours need to be darker than you think or they blow out. Things held at chest height hide mouths, so keep them near the belly.
+- For film edits, find the film's own cuts near each shot (`select='gt(scene,0.08)'` on a few seconds) so no shot jumps halfway.
+- Nobody has listened to the mixes yet; levels are about -15 LUFS on the three halves.
+
+### The Last Egg + Sintel (Dec 21 2026), first hands-off edit, not posted
+- Person asked for edits they don't have to find clips for. 19.4 s story, then 28.2 s of our own cut of Sintel, an open film that allows reuse with credit (47.6 s). Sources and license terms for more: `docs/FREE-FILMS.md`.
+- Wren has short red hair and a baby dragon so the cut lands on the film's girl holding hers. The story's black bars close to the 1080x1080 window the film plays in.
+- New tools: `animation/tools/film_edit.py` (shot list in beats, zoom hits, cross-fades, credit line, music and effects) and `animation/tools/story_mix.py` (reads the `sfx.json` format).
+- New reusable parts in `animation/egg1_scene.js`: `dragon()` (baby or giant), `egg()`, `knitHat()`, `duck()`, `turtle()`, the egg-stand square with blossom trees, a night bedroom, a giant sneaker. New faces `plead` and `vow` (talking and determined, with tears) in `roblox_look.js`.
+- Shots counted in beats made the cut quick: 1 beat for feelings, half a beat for action. Dark cave shots needed `lift` 0.72 to read on a phone. Speed 1.25 makes a 24 fps film smooth at 30.
+- Glitch check: only the turtle in front of Rosie is left, on purpose. Ground 1 unit thick shows up as false "inside ... size 58.0x1.0" lines.
+- Render: 3 minutes for the story, about 3 to join. Nobody has listened to the mix yet; levels measured at -14.3 LUFS.
+
 ### Seven Upgrades + Cyberpunk: Edgerunners edit (Dec 21 2026), bait and switch, not posted
 - New format from the person's example TikTok: a normal Roblox story, a new character halfway through, he says "My name is..." and it cuts to an anime edit the person supplied. 16.9 s of story, then 29.3 s of edit (46.2 s).
 - `animation/tools/blend_edit.py` joins them. The edit's picture and sound stay in their original sync, the song sits low under the last word and jumps to full level when he stops talking, and the last story frames smear and fade into the edit's own black opening. The edit is shown whole with its creator's watermark, over a dim blurred copy of itself. Cut the edit just before TikTok's end card, which has a loud sound.
@@ -223,6 +241,17 @@ Seen in the closer look and NOT used yet, so try these next:
 - Render: 2-3 minutes a video. Files are capped at 9 Mbit/s so they stay under GitHub's 100 MB upload limit.
 - Not checked: nobody has listened to the mixes yet, only the levels were measured (about -14.4 LUFS).
 
+### Never Dropped, a sad edit (Dec 21 2026), REJECTED by the person ("It's trash"), never posted; reason not known yet
+- 16.3 s, original autumn orchard story and characters (`animation/never1_scene.js`, `stories/never-dropped/`). Otis has a giant mitt and catches everything; the girl telling the story falls from a tree right after he says "Don't worry. I'll catch you." The clip goes on at 16.27 s, mid-fall.
+- Upgrade: a dramatic transition. When she lets go, time drops to one fifth speed, the colour drains out (`saturate()` on the canvas), the piano cuts out and only a heartbeat, soft wind and a riser are left, so the clip can hit at full level.
+- Joined with the new `animation/tools/fall_cut.py`: the last 14 story frames rush at the viewer and go dark, 4 frames of black and total silence, then the edit hits at full level (16.4 s; 39 s in all). For full-screen 9:16 edits; use `bait_switch.py` or `blend_edit.py` for letterboxed ones.
+- The edit is made for a vertical screen but some of its shots lie on their side on purpose. Left as its maker made it, because turning it would tip over the upright shots and the watermark. Cut before the maker's black sign-off and TikTok's loud end card.
+- `toon_audio.py` takes `"music"` in `sfx.json` (here the sad piano) and now reads word files that have end times.
+- Surprise rule (person, Dec 21 2026): titles, captions and tags for these edits never give away what the second half is.
+- New reusable parts: `appleTree()`, barn, cider stand, hay, crates, scarecrow, mitt, pie, cat, breaking branch.
+- Gotchas: raw three.js shapes come out black unless wrapped in `shaded()`; caught things should follow the mitt's real position (`mitt.localToWorld`), not typed-in numbers.
+- Render 1.1 s a frame, 3 workers, about 3 minutes. Nobody has listened to the mix yet, only levels were measured.
+
 ### Three more 2D stories, three new art styles (Dec 21 2026)
 - night-light (56 s), still-hiding (64 s), birthday-elevator (61 s). New styles in `animation/flat/style_kit.js`: `wood` (Japanese woodblock print), `riso` (three inks that don't line up) and `neon` (dark shapes with glowing outlines). Render about 1-1.5 min each.
 - What looked best: a small set of colours for the whole video, and one huge character that keeps coming back. The seeker with its hands over its eyes stands in the background from the 1987 shot on.
@@ -238,3 +267,35 @@ Seen in the closer look and NOT used yet, so try these next:
 - `collide.js` has a new optional start time, so long episodes can be checked in parts side by side. It ignores characters marked `noCollide` (seated kids), so look at stills for overlaps with them.
 - Night sets blow out fast: point lights near a face need about 15-35, not 160, and the sea needs roughness near 1.
 - Nobody has listened to the mix yet.
+
+### Three more 2D stories: ski poster, embroidery, 1930s cartoon film (Dec 21 2026)
+- yeti-race (61 s), grandma-soup (59 s), duck-lawyer (57 s). New styles in `animation/flat/style_kit.js`: `poster` (grainy flat travel poster), `stitch` (every shape made of slanted threads) and `film` (sepia, flicker, dust, dark corners). Render about 1.5 min each.
+- Used the notes from the Roblox edits: one big action per shot, people react, slow push onto a face at the end.
+- Best trick: the end reveal is one small object seen earlier. The other me licks a fork on the video, then the fork is in my hand. The bowl by the window sits in the background from the first shot.
+- `film`: override `eyes` for pie-cut eyes, add `glove: '#fffdf4'` to a person for white gloves, use the 'i' circle to change scene. Colours only matter as light or dark, so give the lead black and white stripes. Captions stay in colour and are easy to read.
+- `stitch`: small text can't be read in threads. Write signs at size 100 or more in a dark colour. `sharp: 1` on a style draws the comic words after the texture so they stay crisp.
+- `poster`: an outline of width 0 still draws a ring; use a plain fill for the sun. A person with a scarf or a held prop may need `noArms: 1` or they get three arms.
+- Use plain seconds from the printed word times in scenes instead of `WT()` counts. Far fewer wrong shots.
+- Nobody has listened to the mixes yet, only levels were measured (about -14.4 LUFS).
+
+### Three more 2D stories: stained glass, blueprint, illustrated scroll (Dec 21 2026)
+- sorry-works (57 s), robot-dinner (58 s), dragon-reader (55 s). New styles in `animation/flat/style_kit.js`: `glass` (lead lines and glowing panes), `blue` (blueprint with one accent colour) and `scroll` (old pigments on parchment with a painted border).
+- Best trick: pick a style that belongs to the story. Glass for a story about breaking things, a blueprint for a story about robots, a scroll for a fairy tale.
+- Hide the ending in plain sight. In dragon-reader the sleeping mountain has a face in every outdoor shot. In robot-dinner only robots have orange on them.
+- `bits(x, y, w, h, k, draw)` in `sorry-works_scene.js` breaks any drawing into flying pieces and puts it back together. Copy it for anything that shatters.
+- `blue`: strong orange stays orange, everything else turns blue. Faces need light skin and near-black hair or they melt together.
+- `pause` in lines.json is the silence BEFORE that line, not after it.
+- Glow colours must be written in the long form (#fff4d8, not #fff) or the bulbs crash the render.
+- A camera move starts at its time and takes about 0.7 s, so start it about 0.4 s before the word it's for.
+- Nobody has listened to the mixes yet, only levels were measured.
+- A slide-in draws the next shot a few frames before its start time, so anything picked by `Math.floor((t - start) / x)` must be clamped to 0 or the render crashes.
+- Text on screen that carries the twist needs to be complete about 0.5 s before the cut, and the cut after it shouldn't be the zoom one.
+
+### Three more 2D stories: crayon, western poster, oil paint (Dec 21 2026)
+- bad-drawings (54 s), never-blink (61 s), moon-flashlight (59 s). New styles: `crayon`, `west`, `paint`.
+- Put the twist on screen from the first frame and let the characters ignore it. In never-blink the creature is behind the saloon in every street shot, and viewers can spot it before anyone in the story does.
+- Set up a code early and pay it off at the end. In moon-flashlight, "one long flash means come get me" is said at 6 seconds and used by the whole sky at 55.
+- `paint`: long strokes turn faces to mush. Strokes 13 px long and 4 px wide, mixed about half with the clean picture, keep the eyes readable.
+- `person()` with `noArms` has no hands, so `held` crashes. Draw the arm and the held thing yourself (see `maxJ`). `mouth: 'none'` now draws no mouth.
+- Cowboy hats: `cow()` in `never-blink_scene.js` puts a hat on anybody. Don't combine it with curly dark hair and a dark hat.
+- When something big moves in front of the characters in the last shot, move it away before the end so the last frame shows the scary part.

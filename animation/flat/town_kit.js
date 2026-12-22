@@ -56,7 +56,7 @@ function person(x, y, s, o0, p = {}) {
   ctx.save(); ctx.translate(0, hip); ctx.rotate((p.lean || 0) * D);
   const sh = -tor, arms = p.arms || [[14, 8], [14, 8]], hands = [];
   const arm = (i) => { const d = i ? 1 : -1, [a, b] = arms[i], l = A ? 74 : 56, sx = d * (bw - 10), sy = sh + 34, ex = sx + d * l * Math.sin(a * D), ey = sy + l * Math.cos(a * D), hx = ex + d * l * Math.sin((a + b) * D), hy = ey + l * Math.cos((a + b) * D);
-    limb([[sx, sy], [ex, ey], [hx, hy]], o.skin, 27); limb([[sx, sy], [lerp(sx, ex, .8), lerp(sy, ey, .8)]], o.shirt, 34); ell(hx, hy, 20, 20, o.skin, 8); hands[i] = [hx, hy]; };
+    limb([[sx, sy], [ex, ey], [hx, hy]], o.skin, 27); limb([[sx, sy], [lerp(sx, ex, .8), lerp(sy, ey, .8)]], o.shirt, 34); ell(hx, hy, o.glove ? 27 : 20, o.glove ? 27 : 20, o.glove || o.skin, 8); hands[i] = [hx, hy]; };
   if (o.hair === 'long' || o.hair === 'pony') { ctx.beginPath(); ctx.roundRect(-hr * .98, sh - hr * 1.2, hr * 1.96, hr * 2.15, 60); fillStroke(o.hairC); }
   if (!p.front && !p.noArms) { arm(0); arm(1); }
   if (o.skirt) { ctx.beginPath(); ctx.moveTo(-bw, sh + 60); ctx.lineTo(bw, sh + 60); ctx.lineTo(bw + 34, 44); ctx.lineTo(-bw - 34, 44); ctx.closePath(); fillStroke(o.pants); }
