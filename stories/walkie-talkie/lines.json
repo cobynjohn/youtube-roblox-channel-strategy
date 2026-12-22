@@ -1,0 +1,13 @@
+[
+ {"say": "I found a walkie talkie in the snow. And a girl answered.", "pause": 0.05},
+ {"say": "Hello? Is this the pizza place?", "pause": 0.2, "voice": "girl"},
+ {"say": "It was not the pizza place.", "pause": 0.2},
+ {"say": "But we talked all winter. She even laughed at my penguin joke.", "pause": 0.15},
+ {"say": "So we picked a place to meet. The big red bridge, at sunset.", "pause": 0.15},
+ {"say": "I'm here! I'm waving!", "pause": 0.25, "voice": "girl"},
+ {"say": "I was there too. And nobody was waving.", "pause": 0.25},
+ {"say": "It's so hot today. Where are you?", "pause": 0.25, "voice": "girl", "speed": 0.95},
+ {"say": "I was standing in the snow.", "pause": 0.35, "speed": 0.88},
+ {"say": "Then her battery started to die. And I never even asked.", "pause": 0.35, "speed": 0.95},
+ {"say": "Wait! What's your name?", "pause": 0.45, "voice": "am_michael", "speed": 0.78, "tail": 2.6}
+]

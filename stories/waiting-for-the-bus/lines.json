@@ -1,0 +1,12 @@
+[
+ {"say": "I play piano in the park for exactly nine pigeons.", "pause": 0.05},
+ {"say": "Then a girl in yellow sat down on the bench.", "pause": 0.15},
+ {"say": "Oh, don't mind me. I'm just waiting for the bus.", "pause": 0.2, "voice": "girl"},
+ {"say": "She waited on Monday. She waited on Tuesday. She waited in the rain.", "pause": 0.15},
+ {"say": "She clapped so loud, the pigeons left.", "pause": 0.15},
+ {"say": "Then one day, the bench was empty.", "pause": 0.35, "speed": 0.92},
+ {"say": "So I asked the old man about her bus.", "pause": 0.15},
+ {"say": "Kid. No bus has stopped here in nine years.", "pause": 0.3, "voice": "am_onyx", "speed": 0.92},
+ {"say": "She left a note on my piano.", "pause": 0.4, "speed": 0.92},
+ {"say": "I only told one lie.", "pause": 0.5, "voice": "girl", "speed": 0.72, "tail": 2.6}
+]

@@ -1,6 +1,7 @@
 # Story sound from stories/<name>/sfx.json: narration + mystery bed + real recorded effects.
 # python3 story_mix.py stories/<name> <out.wav>
 #   {"quiet": [[from, to], ...], "fx": [[when, sound, variant, gain, max_seconds], ...]}   the bed fades out during "quiet"
+#   "music": a file in the project music/ folder instead of the mystery bed, "bed": its level (.16)
 #   when/from/to: seconds, L3 (line 3's shot starts), E3 (line 3's voice ends), W:word or W:word#2 (that word is said), each with +/- seconds, e.g. "W:chair+.1"
 import json, os, re, subprocess, sys, numpy as np, soundfile as sf
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib')); from sfxlib import sfx
@@ -12,9 +13,9 @@ def at(k):
     return off
 def load(p): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-af', 'aresample=48000', '-ac', '1', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32).copy()
 v = load(f'{st}/audio/narration.wav')[:N]; y = np.zeros(N, np.float32); y[:len(v)] += v / np.abs(v).max() * .9
-bed = load('/mnt/project-files/music/mystery-bed-roblox-story-bg.mp3')[:N]; env = np.ones(N)
+bed = load('/mnt/project-files/music/' + C.get('music', 'mystery-bed-roblox-story-bg.mp3'))[:N]; env = np.ones(N)
 for a, b in C.get('quiet', []): i, j = int(at(a) * SR), int(at(b) * SR); env[max(0, i - SR // 4):j + SR // 4] = 0
-env = np.convolve(env, np.ones(SR // 4) / (SR // 4), 'same'); y[:len(bed)] += .16 * bed / np.abs(bed).max() * env[:len(bed)]
+q = SR // 4; cs = np.cumsum(np.pad(env, (q // 2 + 1, q - q // 2 - 1), 'edge')); cs = np.r_[0, cs]; env = (cs[q:] - cs[:-q])[1:N + 1] / q; y[:len(bed)] += C.get('bed', .16) * bed / np.abs(bed).max() * env[:len(bed)]
 if C.get('claps', True):                                                  # a soft clap on every opener squat
     cl = sfx('clap', 1)[:int(.15 * SR)]
     for k in range(int(L[1]['start'] * 3.6)): i = int((k + .5) / 3.6 * SR); y[i:i + len(cl)] += .1 * cl[:N - i]
