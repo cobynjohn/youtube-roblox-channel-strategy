@@ -188,3 +188,11 @@ Seen in the closer look and NOT used yet, so try these next:
 - Things close to the lens (barrel, rope, railing) in front of the characters, which gives flat drawings depth.
 - Dissolves of about 5 frames between calm shots, hard cuts for jokes.
 - Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.
+
+### Seven Upgrades + Cyberpunk: Edgerunners edit (Dec 21 2026), bait and switch, not posted
+- New format from the person's example TikTok: a normal Roblox story, a new character halfway through, he says "My name is..." and it cuts to an anime edit the person supplied. 16.9 s of story, then 29.3 s of edit (46.2 s).
+- `animation/tools/blend_edit.py` joins them. The edit's picture and sound stay in their original sync, the song sits low under the last word and jumps to full level when he stops talking, and the last story frames smear and fade into the edit's own black opening. The edit is shown whole with its creator's watermark, over a dim blurred copy of itself. Cut the edit just before TikTok's end card, which has a loud sound.
+- New reusable parts in `animation/seven1_scene.js`: `robotArm()`, `robotLegs()`, `gift()`, `partyHat()`, the upgrade shop, and a decorated classroom with a door and window wall.
+- Gotchas: random scarves and headphones from `outfit()` look odd in summer, so pass `scarf: null` to switch both off. Seated kids need `y: -.4`.
+- Song tempo measured from the file: 125 BPM.
+- Not checked: nobody has listened to the mix yet, only levels were measured.
