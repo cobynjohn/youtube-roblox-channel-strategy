@@ -1,4 +1,4 @@
-// ##### SEVEN UPGRADES (Dec 21 2026): the Roblox half of a bait-and-switch edit, 17 s. Ends on "My name is..." and cuts to black #####
+// ##### SEVEN UPGRADES (Dec 21 2026): the Roblox half of a bait-and-switch edit, 18 s. Ends on "I'm special.", goes quiet and dark, then the edit starts #####
 const WORDS = SPEC.words, VO = SPEC.dur, LN = SPEC.lines;
 const L = (i) => LN[i].start, LS = (i) => LN[i].say, LE = (i) => LN[i].end;
 const WT = (w, n = 1) => { for (const x of WORDS) if (x[0].toLowerCase().replace(/[^a-z]/g, '') === w && --n === 0) return x[1]; return 0; };
@@ -131,14 +131,15 @@ const sis = person(ST, 206, { shirt: '#ff6fa5', skirt: '#4a3a8a', hair: ['pony',
 const mom = person(ST, 207, { shirt: '#16a3a3', pants: '#5a4632', hair: ['long', '#6b3a1f'], skin: '#f5c79f', hat: undefined, pack: undefined, glasses: undefined, scarf: null, hoodie: false, skirt: undefined, face: { brow: '#4a2a17' }, print: ['dots', '#16a3a3', '#ffffff', 1] }, 1.15);
 const seated = SEATS.map(([x, z], i) => { const o = i === 1 ? ME_O : {}, k = person(CLASS, i === 1 ? 201 : 210 + i, { hat: undefined, scarf: null, ...o }); if (!i) robotArm(k, 'L', HOT); if (i === 5) robotArm(k, 'R', CYAN); if (i === 2) { add(k.head, tube(.24, .12), DARK, .28, .06, .72, 90, 0, 0); add(k.head, tube(.15, .14), glowing('#ff3b3b', 1.6), .28, .06, .74, 90, 0, 0); } return k; });
 const teach = person(CLASS, 220, { shirt: '#7a4aa0', pants: '#2b2b35', skirt: '#2b2b35', hair: ['bob', '#9a9aa4'], glasses: '#2b2b2b', skin: '#e8b48a', hat: undefined, pack: undefined, scarf: null, hoodie: false, face: { brow: '#7a7a84' }, print: ['plaid', '#7a4aa0', '#e8c36a', 1] }, 1.15);
-// the new kid: yellow jacket, spiky dark hair, robot arms and legs, a glowing spine
-const NK = makeKid({ skin: '#e8b48a', shirt: '#f4d51c', pants: '#23252e', shoes: '#30343f', hair: ['spiky', '#2a1a14'], face: { brow: '#2a1a14' } }); CLASS.add(NK.root);
-robotArm(NK, 'L', VOLT); robotArm(NK, 'R', VOLT); robotLegs(NK, VOLT);
-for (const S of ['L', 'R']) { NK['arm' + S].children.find((m) => m.isMesh).material = plastic('#f4d51c'); add(NK['arm' + S], block(1.0, .16, 1.04, { r: .03 }), glowing('#e9f7ff', 1.1), 0, -.15, 0); }
-add(NK.trunk, block(.78, 1.75, .1, { r: .02 }), '#1b1c22', 0, 1.02, .5); for (const q of [-1, 1]) add(NK.trunk, block(.12, 1.8, .12, { r: .02 }), glowing('#e9f7ff', 1.1), q * .46, 1.02, .52);
-add(NK.trunk, once('nkcol', () => { const g = new THREE.TorusGeometry(.68, .13, 12, 36); g.rotateX(Math.PI / 2); g.scale(1, 1.1, .82); return shaded(g, .2); }), '#f4d51c', 0, 1.98, -.04); add(NK.trunk, once('nkcol2', () => { const g = new THREE.TorusGeometry(.68, .045, 8, 36); g.rotateX(Math.PI / 2); g.scale(1, 1, .82); return shaded(g, 0); }), CYAN, 0, 2.12, -.04);
-const spine = []; add(NK.trunk, block(.62, 1.9, .14, { r: .03 }), DARK, 0, 1.0, -.55); for (let i = 0; i < 7; i++) { const m = new THREE.MeshBasicMaterial({ color: '#d8ff3a' }); add(NK.trunk, block(.7 - .03 * i, .17, .26, { r: .04 }), METAL, 0, 1.78 - i * .26, -.62); add(NK.trunk, block(.3, .12, .3, { r: .03 }), m, 0, 1.78 - i * .26, -.66); spine.push(m); }
-const nkL = new THREE.PointLight('#d8ff3a', 0, 9, 1.6); NK.trunk.add(nkL); nkL.position.set(0, 1.2, -1.8);
+// SEV, the new kid (our own character): copper curls, teal coat, orange scarf, brass-and-wood limbs, seven round lamps in his chest
+const BRASS = plastic('#c98a3c', { rough: .35 }), WOOD = plastic('#5a3626', { rough: .7 }), AMBER = glowing('#ffb547', 1.5);
+const NK = makeKid({ skin: '#f0bd94', shirt: '#167a78', pants: '#5b3a5e', shoes: '#5a3626', hair: ['curly', '#c4562a'], face: { brow: '#8a3a1a', freckles: true } }); CLASS.add(NK.root);
+robotArm(NK, 'L', AMBER); robotArm(NK, 'R', AMBER); robotLegs(NK, AMBER); for (const j of ['armL', 'armR', 'legL', 'legR']) NK[j].traverse((m) => { if (m.isMesh) m.material = m.material === METAL ? BRASS : m.material === DARK ? WOOD : m.material; });
+for (const S of ['L', 'R']) NK['arm' + S].children.find((m) => m.isMesh).material = plastic('#167a78');
+add(NK.trunk, once('sevscarf', () => { const g = new THREE.TorusGeometry(.66, .2, 12, 36); g.rotateX(Math.PI / 2); g.scale(1, .85, .8); return shaded(g, .2); }), plastic('#ff7a2f', { rough: .9 }), 0, 1.98, .02);
+add(NK.trunk, tube(.68, .12), WOOD, 0, .98, .52, 90, 0, 0); add(NK.trunk, tube(.6, .14), BRASS, 0, .98, .53, 90, 0, 0);
+const lampsC = [[0, 0], ...[0, 1, 2, 3, 4, 5].map((i) => [.39 * Math.sin(i * 60 * D), .39 * Math.cos(i * 60 * D)])].map(([x, y]) => { const m = new THREE.MeshBasicMaterial({ color: '#ffb547' }); add(NK.trunk, ball(.135, { shade: 0 }), m, x, .98 + y, .62).castShadow = false; return m; });
+const nkL = new THREE.PointLight('#ffb547', 0, 9, 1.6); NK.trunk.add(nkL); nkL.position.set(0, 1.1, 1.9);
 
 // doors my sister pulled off, and the one she is holding
 const doorAt = (parent, c) => { const g = group(parent); add(g, block(1.9, 4, .18, { r: .05 }), c, 0, 0, 0); for (const y of [-.95, .95]) add(g, block(1.3, 1.4, .06, { r: .03 }), '#ffffff', 0, y, .1); add(g, ball(.14), '#ffd667', .7, -.1, .2); return g; };
@@ -147,7 +148,7 @@ const held = doorAt(ST, '#8c3b3b');
 
 // ---------------- time line
 const caps = refCaptions(WORDS, { y: 1180, size: 88 });
-const NOW = WT('now') - .06, WE = WT('we') - .06, NEWK = L(4), HE7 = WT('he', 2) - .06, ARMS = L(5), LEGS = WT('robot', 3) - .06, EVEN = WT('even') - .06, TEACH = L(6), SMILE = L(7), SPEC1 = L(8), NAME = L(9);
+const NOW = WT('now') - .06, WE = WT('we') - .06, NEWK = L(4), HE7 = WT('he', 2) - .06, ARMS = L(5), LEGS = WT('robot', 3) - .06, EVEN = WT('even') - .06, TEACH = L(6), SMILE = L(7), SPEC1 = L(8), HUSH = LE(8) + .05, GLOW = LE(8) + 1.45;   // HUSH: sound and classroom drop away. GLOW: his eyes go out and the smile goes with them
 const C = (k) => [k[0], k[1] + CX, k[2], k[3], k[4] + CX, k[5], k[6]];                // classroom cameras are written in room coordinates
 const SHOTS = [
   { t0: 0, opener: true, cam: [[0, -9.5, 7.6, 6.4, 5.5, 5.0, 5], [1.35, -8.6, 7.2, 6.0, 5.5, 5.0, 5]] },                 // frantic squats in front of the shop
@@ -161,15 +162,14 @@ const SHOTS = [
   { t0: HE7, room: true, low: true, close: true, cam: [C([HE7, 1.6, 2.4, -.6, 0, 4.2, -9]), C([ARMS, 1.2, 2.5, -1.6, 0, 4.2, -9])] },   // seven
   { t0: ARMS, room: true, close: true, cam: [C([ARMS, 3.6, 5.0, -4.4, .5, 3.7, -9]), C([LEGS, 3.0, 4.9, -4.8, .5, 3.7, -9])] },
   { t0: LEGS, room: true, low: true, close: true, cam: [C([LEGS, -3.4, 1.7, -4.0, 0, 1.9, -9]), C([EVEN, -2.8, 1.7, -4.4, 0, 1.9, -9])] },
-  { t0: EVEN, room: true, close: true, cam: [C([EVEN, 2.6, 5.2, -4.2, 0, 3.7, -9]), C([TEACH, 1.4, 4.8, -5.0, 0, 3.7, -9])] },      // he turns: the spine
+  { t0: EVEN, room: true, close: true, cam: [C([EVEN, 1.8, 4.6, -4.2, 0, 3.6, -9]), C([TEACH, .8, 4.2, -5.4, 0, 3.5, -9])] },      // the seven lamps in his chest
   { t0: TEACH, room: true, close: true, cam: [C([TEACH, -2.4, 6.2, -4.6, -7, 5.2, -11.6]), C([SMILE, -2.9, 6.1, -5.2, -7, 5.2, -11.6])] },
   { t0: SMILE, room: true, close: true, cam: [C([SMILE, -1.2, 5.6, -3.0, 0, 4.4, -9]), C([SPEC1, -.8, 5.4, -4.0, 0, 4.4, -9])] },   // he just smiled
-  { t0: SPEC1, room: true, cam: [C([SPEC1, 5.0, 7.4, -11.6, -.4, 3.4, 3]), C([NAME, 4.4, 7.0, -11.2, -.4, 3.4, 3])] },             // the class stares
-  { t0: NAME, room: true, low: true, close: true, cam: [C([NAME, .9, 4.6, -3.0, 0, 4.2, -9]), C([VO, .3, 4.7, -5.2, 0, 4.35, -9])] },  // push in on his face, then black
+  { t0: SPEC1, room: true, low: true, close: true, cam: [C([SPEC1, .9, 4.6, -3.0, 0, 4.2, -9]), C([VO, .1, 4.75, -5.6, 0, 4.4, -9])] },   // "I'm special": push in and never cut away again
 ];
 const walk = (ph, a = 1) => { const s = Math.sin(ph), c = Math.cos(ph); return { legL: [28 * s * a, 1, 6 + 26 * a * Math.max(0, c)], legR: [-28 * s * a, 1, 6 + 26 * a * Math.max(0, -c)], armL: [-24 * s * a, 6, 14], armR: [24 * s * a, 6, 14], roll: 2 * c * a }; };
-const speed = overlay('#ffffff');
-const eyeL = [-1, 1].map((q) => { const m = add(NK.head, ball(.085, { shade: 0 }), VOLT, q * .235, .10, .74); m.castShadow = false; m.scale.set(1, 1.5, .5); return m; });
+const speed = overlay('#ffffff'), gone = overlay('#000000'), hushL = new THREE.PointLight('#9fb8ff', 0, 7, 1.4); CLASS.add(hushL); hushL.position.set(-1.8, 6.4, -5.6);
+const eyeL = [-1, 1].map((q) => { const m = add(NK.head, ball(.085, { shade: 0 }), AMBER, q * .235, .10, .74); m.castShadow = false; m.scale.set(1, 1.5, .5); return m; });
 function update(t, shot) {
   ST.visible = !shot.room; CLASS.visible = !!shot.room;
   if (!shot.room) {
@@ -189,23 +189,24 @@ function update(t, shot) {
   // classroom
   const look = t < HE7 ? lerp(-34, 0, smooth(NEWK, HE7, t)) : 0;
   seated.forEach((k, i) => { const [x, z] = SEATS[i]; pose(k, { ...POSES.sit(t, i), x, y: -.4, z, yaw: 180, head: [-4, look * (i % 3 ? .8 : .5), 0], face: t < HE7 ? ['smile', 'worry', 'smile', 'grin', 'sideeye', 'smile'][i] : ['shock', 'shock', 'worry', 'shock', 'scared', 'shock'][i], armL: [46, 4, 40], armR: [46, 4, 40] }); });
-  const IN = HE7 - .12, wk = clamp((t - NEWK) / (IN - NEWK)), turned = smooth(IN - .12, IN + .12, t), back = smooth(EVEN + .02, EVEN + .22, t) * (t < TEACH ? 1 : 0);
-  const base = t < IN ? walk((t - NEWK) * 11) : POSES.stand(t), nk = { ...base, x: lerp(7.6, 0, wk), z: -9, yaw: lerp(-90, 0, turned) + 200 * back, head: [0, 0, 0], face: 'smile' };
+  const IN = HE7 - .12, wk = clamp((t - NEWK) / (IN - NEWK)), turned = smooth(IN - .12, IN + .12, t);
+  const base = t < IN ? walk((t - NEWK) * 11) : POSES.stand(t), nk = { ...base, x: lerp(7.6, 0, wk), z: -9, yaw: lerp(-90, 0, turned), head: [0, 0, 0], face: 'smile' };
   if (t >= HE7) { const f = smooth(HE7, HE7 + .2, t); nk.armL = [lerp(0, 10, f), lerp(6, 20, f), 16]; nk.armR = nk.armL; }
   if (t >= ARMS && t < LEGS) { const f = smooth(ARMS, ARMS + .18, t); Object.assign(nk, { armL: [70 * f, 14, 78 * f + 6 * Math.sin(t * 14)], armR: [82 * f, 14, 92 * f - 6 * Math.sin(t * 14)] }); }
   if (t >= LEGS && t < EVEN) { const s = Math.sin((t - LEGS) * 16); Object.assign(nk, { legR: [Math.max(0, 44 * s), 2, Math.max(0, 60 * s)], legL: [0, 5, 0] }); }
   if (t >= SMILE) nk.face = t < WT('smiled') - .3 ? 'stare' : 'grin';
   if (t >= SPEC1) nk.face = 'smile';
-  if (t >= NAME) { nk.face = t > LS(9) && Math.floor(t * 9) % 2 ? 'happy' : 'smile'; nk.head = [4, 0, 0]; nk.armR = [30, 12, 30]; }
+  if (t >= SPEC1) { nk.face = t > LS(8) && t < LE(8) && Math.floor(t * 9) % 2 ? 'happy' : t > GLOW ? 'sad' : 'smile'; nk.head = [lerp(0, 8, smooth(GLOW, VO, t)), 0, 0]; }
   pose(NK, nk);
-  eyeL.forEach((m) => { m.visible = t > SMILE && nk.face !== 'happy' && nk.face !== 'stare'; });
-  const n = clamp((t - EVEN - .1) / .55) * 7; spine.forEach((m, i) => { const on = t < EVEN ? .7 : i < n ? 1.5 : .15; m.color.set('#d8ff3a').multiplyScalar(on); }); nkL.intensity = t >= EVEN && t < TEACH ? 2.5 * n / 7 : 0;
+  eyeL.forEach((m) => { m.visible = t > SMILE && t < GLOW && nk.face !== 'happy' && nk.face !== 'stare'; });
+  const n = clamp((t - EVEN - .1) / .55) * 7; lampsC.forEach((m, i) => { const on = t < EVEN ? .7 : i < n ? 1.5 : .15; m.color.set('#ffb547').multiplyScalar(on * (t > GLOW ? .1 : 1)); }); nkL.intensity = t >= EVEN && t < TEACH ? 2.5 * n / 7 : 0;
   pose(teach, { ...POSES.stand(t), x: -7, z: -11.7, yaw: t < TEACH ? 60 : 28, face: t < TEACH ? 'shock' : Math.floor(t * 9) % 2 && t > LS(6) && t < LE(6) ? 'yell2' : 'scared', armL: t >= TEACH ? [96, 26, 62 + 8 * Math.sin(t * 15)] : [2, 6, 8], armR: t >= TEACH ? [96, 26, 62 - 8 * Math.sin(t * 15)] : [2, 6, 8] });
 }
 function renderAt(t) {
   const shot = shotAt(SHOTS, t); sky.visible = false;
   if (shot.room) setLook({ sky: '#dfeef0', sun: .9, hemi: .75, sunColor: '#fff0d8', ground: '#c9a07a', at: [CX, 0, -4], shadow: [-16, 16, 18, -20] });
   else setLook({ ...DAY_LOOK, sky: '#8fd0ff', sun: 1.6, hemi: .8, sunColor: '#ffe4c0', ground: '#7cc95a', at: [0, 0, 0], shadow: [-30, 30, 30, -40] });
+  const dk = smooth(HUSH, HUSH + 1.1, t); if (shot.room) { stage.sun.intensity *= 1 - dk; stage.hemi.intensity *= 1 - .94 * dk; scene.environmentIntensity = .32 * (1 - .9 * dk); hushL.intensity = 22 * dk * (t > GLOW ? .45 : 1); }
   lamps.forEach((l) => { l.l.intensity = 0; }); winMeshes.forEach((m) => { m.material = winDay; });
   scene.fog = shot.room ? null : new THREE.Fog('#cfe8ff', 50, 170);
   update(t, shot);
@@ -215,6 +216,7 @@ function renderAt(t) {
   camera.position.set(c[0] + sh[0], c[1] + sh[1], c[5] + (c[2] - c[5]) * sh[3]); camera.lookAt(c[3], c[4] + sh[1] * .5, c[5]);
   camera.zoom = 1; camera.updateProjectionMatrix(); camera.rotateZ(-.6 * Math.sin(t * 1.1) * D); camera.updateMatrixWorld();
   speed(t >= NOW && t < L(2) ? .12 * Math.abs(Math.sin((t - NOW) * 5)) : 0);
+  gone(smooth(VO - .32, VO - .06, t));
   stage.render(); caps.forEach((f) => f(t));
 }
 window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));

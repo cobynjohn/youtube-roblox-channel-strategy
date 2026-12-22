@@ -189,6 +189,14 @@ Seen in the closer look and NOT used yet, so try these next:
 - Dissolves of about 5 frames between calm shots, hard cuts for jokes.
 - Characters blink and change expression 2-3 times inside one held shot, and lean while they talk.
 
+### Seven Upgrades, version 2 (Dec 21 2026): original lead, sad switch, our own edit
+- The new kid is now Sev, our own character (copper curls, teal coat, brass limbs, seven lamps in his chest). The first draft copied a show character. For any "edit" of a show, animate original characters and an original story; real show characters only appear in footage the person supplies.
+- Person: "more dramatic", "very sad", no "My name is", end on "I'm special." The switch: classroom goes dark, music stops dead (`music_until` in sfx.json), two heartbeats, his lights go out, black, then the song.
+- Our own edit: `animation/lamps1_scene.js`, 29.3 s cut to 125 BPM. A storm blacks out the town, he gives his lamps away to relight it, the last goes to Wren. Reusable: neon street with `setPower()` blackouts, flower hill at sunset or night, fuse boxes, lantern, kite.
+- Kids sitting side by side need about 5.8 units between them (arms rest wide). `collide.js` passes on both scenes.
+- Person (Dec 21): posts of these edits must not mention the show in the title, caption or hashtags, so the switch is a surprise. Put a short edit credit at the end.
+- Posted: YouTube youtube.com/shorts/21r36IfeuMY and TikTok 7721933878834777358 (Sev story + the supplied edit). Our own edit is not posted.
+
 ### Seven Upgrades + Cyberpunk: Edgerunners edit (Dec 21 2026), bait and switch, not posted
 - New format from the person's example TikTok: a normal Roblox story, a new character halfway through, he says "My name is..." and it cuts to an anime edit the person supplied. 16.9 s of story, then 29.3 s of edit (46.2 s).
 - `animation/tools/blend_edit.py` joins them. The edit's picture and sound stay in their original sync, the song sits low under the last word and jumps to full level when he stops talking, and the last story frames smear and fade into the edit's own black opening. The edit is shown whole with its creator's watermark, over a dim blurred copy of itself. Cut the edit just before TikTok's end card, which has a loud sound.
