@@ -214,3 +214,12 @@ Seen in the closer look and NOT used yet, so try these next:
 - Big comic words: keep "WHAM!" at size 250 or less for the frame width; captions longer than 10 letters shouldn't be highlighted (highlighted words are bigger and get cut off).
 - Render: 2-3 minutes a video. Files are capped at 9 Mbit/s so they stay under GitHub's 100 MB upload limit.
 - Not checked: nobody has listened to the mixes yet, only the levels were measured (about -14.4 LUFS).
+
+### Never Dropped, story half of a sad edit (Dec 21 2026), not posted, waiting for the person's clip
+- 16.3 s, original autumn orchard story and characters (`animation/never1_scene.js`, `stories/never-dropped/`). Otis has a giant mitt and catches everything; the girl telling the story falls from a tree right after he says "Don't worry. I'll catch you." The clip goes on at 16.27 s, mid-fall.
+- Upgrade: a dramatic transition. When she lets go, time drops to one fifth speed, the colour drains out (`saturate()` on the canvas), the piano cuts out and only a heartbeat, soft wind and a riser are left, so the clip can hit at full level.
+- `toon_audio.py` takes `"music"` in `sfx.json` (here the sad piano) and now reads word files that have end times.
+- Surprise rule (person, Dec 21 2026): titles, captions and tags for these edits never give away what the second half is.
+- New reusable parts: `appleTree()`, barn, cider stand, hay, crates, scarecrow, mitt, pie, cat, breaking branch.
+- Gotchas: raw three.js shapes come out black unless wrapped in `shaded()`; caught things should follow the mitt's real position (`mitt.localToWorld`), not typed-in numbers.
+- Render 1.1 s a frame, 3 workers, about 3 minutes. Nobody has listened to the mix yet, only levels were measured.
