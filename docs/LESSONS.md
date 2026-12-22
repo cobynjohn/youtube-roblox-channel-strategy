@@ -251,3 +251,5 @@ Seen in the closer look and NOT used yet, so try these next:
 - Glow colours must be written in the long form (#fff4d8, not #fff) or the bulbs crash the render.
 - A camera move starts at its time and takes about 0.7 s, so start it about 0.4 s before the word it's for.
 - Nobody has listened to the mixes yet, only levels were measured.
+- A slide-in draws the next shot a few frames before its start time, so anything picked by `Math.floor((t - start) / x)` must be clamped to 0 or the render crashes.
+- Text on screen that carries the twist needs to be complete about 0.5 s before the cut, and the cut after it shouldn't be the zoom one.
