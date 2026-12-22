@@ -1,0 +1,22 @@
+[
+ {"say": "The elevator in my building doesn't go to floors. It goes to birthdays.", "pause": 0.1},
+ {"say": "You press seven, and for one minute, you're seven again.", "pause": 0.3},
+ {"say": "Mrs. Park goes to twenty six every Friday, just to dance. Mr. Cole goes to five, to ride on his dad's shoulders.", "pause": 0.25},
+ {"say": "You can go up, too. I pressed thirty. I had a beard. I had a dog. I had really bad knees.", "pause": 0.25},
+ {"say": "My buttons go all the way to ninety one. And that's when I figured it out. The buttons stop when you do.", "pause": 0.35},
+ {"say": "So I took my little sister June for a ride. She's seven. She pushes every button she sees.", "pause": 0.35},
+ {"say": "And hers stopped at eight.", "pause": 0.45},
+ {"say": "Her birthday was tomorrow.", "pause": 0.45},
+ {"say": "I didn't tell her. I let her pick the movie. I let her have my dessert. She said,", "pause": 0.35},
+ {"say": "Why are you being so nice? It's creepy.", "pause": 0.2, "voice": "girl"},
+ {"say": "At midnight, I ran down to the elevator man. His name is Otis. He's been here forever, and he never, ever steps out.", "pause": 0.35},
+ {"say": "I said, how do I give her some of mine?", "pause": 0.35},
+ {"say": "He looked at me for a long time. He said,", "pause": 0.35},
+ {"say": "That's what I asked.", "pause": 0.35, "voice": "bm_george", "speed": 0.86},
+ {"say": "Then he moved his hand. He only had one button left. He gave the rest to his little sister, a long time ago.", "pause": 0.4},
+ {"say": "She lives on four. She dances on Fridays.", "pause": 0.35, "voice": "bm_george", "speed": 0.86},
+ {"say": "So I pulled out forty of mine. And I gave them to June. Nine. Ten. Eleven. They all lit up.", "pause": 0.4},
+ {"say": "I was so happy, I didn't hear her come in, in her pajamas.", "pause": 0.35},
+ {"say": "And June pushes every button she sees.", "pause": 0.45},
+ {"say": "So she pushed his.", "pause": 0.5, "tail": 4.4}
+]

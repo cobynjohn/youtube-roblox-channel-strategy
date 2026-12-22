@@ -1,0 +1,20 @@
+[
+ {"say": "My dad keeps a lighthouse. But no ship has come here in a hundred years.", "pause": 0.1},
+ {"say": "He still lights it every single night, at seven. He won't go on vacation. He won't come to my games. He even missed my birthday.", "pause": 0.3},
+ {"say": "He has three rules. Never let it go out. Never throw rocks in the water. And if you hear humming, hum back.", "pause": 0.3},
+ {"say": "I figured he just loved that light more than me.", "pause": 0.35},
+ {"say": "So on Saturday, I climbed all two hundred steps. And I threw a rock at it.", "pause": 0.35},
+ {"say": "For one second, it was really peaceful.", "pause": 0.5},
+ {"say": "Then the whole ocean started to cry.", "pause": 0.45},
+ {"say": "The boats went up. The dock went up. And a hand came out of the water, as big as our house. It was holding a blanket.", "pause": 0.35},
+ {"say": "Dad ran up in his slippers. He wasn't even mad. He said,", "pause": 0.35},
+ {"say": "She's just a baby. She's scared of the dark.", "pause": 0.3, "voice": "bm_george", "speed": 0.86},
+ {"say": "It was never a lighthouse. It was a night light.", "pause": 0.45},
+ {"say": "He'd been putting her to bed every night, since before I was born.", "pause": 0.35},
+ {"say": "But the bulb was in a million pieces. So I got my little flashlight. And I hummed. It's the song Dad always hums to me.", "pause": 0.4},
+ {"say": "She put one giant finger on the glass. And she closed her eyes.", "pause": 0.7},
+ {"say": "Dad put his arm around me. He said,", "pause": 0.35},
+ {"say": "You're a good big brother.", "pause": 0.3, "voice": "bm_george", "speed": 0.86},
+ {"say": "I said, Dad? If that's the baby, where's her mom?", "pause": 0.45},
+ {"say": "And way out there, where the map stops, something hummed back.", "pause": 0.6, "tail": 4.6}
+]

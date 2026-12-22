@@ -1,0 +1,20 @@
+[
+ {"say": "In this town, hide and seek is a real sport. And one kid is still hiding.", "pause": 0.1, "voice": "girl"},
+ {"say": "His name is Benny Pike. He hid in nineteen eighty seven, and nobody ever found him.", "pause": 1.35, "voice": "girl"},
+ {"say": "We can't start a new game until somebody does. So every October, the whole town looks for Benny.", "pause": 0.25, "voice": "girl"},
+ {"say": "They've checked the barn. They've checked the bell. One guy checks the same trash can every year. He has a feeling.", "pause": 0.25, "voice": "girl"},
+ {"say": "His mom still leaves a sandwich on the porch. And every morning, it's gone. Everybody says, raccoons.", "pause": 0.3, "voice": "girl"},
+ {"say": "But raccoons don't leave the crust.", "pause": 0.35, "voice": "girl"},
+ {"say": "So this year, I didn't follow the town. I followed the sandwich.", "pause": 0.35, "voice": "girl"},
+ {"say": "Into the woods. Over the old fence. To a big tree, with a tiny door.", "pause": 0.3, "voice": "girl"},
+ {"say": "And there he was. Same striped shirt. Same missing tooth. He was still ten.", "pause": 0.45, "voice": "girl"},
+ {"say": "I yelled, found you!", "pause": 0.3, "voice": "girl"},
+ {"say": "Shh! Did it stop counting?", "pause": 0.35, "voice": "am_puck"},
+ {"say": "I said, Benny, the game's over. Everybody went home.", "pause": 0.35, "voice": "girl"},
+ {"say": "The kids went home. The one who was counting didn't.", "pause": 0.35, "voice": "am_puck"},
+ {"say": "See, that night, something came out of the woods, and it asked to play. So they let it be the seeker. And it said it would count to a billion.", "pause": 0.35, "voice": "girl"},
+ {"say": "Benny wasn't lost. He was hiding on purpose. Because as long as somebody's hiding, it has to keep its eyes closed.", "pause": 0.4, "voice": "girl"},
+ {"say": "And I just yelled, found you.", "pause": 0.5, "voice": "girl"},
+ {"say": "The whole woods got quiet. And right behind me, something said,", "pause": 0.5, "voice": "girl"},
+ {"say": "Nine hundred ninety nine million. Ready, or not.", "pause": 0.45, "voice": "am_onyx", "speed": 0.7, "tail": 4.4}
+]
