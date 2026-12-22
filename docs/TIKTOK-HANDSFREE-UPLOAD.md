@@ -100,6 +100,9 @@ f.size
 
 - TikTok Studio may show "A video you were editing was saved. Continue editing?" Leave it
   unless the person wants that draft.
+- Dec 21 2026 (late): inserting the caption by JS into a box just emptied with Ctrl+A crashed TikTok's page
+  ("Something went wrong") and lost the upload. Safest: click the box, End, Backspace the default file name,
+  then type the whole caption with real keystrokes.
 - Caption hashtags: TikTok saves hashtags inserted with `execCommand('insertText')` TWICE
   (the box looks right, the saved post doesn't). Insert only the text without hashtags by
   JS, put the caret at the end (`getSelection().selectAllChildren(ed); collapseToEnd()`),

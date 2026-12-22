@@ -95,6 +95,10 @@ const splint = group(BR, -1.1, 0, 0); for (let i = 0; i < 7; i++) add(splint, bl
 const kite = group(BR, -7.9, 3.0, .5); kite.rotation.z = 16 * D; add(kite, once('kite', () => { const q = new THREE.ExtrudeGeometry(new THREE.Shape([new THREE.Vector2(0, 1.5), new THREE.Vector2(1.05, .3), new THREE.Vector2(0, -1.6), new THREE.Vector2(-1.05, .3)]), { depth: .08, bevelEnabled: false }); return shaded(q, 0); }), '#16a3a3'); add(kite, block(2, .1, .14, { r: .01 }), '#ffd23f', 0, .3, .08); add(kite, block(.1, 3, .14, { r: .01 }), '#ffd23f', 0, 0, .08); for (let i = 0; i < 4; i++) add(kite, block(.5, .2, .06, { r: .01 }), ['#ff6fa5', '#ffd23f'][i % 2], .16 * Math.sin(i * 2), -2 - i * .5, .05, 0, 0, i % 2 ? 20 : -20);
 const LAD = group(OR, 5.1, 0, -8.4); LAD.rotation.z = -3 * D; for (const s of [-1, 1]) add(LAD, block(.2, 12.4, .2, { r: .03 }), '#d9a45c', 0, 6.2, s * .75); for (let i = 0; i < 12; i++) add(LAD, tube(.09, 1.5), '#d9a45c', 0, .8 + i, 0, 90);
 
+// ---------------- a big raked pile of leaves under the branch: she lands in it, on her back
+const PX = 1.6, PZ = -8.9, PT = 1.5, PILE = group(OR, PX, 0, PZ), bits = []; add(PILE, once('mound', () => { const g = new THREE.SphereGeometry(1, 28, 14); g.scale(3.5, PT - .1, 3.6); return shaded(g, .3); }), LEAF[0], 0, 0, 0);
+{ const r = rng(33); for (let i = 0; i < 330; i++) { const a = r() * TAU, q = Math.sqrt(r()) * .99, x = Math.cos(a) * q * 3.6, z = Math.sin(a) * q * 3.7, y = (PT - .1) * Math.sqrt(Math.max(0, 1 - q * q)); const m = add(PILE, block(.5, .06, .38, { r: .1 }), LEAF[i % 5], x, y + .03, z, r() * 50 - 25, r() * 360, r() * 50 - 25); m.castShadow = false; bits.push([m, x, y + .03, z, 3 + r() * 7, r()]); } }
+
 // ---------------- cast (new seeds): Otis and his giant mitt, the girl who tells the story, her brother, four orchard kids
 const NO = { hat: undefined, glasses: undefined, pack: undefined, skirt: undefined, hoodie: false };
 const otis = person(OR, 301, { ...NO, shirt: '#f2efe4', pants: '#4d5b34', hair: ['curly', '#b5501f'], skin: '#e8b48a', shoes: '#7a4a2a', face: { brow: '#7a3414', freckles: true }, print: ['stripes', '#f2efe4', '#3f7f5a', 1] });
@@ -115,7 +119,7 @@ const drift = []; { const r = rng(9); for (let i = 0; i < 44; i++) { const m = a
 const falling = []; { const r = rng(21); for (let i = 0; i < 12; i++) falling.push([add(OR, ball(.3), '#e0201f'), -3 + r() * 8, r(), -13 + r() * 5]); }
 
 // ---------------- time line
-const NEV = WT('never') - .05, CAT = WT('caught', 2) - .22, BRO = L(2), KITE = L(3), CLIMB = WT('i') - .05, HIGH = WT('in') - .15, CRK = L(4), SNAP = WT('cracked'), EVB = L(5), OTR = WT('otis', 2) - .08, HOLD = L(6), SAID = WT('and') - .05, LINE = L(7) + .12, ILL = WT('ill') - .06, LET = LE(7) + .12, END1 = LET + .95;
+const NEV = WT('never') - .05, CAT = WT('caught', 2) - .22, BRO = L(2), KITE = L(3), CLIMB = WT('i') - .05, HIGH = WT('in') - .15, CRK = L(4), SNAP = WT('cracked'), EVB = L(5), OTR = WT('otis', 2) - .08, HOLD = L(6), SAID = WT('and') - .05, LINE = L(7) + .12, ILL = WT('ill') - .06, LET = LE(7) + .12, END1 = LET + .6, SIDE = LET + 1.3, IMP = VO - 2 / 30;   // SIDE: looking down as she drops away from us; IMP: her back meets the leaves
 const slow = (t) => t < LET ? t : LET + (t - LET) * .2;                              // the world drops to one fifth speed when she lets go
 const HX = -5.6;                                                                     // where on the branch she sits and hangs
 const SHOTS = [
@@ -136,16 +140,20 @@ const SHOTS = [
   { t0: LINE, low: true, close: true, cam: [[LINE, 1.9, 5.3, -11.2, 1.3, 4.7, -3.8], [ILL, 1.8, 5.3, -10.4, 1.3, 4.7, -3.8]] },        // "Don't worry."
   { t0: ILL, low: true, close: true, cam: [[ILL, 1.7, 5.1, -9.6, 1.45, 4.7, -3.8], [LE(7), 1.6, 5.1, -8.6, 1.5, 4.75, -3.8]] },      // "I'll catch you."
   { t0: LE(7), low: true, cam: [[LE(7), 4.2, 1.5, 4.2, 1.5, 6.9, -8], [END1, 3.8, 1.3, 3.4, 1.5, 6.6, -8]] },                    // she lets go
-  { t0: END1, low: true, close: true, cam: [[END1, 1.2, 1.4, -2.6, 1.6, 8.2, -7.8], [VO, 1.4, 1.4, -3.4, 1.6, 7.0, -7.6]] },       // falling toward us
+  { t0: END1, low: true, close: true, cam: [[END1, 1.2, 1.4, -2.6, 1.6, 8.2, -7.8], [SIDE, 1.4, 1.4, -3.4, 1.6, 7.0, -7.6]] },     // falling toward us
+  { t0: SIDE, low: true, close: true, cam: [[SIDE, PX, 16.4, PZ + .9, PX, 1.5, PZ - .5], [IMP, PX, 12.2, PZ + .2, PX, 1.5, PZ - .3]] },   // from above: she falls away from us, onto her back in the leaves. The clip takes over on this impact, hidden by the leaves flying at the lens
 ];
-const cold = overlay('#0b1430'), black = overlay('#000000'), caps = refCaptions(WORDS, { y: 1290, size: 96 });
+const cold = overlay('#0b1430'), caps = refCaptions(WORDS, { y: 1290, size: 96 });
 const cv = stage.renderer.domElement;
+
+// slow at first, then real speed for the last moment. The height of her back above the ground.
+const fallY = (t) => { const k = clamp((t - SIDE) / (IMP - SIDE)), y1 = PT + .42; return y1 + 6.2 * (1 - (.4 * k + .6 * k ** 4)) - 3 * Math.max(0, t - IMP); };
 
 function update(t) {
   const T = slow(t);
   drift.forEach(([m, x, y, z, v, p]) => { const yy = ((y - T * v) % 24 + 24) % 24; m.position.set(x + 1.2 * Math.sin(T * 1.4 + p), yy, z + .8 * Math.cos(T * 1.1 + p)); m.rotation.set(T * 2 + p, p, T * 1.5 + p); });
   // ---- Otis
-  otis.root.visible = !(t >= EVB && t < OTR) && t < END1;
+  otis.root.visible = !(t >= EVB && t < OTR) && (t < END1 || t >= SIDE);
   const mittAt = (x, y, z) => { pile.position.set(x, y, z); }; pile.visible = tower.visible = false; mitt.scale.setScalar(1);
   if (t < NEV) { const P = OPENERS.franticSquats(t); pose(otis, { ...P, x: 0, z: 0, yaw: 0, armL: [88, 4, 4], face: P.face }); }
   else if (t < L(1)) { const w = 5 * Math.sin(t * 7); pose(otis, { ...POSES.stand(t), x: 0, z: 0, yaw: 8, armL: [176, -28, 0], armR: [20, 60, 10], roll: w * .6, legR: [10, 10 + w, 18], legL: [0, 6 - w, 6], face: 'grin', still: true }); tower.visible = true; tower.position.set(-.35 + w * .03, 5.75, .1); tower.rotation.z = -w * 1.1 * D; }
@@ -155,6 +163,8 @@ function update(t) {
   else if (t < EVB) pose(otis, { ...POSES.stand(t), x: -4.2, z: -1, yaw: 160, head: [-30, 0, 0], face: t > SNAP ? 'shock' : 'smile' });
   else if (t < HOLD) { const k = clamp((t - OTR) / (HOLD - OTR)); pose(otis, { ...POSES.run(t * 13), x: 1.5, z: lerp(9, -3.8, k), yaw: 180, face: 'focus' }); }
   else { const h = smooth(HOLD, HOLD + .35, t), soft = t > LS(7); pose(otis, { ...POSES.stand(t), x: 1.5, z: -3.8, yaw: 180, armL: [lerp(20, 158, h), 14, 6], armR: [lerp(10, t > LET ? 150 : 30, h), t > LET ? 8 : 16, 12], legL: [16, 9, 22], legR: [-10, 9, 6], head: [t > LINE && t < LE(7) ? -16 : -34, 0, 0], face: soft && t < LE(7) ? (Math.floor(t * 7) % 2 ? 'happy' : 'smile') : t > LET ? 'shock' : 'smile' }); }
+  otis.noCollide = t >= SIDE; if (t >= SIDE) { const k = clamp((t - SIDE) / (IMP - SIDE)); pose(otis, { ...POSES.run(slow(t) * 26), x: lerp(PX - 7, PX - 4.7, k), z: PZ - .6, yaw: 90, armL: [66, 4, 2], armR: [40, 20, 20], lean: 34, face: 'yell2' }); }   // his mitt comes in from the side, a hand too late
+  bits.forEach(([m, x, y, z, v, p]) => { const b = Math.max(0, t - IMP + .034), n = Math.hypot(x, z) + .3; m.position.set(x + x / n * v * .8 * b, y + v * 1.6 * b, z + z / n * v * .8 * b); });
   // apples dropping into the mitt during the squats
   falling.forEach(([m, x, p, z], i) => {
     if (t < NEV) { const c = ((t * 1.9 + i / 12) % 1), lane = i % 4 === 0; m.visible = true; m.position.set(lane ? -1.45 : (i % 2 ? 1 : -1) * (2.6 + (i % 5) * .7), lane ? lerp(11, 3.9, c * c) : lerp(12, .3, c * c), lane ? 1.7 : -1 - (i % 3)); }
@@ -178,6 +188,7 @@ function update(t) {
   else if (t < HIGH) { const c = (t - CLIMB) / (HIGH - CLIMB), s = Math.sin(t * 13); pose(me, { air: true, x: 3.55, z: -8.4, y: lerp(.8, 7.2, c), yaw: 72, armL: [128 + 34 * s, 2, 30], armR: [128 - 34 * s, 2, 30], legL: [52 + 30 * s, 2, 66], legR: [52 - 30 * s, 2, 66], lean: 4, head: [-14, -24, 0], face: 'focus' }); }
   else if (t < SNAP) { const rch = smooth(HIGH, CRK, t); pose(me, { ...POSES.sit(t), x: hx, y: hy - 1.1, z: -8.9, yaw: 0, armL: [lerp(42, 150, rch), 40, 10], armR: [30, 24, 20], roll: 6 * rch, head: [0, -20, 0], face: t < CRK + .1 ? 'smile' : 'worry' }); }
   else if (t < LET) { const s = Math.sin(t * 5.2), k = smooth(SNAP, SNAP + .3, t); pose(me, { air: true, x: hx, y: lerp(BY - 1.1, hy - 5.0, k), z: -8.9, yaw: 0, armL: [lerp(60, 178, k), 2, 2], armR: [lerp(60, 178, k), 2, 2], legL: [22 * s, 4, 24 + 10 * s], legR: [-22 * s, 4, 24 - 10 * s], tilt: 4 * s, head: [t > EVB ? 24 : 0, 0, 0], face: t < EVB ? 'yell2' : t < LINE ? 'worry' : t > ILL ? 'smile' : 'worry', still: true }); }
+  else if (t >= SIDE) { const k = clamp((t - SIDE) / (IMP - SIDE)), u = smooth(0, .7, k), w = Math.sin(slow(t) * 30); pose(me, { air: true, x: PX, y: fallY(t) - 2, z: PZ + .4, yaw: 10 * (1 - u), tilt: lerp(-72, -90, u), armL: [lerp(100, 62, k), lerp(16, 58, u), 14 + 6 * w], armR: [lerp(116, 88, k), lerp(10, 44, u), 20 - 6 * w], legL: [lerp(8, 34, u), 14, 34], legR: [lerp(26, 12, u), 16, 26], head: [lerp(-4, 14, u), 0, 0], face: k < .8 ? 'shock' : 'wince', still: true }); }
   else { const q = t - LET, k = smooth(0, 1.4, q); pose(me, { air: true, x: hx, y: hy - 5.0 - (.5 * q * q + .35 * q), z: -8.9 + .5 * q, yaw: 4 * k, tilt: 40 * k, armL: [lerp(178, 128, k), lerp(2, 34, k), 6], armR: [lerp(178, 112, k), lerp(2, 30, k), 8], legL: [-26 * k, 10, 34 * k], legR: [18 * k, 12, 26 * k], head: [lerp(24, -22, k), 0, 0], face: q < .5 ? 'smile' : 'shock', still: true }); }
   // ---- orchard kids: busy, then they all run
   RUN.forEach((k, i) => { const hm = [[-7.4, -9], [-6.6, -3.6], [10.4, .6], [-6.6, 13]][i];
@@ -190,13 +201,14 @@ function renderAt(t) {
   setLook({ ...DAY_LOOK, sky: '#ffd9a0', sun: lerp(lerp(1.55, 1.25, late), 1.3, drain), hemi: lerp(lerp(.78, .62, late), 1.0, drain), sunColor: late > .5 ? '#ffc890' : '#ffe3b0', at: [1, 0, -4], shadow: [-24, 24, 26, -24] }); scene.fog = null;
   sky.material.color.setRGB(lerp(1, .5, drain), lerp(lerp(1, .82, late), .56, drain), lerp(lerp(1, .74, late), .74, drain));
   update(t);
+  TT.visible = t < SIDE;                                                               // the camera looks down through the tree here
   const c = camFrom(shot.cam, t); let sh = shot.opener ? openerShake(t) : [0, 0, 0, 1];
   for (const [h, a0] of [[L(1) + .42, .14], [CAT + .36, .14], [BRO + .3, .2], [SNAP, .3]]) if (t > h && t < h + .35) { const a = 1 - (t - h) / .35; sh = [a0 * a * Math.sin(t * 61), a0 * a * Math.sin(t * 47), 0, 1]; }
   camera.userData.close = !!shot.close; camera.userData.low = !!shot.low;
   camera.position.set(c[0] + sh[0], c[1] + sh[1], c[5] + (c[2] - c[5]) * sh[3]); camera.lookAt(c[3], c[4] + sh[1] * .5, c[5]);
   camera.zoom = 1; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
-  stage.render(); cv.style.filter = drain > 0 ? `saturate(${(1 - .72 * drain).toFixed(3)}) contrast(${(1 + .1 * drain).toFixed(3)})` : '';   // the colour drains out as she falls
-  caps.forEach((f) => f(t)); cold(.14 * drain); black(t >= VO - .02 ? 1 : 0);
+  stage.render(); cv.style.filter = drain > 0 ? `saturate(${(1 - .5 * drain).toFixed(3)}) contrast(${(1 + .1 * drain).toFixed(3)})` : '';   // the colour drains out as she falls
+  caps.forEach((f) => f(t)); cold(.14 * drain + .16 * smooth(SIDE, IMP, t));
 }
 window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
 renderAt(window.__hfThreeTime || 0);

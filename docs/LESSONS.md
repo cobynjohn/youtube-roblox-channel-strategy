@@ -300,6 +300,14 @@ Seen in the closer look and NOT used yet, so try these next:
 - Cowboy hats: `cow()` in `never-blink_scene.js` puts a hat on anybody. Don't combine it with curly dark hair and a dark hat.
 - When something big moves in front of the characters in the last shot, move it away before the end so the last frame shows the scary part.
 
+### Never Dropped, version 2: one landing across the cut (Dec 21 2026), POSTED on YouTube (Iao25nCsV-c) and TikTok; the person: "some of your finest work"
+- Person: the switch must be smooth, the character does something that instantly becomes the edit doing something. So watch the edit FIRST, find its action, then write the last story shot to lead into it.
+- She now falls away from the camera onto her back in a raked pile of leaves. The leaves burst at the lens, and the clip appears behind them on its own impact, 5 frames later, so two landings read as one. 31.2 s, clip from 17.1 s.
+- Our shot has its own setting, pose and camera angle; it does not copy the film's shot. What joins them is the timing, the downward motion and the leaves.
+- New tool `animation/tools/leaf_cut.py`: averages a 150 fps render of the last frames for real motion blur, draws the leaves over the cut, keeps the clip whole over a dim blurred copy of itself.
+- The pile is on the ground from the start, so the landing is planted early. `toon_audio.py` takes `"pad"` so an impact can ring over the cut.
+- Check where a sound effect peaks before placing it: `thud` peaks up to 0.37 s after its start.
+
 ### Don't Wake Up The New Kid (Dec 22 2026), complete 36 s story, not posted
 - `animation/wake1_scene.js`, `stories/dont-wake-him/`. A new kid in pyjamas and a googly-eyed sleep mask is asleep on the school bus, in the bully's seat. The bully pops his snore bubble, the mask comes off and his dream gets out: the bus flies through a night sky and Kevin the duck is as big as a building. Started as the story half of an anime edit; Cobyn then asked us to finish the story ourselves with no clip.
 - SMOOTH SWITCH (Cobyn, Dec 21: a character's movement should flow straight into the next scene). Here he throws the mask at the camera, it fills the screen for two frames, and it flies on into the dream, still spinning. The change of place hides behind it. Copy `post()` in this scene: it places a thing relative to the lens.
