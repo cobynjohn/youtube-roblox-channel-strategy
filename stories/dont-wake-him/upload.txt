@@ -1,0 +1,11 @@
+NOT FOR POSTING YET: Cobyn reviews first.
+
+Title: Don't Wake Up The New Kid
+Caption / description:
+We tried yelling. We tried an air horn. We even tried Kevin. 🦆
+
+#roblox #robloxstory #schoolbus #funny
+
+credit: (whoever made the clip, short and last)
+
+Notes: story half only, 17.3 s. It ends on black as his sleep mask starts to lift, inside a 1080x608 window (bars of 656 px), so a widescreen clip drops straight in at 17.3 s with animation/tools/bait_switch.py. If the clip is full-screen vertical, set `bars: 0` in runScene() and re-render from 14.8 s. The title and caption never name the show, so the switch stays a surprise. Don't show his eyes: the clip does that.

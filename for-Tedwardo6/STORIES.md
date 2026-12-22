@@ -46,6 +46,7 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | One Hour ([lines](../stories/one-hour/lines.json)) | Time runs differently, sad | A sister who grows old, and her brother in a washing machine rocket | "I was only gone an hour." then a clip Cobyn finds |
 | Walkie Talkie ([lines](../stories/walkie-talkie/lines.json)) | Two kids in different seasons, sad | A boy in a snowy village, and a girl on the same bridge in summer | "Wait! What's your name?" then a clip Cobyn finds |
 | The Rock Had Toes ([lines](../stories/rock-with-toes/lines.json)) | Funny, then huge | A GIRL with black braids and her dog Pickle, at summer camp | "And the rock lifted its foot." then our cut of the free film Spring |
+| Don't Wake Up The New Kid ([lines](../stories/dont-wake-him/lines.json)) | Comedy that turns tense | A kid in striped pyjamas asleep on the school bus, and Brock, whose seat it is | "You woke me up." then a clip Cobyn finds |
 
 Films we're allowed to use for the next ones: [FREE-FILMS.md](../docs/FREE-FILMS.md).
 

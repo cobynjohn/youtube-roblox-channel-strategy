@@ -299,3 +299,11 @@ Seen in the closer look and NOT used yet, so try these next:
 - `person()` with `noArms` has no hands, so `held` crashes. Draw the arm and the held thing yourself (see `maxJ`). `mouth: 'none'` now draws no mouth.
 - Cowboy hats: `cow()` in `never-blink_scene.js` puts a hat on anybody. Don't combine it with curly dark hair and a dark hat.
 - When something big moves in front of the characters in the last shot, move it away before the end so the last frame shows the scary part.
+
+### Don't Wake Up The New Kid, story half for a surprise edit (Dec 22 2026), not posted
+- 17.3 s (`animation/wake1_scene.js`, `stories/dont-wake-him/`). A new kid in pyjamas and a googly-eyed sleep mask is asleep on the school bus, in the bully's seat. Nothing wakes him until the bully pops his snore bubble. "You woke me up.", the bus lights die, the mask starts to lift, black.
+- Made to differ from "My name is" (also a bully and a new kid): comedy first, a bus, the lead says nothing until the last line, and one object (the bubble) causes the ending.
+- For a character reveal, stop before the reveal. His eyes are never shown, so the clip answers the question.
+- New reusable parts: the bus (moving scenery, folding door, bumps that throw everyone up), polar bear and snow set, `mask`, snore bubble. New faces `snore`, `asleep` and `mutter` in `roblox_look.js` have no eyebrows, for eyes under a mask. `runScene()` takes `slow` and `drain` for the ending.
+- Gotchas: a hand on the face needs the arm turned inward by hand after `pose()` (see `zed.armR`). Hang lights and stars along the walls, not across the aisle, or they cover the sign.
+- Render 1.4 s a frame with 4 workers, about 3 minutes. Nobody has listened to the mix yet, only levels were measured (-15 LUFS).
