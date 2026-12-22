@@ -12,6 +12,7 @@ Twelve new scripts, built on what the most-liked story Shorts have in common ([s
 | [My Balloon Pulled Me Out The Window](../stories/balloon-pulls/story.md) | Family mystery | a small boy in a too-big party suit | A choice between two moms (tense, human) |
 | [Your Backpack Weighs As Much As Your Worries](../stories/worry-backpack/story.md) | Outdoor trip, kindness | a hiker kid and Theo, the class clown | Something hatches (weird) |
 | [My Pumpkin Grew My Neighbor's Face](../stories/pumpkin-face/story.md) | Spooky chase | a kid in a homemade costume and Bea, four, in pigtails | The tiny sister is the brave one |
+| [Don't Wake Up The New Kid](../stories/dont-wake-him/lines.json) | Comedy that turns into a giant dream | A kid in striped pyjamas asleep on the school bus, and Brock, whose seat it is | The bus drives into a mouth: he's dreaming again, and not about ducks |
 
 ## 2D, about a minute
 
