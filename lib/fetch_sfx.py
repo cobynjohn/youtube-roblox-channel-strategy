@@ -23,6 +23,7 @@ Q = {
  'clap': 'single clap', 'ice_cream_truck': 'ice cream truck', 'sneeze': 'sneeze', 'snore': 'snoring', 'eat': 'eating chewing',
  'bowling': 'bowling strike', 'squeak_toy': 'squeaky toy', 'drag': 'dragging heavy', 'fair': 'carnival fair ambience', 'carousel': 'carousel music', 'growl_low': 'low growl', 'creepy_laugh': 'creepy toy', 'tray': 'cafeteria', 'lunchbox': 'metal box open', 'wedding_march': 'wedding march', 'swing_creak': 'swing creak', 'balloon_squeak': 'balloon squeak',
  'duck_quack': 'duck quack', 'gavel': 'gavel', 'boiling': 'boiling pot', 'spoon': 'spoon bowl',
+ 'goat': 'goat bleat', 'sleigh_bells': 'sleigh bells', 'ice_skate': 'ice skating', 'bike_bell': 'bicycle bell', 'glass_tap': 'glass tap', 'glass_squeak': 'glass squeak', 'metal_creak': 'metal creak groan', 'earthquake': 'earthquake rumble',
 }
 H = {'User-Agent': 'Mozilla/5.0'}
 def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=30).read()
