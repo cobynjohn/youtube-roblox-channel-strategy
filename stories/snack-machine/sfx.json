@@ -1,0 +1,7 @@
+{"opener_claps": true, "huss_after": "need",
+ "events": [["town", 1, 0, "seagulls", 1, 0.12, 3.0], ["umbrella", 1, 0, "pop", 1, 0.4, 0], ["seconds", 1, 0, "rain", 1, 0.25, 2.0],
+  ["ducks", 1, 0, "boing", 1, 0.25, 0], ["candle", 1, 0, "ding", 1, 0.35, 0], ["sang", 1, 0, "crowd_cheer", 1, 0.25, 2.0],
+  ["verse", 1, 0, "crowd_laugh", 1, 0.3, 2.0], ["shovel", 1, 0, "thud", 1, 0.35, 0], ["shovels", 1, 0, "crowd_gasp", 1, 0.25, 0],
+  ["blanket", 1, 0, "magic", 1, 0.3, 1.5], ["crying", 1, 0, "cry", 1, 0.35, 2.0], ["dug", 1, 0, "crunch", 1, 0.35, 1.5],
+  ["bus", 1, 0, "roar", 1, 0.3, 1.5], ["stopped", 1, 0, "pop", 1, 0.3, 0], ["itself", 1, 0, "riser", 1, 0.25, 0],
+  ["shoes", 1, 0, "thud", 2, 0.4, 0], ["ocean", 1, 0, "waves", 1, 0.4, 2.5], ["up", 1, 0.05, "horror_hit", 1, 0.8, 0]]}

@@ -1,15 +1,46 @@
 [
- {"say": "In this town, the lemonade stand sells anything. You pay with a memory."},
- {"say": "The baker paid with a spelling test and got roller skates."},
- {"say": "My dad paid with a haircut and got a grill."},
- {"say": "I paid with one boring Tuesday. I got a bike!"},
- {"say": "So I rode over to show my best friend, Posy."},
- {"say": "Hi! Do I know you?", "voice": "girl"},
- {"say": "Six years. The treehouse. The time she laughed milk onto a policeman. She'd sold all of it."},
- {"say": "I was so mad. I went back and said, what did she buy that was better than me?"},
- {"say": "The lady checked her book."},
- {"say": "You. On Tuesday, you fell in the lake. She ran here with no shoes on.", "voice": "girl"},
- {"say": "I couldn't talk. I said, take the bike. Take anything. I just want her to know me."},
- {"say": "The lady got quiet. Then she put eleven jars on the table. Every one had my name on it, in my handwriting."},
- {"say": "Honey, you say that every time.", "voice": "girl"}
+ {
+  "say": "In this town, the lemonade stand sells anything. You pay with a memory."
+ },
+ {
+  "say": "The baker paid with a spelling test and got roller skates.",
+  "pause": 1.9
+ },
+ {
+  "say": "My dad paid with a haircut and got a grill."
+ },
+ {
+  "say": "I paid with one boring Tuesday. I got a bike!"
+ },
+ {
+  "say": "So I rode over to show my best friend, Posy."
+ },
+ {
+  "say": "Hi! Do I know you?",
+  "voice": "girl"
+ },
+ {
+  "say": "Six years. The treehouse. The time she laughed milk onto a policeman. She'd sold all of it."
+ },
+ {
+  "say": "I was so mad. I went back and said, what did she buy that was better than me?"
+ },
+ {
+  "say": "The lady checked her book."
+ },
+ {
+  "say": "You. On Tuesday, you fell in the lake. She ran here with no shoes on.",
+  "voice": "girl"
+ },
+ {
+  "say": "I couldn't talk. I said, take the bike. Take anything. I just want her to know me."
+ },
+ {
+  "say": "The lady got quiet. Then she put eleven jars on the table. Every one had my name on it, in my handwriting."
+ },
+ {
+  "say": "Honey, you say that every time.",
+  "voice": "girl",
+  "tail": 2.2
+ }
 ]

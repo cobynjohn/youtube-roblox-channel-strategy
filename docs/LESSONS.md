@@ -318,3 +318,12 @@ Seen in the closer look and NOT used yet, so try these next:
 - Gotchas: a camera at a shallow angle gets lifted through the bus roof unless the shot has `low: true`. A sky dome has to move with a far-away set (radius 200). Raw daylight behind the teeth made them look black, so the inside of the mouth is dark and the teeth glow.
 - If only the end changes, keep the frames that didn't: compare two of them first, then render the rest.
 - Render 1.2 s a frame with 4 workers, about 6 minutes. Nobody has listened to the mix yet, only levels were measured (-14.4 LUFS).
+
+### Six decorated 40 s 3D episodes (Dec 21 2026): grandpa-letters, snack-machine, lemonade-memory, balloon-pulls, worry-backpack, pumpkin-face
+- Each one has its own set and time of day: a home at night, a sunset boardwalk, a lemonade hill, a party street at dusk, a spring mountain hike, and a Halloween night street. The decor kit is `animation/decor.js` (`buildTown(theme, seed, {houses, keep})`, `D_bulbs`, `D_tree`, `DPROP.*`).
+- Brought over from the edits the person praised (Dec 21, 4:54 PM: "That's what we need to have for all of our videos"): closer chest-up framing, sun at 1.6, big pop-up keyword text (an SVG `tag()` at 540,520), hair instead of caps, and no headphones. `people_head` `outfit()` now respects `phones: undefined`.
+- Camera bug: style_lock's `camera.lookAt` scales the camera offset by K = tan(29°)/tan(fov/2), so cameras ended up behind walls and inside trees. Dividing by K right after `camFrom` makes the shot list's numbers the real camera positions.
+- `group(parent, x, y, z)` takes no rotation. Set `g.rotation.y = yaw * D` yourself, or props face +z. This hid every pumpkin face until it was fixed.
+- To lay a character flat, set `k.root.rotation.set(82 * D, 0, 0)` after `pose()`. `tilt` doesn't lay the body down.
+- Common collide.js failures: low lanterns or arches at head height, lawn props from `buildTown`, rocks or props held at face height, cheering arms in a tight crowd (keep about 5 units apart), and back rows hidden behind front heads (raise the camera).
+- Render: about 1.2-1.3 s/frame, about 25 min per 38 s episode. The glitch check takes 5-10 min per episode.

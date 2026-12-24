@@ -1,0 +1,6 @@
+{"opener_claps": true, "huss_after": "memory", "bed": "sad-piano-cc0.mp3",
+ "events": [["town", 1, 0, "birds", 1, 0.12, 3.0], ["skates", 1, 0, "boing", 1, 0.25, 0], ["grill", 1, 0, "fire", 1, 0.2, 1.2],
+  ["bike", 1, 0, "ding", 1, 0.35, 0], ["posy", 1, 0, "steps_grass", 1, 0.25, 1.5], ["know", 1, 0, "record_scratch", 1, 0.3, 0],
+  ["policeman", 1, 0, "kid_laugh", 1, 0.25, 1.2], ["mad", 1, 0, "thud", 1, 0.3, 0], ["book", 1, 0, "click", 1, 0.3, 0],
+  ["lake", 1, 0, "splash", 1, 0.35, 1.5], ["shoes", 1, 0, "steps_run", 1, 0.3, 1.5], ["eleven", 1, 0, "heartbeat", 1, 0.3, 2.5],
+  ["handwriting", 1, 0, "sting", 1, 0.35, 0], ["time", 2, 0.05, "horror_hit", 1, 0.6, 0]]}

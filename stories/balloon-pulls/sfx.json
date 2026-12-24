@@ -1,0 +1,6 @@
+{"opener_claps": true, "huss_after": "born",
+ "events": [["party", 1, 0, "kids_playing", 1, 0.15, 2.5], ["tiptoes", 1, 0, "boing", 1, 0.25, 0], ["road", 1, 0, "slide_whistle", 1, 0.25, 0],
+  ["yelled", 1, 0, "crowd_laugh", 1, 0.2, 1.5], ["cake", 1, 0, "thud", 1, 0.4, 0], ["bell", 1, 0, "ding", 1, 0.3, 0],
+  ["off", 1, 0, "zipper", 1, 0.3, 0], ["window", 1, 0, "whoosh", 1, 0.4, 0], ["window", 1, 0.3, "wind", 1, 0.2, 2.0],
+  ["kitchen", 1, 0, "sting", 1, 0.3, 0], ["banners", 1, 0, "riser", 1, 0.25, 0], ["door", 1, 0, "door_creak", 1, 0.35, 0],
+  ["nose", 1, 0, "heartbeat", 1, 0.3, 2.0], ["scissors", 1, 0.05, "horror_hit", 1, 0.8, 0]]}

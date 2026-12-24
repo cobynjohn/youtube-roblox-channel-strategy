@@ -1,16 +1,47 @@
 [
- {"say": "In this town, the snack machine never gives you what you pick. It gives you what you need."},
- {"say": "A kid pressed chips and got an umbrella. He was mad for about four seconds."},
- {"say": "I'm Mr. Pell. I'm the meanest man in town. I yell at ducks."},
- {"say": "I pressed coffee. I got one birthday candle."},
- {"say": "It was my birthday. I hadn't told anybody in thirty years."},
- {"say": "So the whole boardwalk sang to me. I told them to stop. They did a second verse."},
- {"say": "Then on Monday, a girl got a shovel. The mayor got a shovel. By lunch, four hundred people had shovels."},
- {"say": "I got a baby blanket."},
- {"say": "Then something under the boardwalk started crying."},
- {"say": "We all dug. I dug the fastest. Don't tell anybody."},
- {"say": "It was fuzzy, and it was as big as a bus. I put the blanket on its nose, and it stopped crying."},
- {"say": "Aww. He likes you!", "voice": "girl"},
- {"say": "Then the machine turned on by itself. It dropped four hundred pairs of running shoes."},
- {"say": "And behind us, the ocean stood up."}
+ {
+  "say": "In this town, the snack machine never gives you what you pick. It gives you what you need."
+ },
+ {
+  "say": "A kid pressed chips and got an umbrella. He was mad for about four seconds.",
+  "pause": 1.9
+ },
+ {
+  "say": "I'm Mr. Pell. I'm the meanest man in town. I yell at ducks."
+ },
+ {
+  "say": "I pressed coffee. I got one birthday candle."
+ },
+ {
+  "say": "It was my birthday. I hadn't told anybody in thirty years."
+ },
+ {
+  "say": "So the whole boardwalk sang to me. I told them to stop. They did a second verse."
+ },
+ {
+  "say": "Then on Monday, a girl got a shovel. The mayor got a shovel. By lunch, four hundred people had shovels."
+ },
+ {
+  "say": "I got a baby blanket."
+ },
+ {
+  "say": "Then something under the boardwalk started crying."
+ },
+ {
+  "say": "We all dug. I dug the fastest. Don't tell anybody."
+ },
+ {
+  "say": "It was fuzzy, and it was as big as a bus. I put the blanket on its nose, and it stopped crying."
+ },
+ {
+  "say": "Aww. He likes you!",
+  "voice": "girl"
+ },
+ {
+  "say": "Then the machine turned on by itself. It dropped four hundred pairs of running shoes."
+ },
+ {
+  "say": "And behind us, the ocean stood up.",
+  "tail": 2.2
+ }
 ]
