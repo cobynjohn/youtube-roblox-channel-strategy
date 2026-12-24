@@ -1,0 +1,6 @@
+{"opener_claps": true, "huss_after": "halloween",
+ "events": [["dentist", 1, 0, "crowd_laugh", 1, 0.2, 1.4], ["mayor", 1, 0, "gavel", 1, 0.3, 0], ["grubbs", 1, 0, "sting", 1, 0.3, 0],
+  ["flashlight", 1, 0, "click", 1, 0.4, 0], ["yells", 1, 0, "door_slam", 1, 0.3, 0], ["bus", 1, 0, "car_horn", 1, 0.3, 0],
+  ["flashlight", 2, 0, "click", 1, 0.35, 0], ["yelled", 1, 0, "crickets", 1, 0.25, 2.4], ["stepped", 1, 0, "thud", 1, 0.6, 0], ["house", 1, 0.2, "thud", 2, 0.5, 0],
+  ["pointed", 1, 0, "click", 1, 0.4, 0], ["backed", 1, 0, "monster_growl", 1, 0.3, 1.5], ["cracked", 1, 0, "crunch", 1, 0.4, 0], ["pigtails", 1, 0, "riser", 1, 0.25, 0],
+  ["open", 1, 0, "door_creak", 1, 0.4, 0], ["dark", 1, 0, "wind", 1, 0.3, 2.0], ["inside", 2, 0, "horror_hit", 1, 0.7, 0]]}

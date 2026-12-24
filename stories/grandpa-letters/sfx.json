@@ -1,0 +1,5 @@
+{"opener_claps": true, "huss_after": "back",
+ "events": [["face", 1, 0, "magic", 1, 0.25, 1.5], ["socks", 2, 0, "boing", 1, 0.2, 0], ["home", 1, 0, "sting", 1, 0.3, 0],
+  ["knocked", 1, 0, "knock", 1, 0.5, 0], ["soup", 1, 0, "fire", 1, 0.2, 1.5], ["freezing", 1, 0, "wind", 1, 0.25, 2.0],
+  ["socks", 3, 0, "heartbeat", 1, 0.3, 2.5], ["letter", 2, 0, "whoosh", 1, 0.25, 0], ["chair", 2, 0.05, "sting", 1, 0.4, 0],
+  ["empty", 1, 0, "riser", 1, 0.25, 0], ["me", 1, 0.05, "horror_hit", 1, 0.8, 0]]}
