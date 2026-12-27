@@ -327,3 +327,13 @@ Seen in the closer look and NOT used yet, so try these next:
 - To lay a character flat, set `k.root.rotation.set(82 * D, 0, 0)` after `pose()`. `tilt` doesn't lay the body down.
 - Common collide.js failures: low lanterns or arches at head height, lawn props from `buildTown`, rocks or props held at face height, cheering arms in a tight crowd (keep about 5 units apart), and back rows hidden behind front heads (raise the camera).
 - Render: about 1.2-1.3 s/frame, about 25 min per 38 s episode. The glitch check takes 5-10 min per episode.
+
+### Lights Burn Dimmer, a dark song video (Dec 26-27 2026), 32.8 s
+- An injured player limps home at night, sees his old self in a puddle and falls into the game. The song's words are things in the town: a flip board, shop TVs, a bus, a river, phone boxes, lanterns.
+- To get a realistic look, the animation is made in three.js, exported frame by frame, and drawn with Blender Cycles. Real bounced light, cloth and wet stone made the biggest jump in quality so far. It costs about 20 to 30 seconds a picture without a graphics card, so approve the look on stills first.
+- Fast words were hard to read. One steady shot per sung line, with the words staying until the line ends, fixed it.
+- Never let a word appear before it is sung. Check word times two ways before placing any.
+- An injury reads without showing it: a crutch, a brace, a limp, a TV headline and a last game poster.
+- Dark is a choice. Keep it when the person asks for it, and only lift the light on the face.
+- A small arena looked like a rec center. Upper decks, light rings, boards and a wider camera made it a stadium.
+- Text laid over the picture should end on the cut, not a few frames after it.
