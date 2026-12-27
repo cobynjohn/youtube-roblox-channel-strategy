@@ -6,7 +6,7 @@ Question for the viewer: what happened to him one second after this jump?
 2.86 shop window of TVs: NEVER KNEW / THAT LOOK, then the news: MVP, POTENTIAL CAREER-ENDING INJURY
 5.56 NERVOUS AS HELL on the pavement, 6.5 the bus DIDN'T WIN A LOT, 7.55 his old ball YOU'RE THE SALT I'M THE LEMON, 9.03 traffic light ON THE TOP
 9.74 river HEART QUICKENS SOUTH RIVER, 11.4 billboard THE ROSE THAT NEVER BLOSSOMED, phone boxes MOUTH FULL CANS, 13.5 lanterns STREET LIGHT FLICKERS
-14.94 his last game poster and FEEL IT / IN MY / BLOOD
+14.94 poster HIS BIGGEST GAME, POTENTIAL CAREER-ENDING INJURY and FEEL IT / IN MY / BLOOD
 15.90 the puddle: he looks down and sees himself in jersey 1
 18.72 the drop: he falls through the puddle into the full game and loves it
 30.7 the same last jump, never shown landing, loops to the start
