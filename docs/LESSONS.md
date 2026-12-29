@@ -341,3 +341,6 @@ Seen in the closer look and NOT used yet, so try these next:
 - Two surfaces at exactly the same height or depth flicker at 60 fps, and it doesn't show in stills or in a 12 fps draft. It hit window shutters on a wall, a stripe on a car hood, shop signs on a roof edge, a doorstep level with the floor, and door trim level with the brick above. Give every layer at least 0.03 to 0.1 of its own depth. Before the full render, draw 4 frames in a row from each shot and compare neighbours; after it, compare all neighbouring frames.
 - Check every prop on the frame it first appears. A box of nails popped into an open hand mid-shot. It now comes up from behind the side of the car, already in the hand.
 - When something in a place changes, redraw whole shots, never part of one, or the change shows as a small jump.
+- Look at the very first moment after every cut, not only the middle of each shot. A string of beach lights hung right in front of the camera for a third of a second and slipped past two checks. Start the camera well past anything that hangs in the air.
+- Hold bags and boxes by the lower edge, with the middle of the box above the hand, or the fingers come through the front and cover the name.
+- Any hat needs hair without top locks, or strands poke through the band.
