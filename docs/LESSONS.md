@@ -338,3 +338,6 @@ Seen in the closer look and NOT used yet, so try these next:
 - Small silences (0.3-0.5 s) before the heaviest lines can be cut into the finished narration, moving word times and mouths by the same amount. They are worth more than slowing the voice.
 - To change a finished scene a lot, keep an untouched copy and make every change with one script that starts from that copy. Rebuilding is one command and no fix gets lost.
 - Drawing every 5th frame first (12 fps) gives a draft of the whole video in about 10 minutes. The full render then fills in the rest, so only changed shots are drawn twice.
+- Two surfaces at exactly the same height or depth flicker at 60 fps, and it doesn't show in stills or in a 12 fps draft. It hit window shutters on a wall, a stripe on a car hood, shop signs on a roof edge, a doorstep level with the floor, and door trim level with the brick above. Give every layer at least 0.03 to 0.1 of its own depth. Before the full render, draw 4 frames in a row from each shot and compare neighbours; after it, compare all neighbouring frames.
+- Check every prop on the frame it first appears. A box of nails popped into an open hand mid-shot. It now comes up from behind the side of the car, already in the hand.
+- When something in a place changes, redraw whole shots, never part of one, or the change shows as a small jump.
