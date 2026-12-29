@@ -1,0 +1,98 @@
+[
+ {
+  "say": "My girlfriend left me. And the next day, she moved in with my brother.",
+  "pause": 0.05
+ },
+ {
+  "say": "He lives right across the street. So I got to watch.",
+  "pause": 0.35
+ },
+ {
+  "say": "And every night, at eight o'clock, they danced.",
+  "pause": 0.4
+ },
+ {
+  "say": "Right there in the window. Her arms around him. His arms around her. Real slow.",
+  "pause": 0.35
+ },
+ {
+  "say": "I didn't call him. I hadn't called him since May anyway.",
+  "pause": 0.4
+ },
+ {
+  "say": "One night he looked up and waved at me. I closed the curtain.",
+  "pause": 0.4
+ },
+ {
+  "say": "My mom kept saying, just go over there. I told her he could come to me.",
+  "pause": 0.35
+ },
+ {
+  "say": "Then one night, he slipped, and she caught him, and he put his head on her shoulder. And I lost it.",
+  "pause": 0.4
+ },
+ {
+  "say": "I ran across the street in my socks. Up this long wooden ramp that I'd never seen before. And I threw the door open.",
+  "pause": 0.35
+ },
+ {
+  "say": "How long has this been going on?",
+  "pause": 0.4,
+  "voice": "him",
+  "feel": "rising"
+ },
+ {
+  "say": "Since May.",
+  "pause": 0.5,
+  "voice": "her",
+  "feel": "sad"
+ },
+ {
+  "say": "And then I saw the wheelchair.",
+  "pause": 0.6
+ },
+ {
+  "say": "There were bars on both walls. There was tape on the floor. One step. Two steps. Three.",
+  "pause": 0.45
+ },
+ {
+  "say": "They weren't dancing. She was teaching him to walk.",
+  "pause": 0.5
+ },
+ {
+  "say": "In May, we were in the same car. I was the one driving. I walked away. He didn't.",
+  "pause": 0.6
+ },
+ {
+  "say": "I went to the hospital one time. I made it to the parking lot. After that, I told everybody I was busy.",
+  "pause": 0.4
+ },
+ {
+  "say": "I didn't leave you for him. I left you because you left him.",
+  "pause": 0.5,
+  "voice": "her",
+  "feel": "open"
+ },
+ {
+  "say": "I couldn't even look at him. I said I was sorry to the floor.",
+  "pause": 0.5
+ },
+ {
+  "say": "And then I heard him let go of the bar.",
+  "pause": 0.5
+ },
+ {
+  "say": "One step. Two steps. Three. That's where the tape stops. He took four.",
+  "pause": 0.6
+ },
+ {
+  "say": "What took you so long?",
+  "pause": 0.5,
+  "voice": "bro",
+  "feel": "sad"
+ },
+ {
+  "say": "So now, every night at eight o'clock, I cross the street. And he says I'm a terrible dancer.",
+  "pause": 0.7
+ }
+]

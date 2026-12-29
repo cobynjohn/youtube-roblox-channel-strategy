@@ -327,3 +327,14 @@ Seen in the closer look and NOT used yet, so try these next:
 - To lay a character flat, set `k.root.rotation.set(82 * D, 0, 0)` after `pose()`. `tilt` doesn't lay the body down.
 - Common collide.js failures: low lanterns or arches at head height, lawn props from `buildTown`, rocks or props held at face height, cheering arms in a tight crowd (keep about 5 units apart), and back rows hidden behind front heads (raise the camera).
 - Render: about 1.2-1.3 s/frame, about 25 min per 38 s episode. The glitch check takes 5-10 min per episode.
+
+### Four one-minute drama stories (Dec 28-29 2026): mom-kept-her, moved-in-with-my-brother, nineteen-hours, trip-for-two
+- Scripts, spoken lines and upload copy are in `stories/<name>/`. Lengths: 69, 70, 53 and 53 s, 60 fps. Not posted yet, so no view numbers.
+- Every story opens on the hurt person with the proof in their hands (tickets, an invitation), face clear and already crying in frame 1. In the first draft of trip-for-two the tickets covered her face; props belong at chest height in the hook.
+- What made the drafts look cheap was the background, not the people. Flat wallpaper, a plain lawn and the same shop wall behind 25 s of talk all got sent back. Fixes that worked: open the back wall into a second lit room; the garden the day after the party (rows of empty chairs, tables with leftover cake, a striped tent, houses behind); turn the talk around so the sea, a pier and a big wheel are behind them.
+- One colour over everything makes white props melt together. After warming the light, keep something clearly blue or green in the distance and one dark area.
+- Two people in a vertical frame need the camera about 15 units back. For a hug, put the camera behind one of them so the crying face shows over the shoulder, and turn the near arm away from the lens, or the sleeve fills the picture.
+- Whoever explains something is seen from the front or the side, never from behind.
+- Small silences (0.3-0.5 s) before the heaviest lines can be cut into the finished narration, moving word times and mouths by the same amount. They are worth more than slowing the voice.
+- To change a finished scene a lot, keep an untouched copy and make every change with one script that starts from that copy. Rebuilding is one command and no fix gets lost.
+- Drawing every 5th frame first (12 fps) gives a draft of the whole video in about 10 minutes. The full render then fills in the rest, so only changed shots are drawn twice.

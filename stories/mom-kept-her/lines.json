@@ -1,0 +1,106 @@
+[
+ {
+  "say": "Priya's boyfriend cheated on her. So his mom threw him out, and kept her.",
+  "pause": 0.05
+ },
+ {
+  "say": "Out! Not you, honey. You sit. Eat.",
+  "pause": 0.4,
+  "voice": "mom",
+  "feel": "rising"
+ },
+ {
+  "say": "By Monday, Priya had his room.",
+  "pause": 0.45
+ },
+ {
+  "say": "By Friday, his dad was teaching her to drive. In Damon's car.",
+  "pause": 0.3
+ },
+ {
+  "say": "Damon said he didn't even care. He had a new girlfriend. So on Sunday, he brought her home for dinner.",
+  "pause": 0.4
+ },
+ {
+  "say": "Everybody, this is Kenzie.",
+  "pause": 0.4,
+  "voice": "damon",
+  "feel": "calm"
+ },
+ {
+  "say": "Nobody looked up. His chair was gone. His face was gone from the family picture. And there were three other girls at the table. He figured they were cousins.",
+  "pause": 0.45
+ },
+ {
+  "say": "You can sit over there.",
+  "pause": 0.4,
+  "voice": "mom",
+  "feel": "calm"
+ },
+ {
+  "say": "So Damon ate at the kids' table. With a plastic fork.",
+  "pause": 0.45
+ },
+ {
+  "say": "And he watched Priya make his whole family laugh. And right then, he wanted her back.",
+  "pause": 0.35
+ },
+ {
+  "say": "So he stood up, right in front of Kenzie, and he said it.",
+  "pause": 0.4
+ },
+ {
+  "say": "Priya, I messed up. I still love you. Please, come home.",
+  "pause": 0.45,
+  "voice": "damon",
+  "feel": "sad"
+ },
+ {
+  "say": "The whole table went quiet.",
+  "pause": 0.4
+ },
+ {
+  "say": "I am home.",
+  "pause": 0.6,
+  "voice": "priya",
+  "feel": "sad"
+ },
+ {
+  "say": "Then one of the cousins started laughing. And Damon finally looked at her face.",
+  "pause": 0.6
+ },
+ {
+  "say": "It was Tara, from tenth grade. Next to her was Simone, from last summer. And Ruth, who he dumped over text.",
+  "pause": 0.35
+ },
+ {
+  "say": "He had cheated on every single one of them. And his mom had kept every single one.",
+  "pause": 0.4
+ },
+ {
+  "say": "Mom, I'm your son!",
+  "pause": 0.4,
+  "voice": "damon",
+  "feel": "rising"
+ },
+ {
+  "say": "I know. That's why I keep apologizing to them.",
+  "pause": 0.6,
+  "voice": "mom",
+  "feel": "sad"
+ },
+ {
+  "say": "Kenzie didn't say a word. She just got up and went to hang her coat by the door. There was a hook for every girl.",
+  "pause": 0.6
+ },
+ {
+  "say": "And the last one already had her name on it.",
+  "pause": 0.4
+ },
+ {
+  "say": "You sit, honey. Eat.",
+  "pause": 0.6,
+  "voice": "mom",
+  "feel": "calm"
+ }
+]

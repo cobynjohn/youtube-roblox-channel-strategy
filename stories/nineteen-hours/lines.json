@@ -1,0 +1,82 @@
+[
+ {
+  "say": "My ex is getting married tomorrow. And my best friend is driving me nineteen hours to stop it.",
+  "pause": 0.05
+ },
+ {
+  "say": "He didn't tell me I was crazy. He just showed up at midnight, with a full tank and a bag of sour worms.",
+  "pause": 0.25
+ },
+ {
+  "say": "Hour three, he missed the exit. Hour six, he needed a picture with a giant dinosaur. Hour nine, we got a flat tire.",
+  "pause": 0.3
+ },
+ {
+  "say": "We're gonna miss it!",
+  "pause": 0.4,
+  "voice": "him",
+  "feel": "rising"
+ },
+ {
+  "say": "We've got time, man.",
+  "pause": 0.4,
+  "voice": "pal",
+  "feel": "calm"
+ },
+ {
+  "say": "Then a car went by the other way. Just married. Cans and everything. And he got really quiet.",
+  "pause": 0.4
+ },
+ {
+  "say": "I went to get the spare. And in his backpack, I found a hammer, and a box of nails.",
+  "pause": 0.3
+ },
+ {
+  "say": "You did this? You love her too, don't you?",
+  "pause": 0.4,
+  "voice": "him",
+  "feel": "rising"
+ },
+ {
+  "say": "He didn't say anything. So I took the keys, and I drove the last ten hours myself.",
+  "pause": 0.4
+ },
+ {
+  "say": "I ran in with flowers. I had a whole speech.",
+  "pause": 0.35
+ },
+ {
+  "say": "And there was nobody there.",
+  "pause": 0.5
+ },
+ {
+  "say": "The wedding was yesterday.",
+  "pause": 1.1
+ },
+ {
+  "say": "I've known for a month.",
+  "pause": 0.4,
+  "voice": "pal",
+  "feel": "sad"
+ },
+ {
+  "say": "Then why did you drive me?",
+  "pause": 0.4,
+  "voice": "him",
+  "feel": "sad"
+ },
+ {
+  "say": "Because you were gonna go anyway. And I didn't want you to be alone when you found out.",
+  "pause": 0.4,
+  "voice": "pal",
+  "feel": "sad"
+ },
+ {
+  "say": "The exit. The dinosaur. The nail. He wasn't trying to stop me. He was giving me one more good day.",
+  "pause": 0.4
+ },
+ {
+  "say": "It's nineteen hours home. We took thirty.",
+  "pause": 0.35
+ }
+]

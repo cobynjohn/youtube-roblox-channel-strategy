@@ -1,0 +1,85 @@
+[
+ {
+  "say": "Her boyfriend booked a trip for two. And she wasn't the other name.",
+  "pause": 0.05
+ },
+ {
+  "say": "The tickets said Adrian and Lily. Four A and four B. He told her it was a work thing.",
+  "pause": 0.25
+ },
+ {
+  "say": "So Cass bought the last seat on the same plane. Row thirty one. Big hat. Bigger glasses.",
+  "pause": 0.25
+ },
+ {
+  "say": "And right before the doors closed, she sent him three words. We are done.",
+  "pause": 0.3
+ },
+ {
+  "say": "But Adrian had already turned off his phone.",
+  "pause": 0.3
+ },
+ {
+  "say": "Nobody ever sat in four B. But he bought it a ginger ale. He buckled it in. He pointed out the window, and showed it the clouds.",
+  "pause": 0.3
+ },
+ {
+  "say": "When they landed, she followed him. He bought two ice creams. He rented two chairs, right by the water.",
+  "pause": 0.3
+ },
+ {
+  "say": "And on the second one, he put down a little red hat.",
+  "pause": 0.3
+ },
+ {
+  "say": "Who is Lily?",
+  "pause": 0.5,
+  "voice": "cass",
+  "feel": "rising"
+ },
+ {
+  "say": "It's my mom.",
+  "pause": 1.2,
+  "voice": "adrian",
+  "feel": "sad"
+ },
+ {
+  "say": "She'd never seen the ocean. They booked it in the spring. She almost made it.",
+  "pause": 0.4
+ },
+ {
+  "say": "I couldn't cancel it. And I couldn't say it out loud. I was just about to call you.",
+  "pause": 0.4,
+  "voice": "adrian",
+  "feel": "sad"
+ },
+ {
+  "say": "And he reached for his phone. It was still in airplane mode.",
+  "pause": 0.3
+ },
+ {
+  "say": "Wait, wait, don't turn that on!",
+  "pause": 0.4,
+  "voice": "cass",
+  "feel": "rising",
+  "cut": true
+ },
+ {
+  "say": "She threw it in the ocean. As far as she could.",
+  "pause": 0.4
+ },
+ {
+  "say": "That had our tickets home on it.",
+  "pause": 0.5,
+  "voice": "adrian",
+  "feel": "calm"
+ },
+ {
+  "say": "So they stayed. Three chairs. Four extra days.",
+  "pause": 0.35
+ },
+ {
+  "say": "And on the last night, the ocean gave the phone back.",
+  "pause": 0.4
+ }
+]
